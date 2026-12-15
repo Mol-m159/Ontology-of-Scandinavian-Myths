@@ -1,0 +1,68 @@
+{
+  "head": {
+    "vars": [
+      "deity",
+      "artifact",
+      "artifactClass",
+      "myth"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "deity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "artifact": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Gungnir"
+        },
+        "artifactClass": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Weapon"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "deity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Heimdall"
+        },
+        "artifact": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Gjallarhorn"
+        },
+        "artifactClass": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Artifact"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "deity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "artifact": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Gungnir"
+        },
+        "artifactClass": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Artifact"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,2519 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/schemas/norse-mythology-data.schema.json",
+  "title": "JSON Schema данных онтологии скандинавской мифологии",
+  "description": "Структура A-Box, построенная непосредственно по актуальному T-Box tbox_norse_mythology.ttl. T-Box является источником истины.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "entities",
+    "relations"
+  ],
+  "properties": {
+    "entities": {
+      "type": "array",
+      "items": {
+        "oneOf": [
+          {
+            "$ref": "#/$defs/Artifact"
+          },
+          {
+            "$ref": "#/$defs/Character"
+          },
+          {
+            "$ref": "#/$defs/Creature"
+          },
+          {
+            "$ref": "#/$defs/Deity"
+          },
+          {
+            "$ref": "#/$defs/Event"
+          },
+          {
+            "$ref": "#/$defs/Group"
+          },
+          {
+            "$ref": "#/$defs/Hero"
+          },
+          {
+            "$ref": "#/$defs/Location"
+          },
+          {
+            "$ref": "#/$defs/Myth"
+          },
+          {
+            "$ref": "#/$defs/MythologicalEntity"
+          },
+          {
+            "$ref": "#/$defs/Place"
+          },
+          {
+            "$ref": "#/$defs/Source"
+          },
+          {
+            "$ref": "#/$defs/Weapon"
+          },
+          {
+            "$ref": "#/$defs/World"
+          }
+        ]
+      },
+      "description": "Экземпляры классов, объявленных в T-Box."
+    },
+    "relations": {
+      "type": "array",
+      "items": {
+        "oneOf": [
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "subject",
+              "predicate",
+              "object"
+            ],
+            "properties": {
+              "subject": {
+                "type": "string",
+                "minLength": 1
+              },
+              "predicate": {
+                "const": "appearsIn"
+              },
+              "object": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "description": "появляется в мифе; domain=MythologicalEntity; range=Myth.",
+            "x-rdfs-domain": "MythologicalEntity",
+            "x-rdfs-range": "Myth",
+            "x-owl-characteristics": []
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "subject",
+              "predicate",
+              "object"
+            ],
+            "properties": {
+              "subject": {
+                "type": "string",
+                "minLength": 1
+              },
+              "predicate": {
+                "const": "causes"
+              },
+              "object": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "description": "вызывает; domain=Event; range=Event.",
+            "x-rdfs-domain": "Event",
+            "x-rdfs-range": "Event",
+            "x-owl-characteristics": [
+              "asymmetric",
+              "irreflexive"
+            ]
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "subject",
+              "predicate",
+              "object"
+            ],
+            "properties": {
+              "subject": {
+                "type": "string",
+                "minLength": 1
+              },
+              "predicate": {
+                "const": "childOf"
+              },
+              "object": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "description": "является ребёнком; domain=Character; range=Character.",
+            "x-rdfs-domain": "Character",
+            "x-rdfs-range": "Character",
+            "x-owl-characteristics": [
+              "inverseOf:parentOf"
+            ]
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "subject",
+              "predicate",
+              "object"
+            ],
+            "properties": {
+              "subject": {
+                "type": "string",
+                "minLength": 1
+              },
+              "predicate": {
+                "const": "describes"
+              },
+              "object": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "description": "описывает; domain=Source; range=Myth.",
+            "x-rdfs-domain": "Source",
+            "x-rdfs-range": "Myth",
+            "x-owl-characteristics": []
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "subject",
+              "predicate",
+              "object"
+            ],
+            "properties": {
+              "subject": {
+                "type": "string",
+                "minLength": 1
+              },
+              "predicate": {
+                "const": "livesIn"
+              },
+              "object": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "description": "проживает в; domain=Character ∪ Group; range=Place.",
+            "x-rdfs-domain": [
+              "Character",
+              "Group"
+            ],
+            "x-rdfs-range": "Place",
+            "x-owl-characteristics": []
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "subject",
+              "predicate",
+              "object"
+            ],
+            "properties": {
+              "subject": {
+                "type": "string",
+                "minLength": 1
+              },
+              "predicate": {
+                "const": "locatedIn"
+              },
+              "object": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "description": "расположена в мире; domain=Location; range=World.",
+            "x-rdfs-domain": "Location",
+            "x-rdfs-range": "World",
+            "x-owl-characteristics": [
+              "functional"
+            ]
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "subject",
+              "predicate",
+              "object"
+            ],
+            "properties": {
+              "subject": {
+                "type": "string",
+                "minLength": 1
+              },
+              "predicate": {
+                "const": "memberOf"
+              },
+              "object": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "description": "входит в группу; domain=Character; range=Group.",
+            "x-rdfs-domain": "Character",
+            "x-rdfs-range": "Group",
+            "x-owl-characteristics": []
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "subject",
+              "predicate",
+              "object"
+            ],
+            "properties": {
+              "subject": {
+                "type": "string",
+                "minLength": 1
+              },
+              "predicate": {
+                "const": "opposes"
+              },
+              "object": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "description": "противостоит; domain=MythologicalEntity; range=MythologicalEntity.",
+            "x-rdfs-domain": "MythologicalEntity",
+            "x-rdfs-range": "MythologicalEntity",
+            "x-owl-characteristics": [
+              "symmetric",
+              "irreflexive"
+            ]
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "subject",
+              "predicate",
+              "object"
+            ],
+            "properties": {
+              "subject": {
+                "type": "string",
+                "minLength": 1
+              },
+              "predicate": {
+                "const": "owns"
+              },
+              "object": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "description": "владеет; domain=Character; range=Artifact.",
+            "x-rdfs-domain": "Character",
+            "x-rdfs-range": "Artifact",
+            "x-owl-characteristics": []
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "subject",
+              "predicate",
+              "object"
+            ],
+            "properties": {
+              "subject": {
+                "type": "string",
+                "minLength": 1
+              },
+              "predicate": {
+                "const": "parentOf"
+              },
+              "object": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "description": "является родителем; domain=Character; range=Character.",
+            "x-rdfs-domain": "Character",
+            "x-rdfs-range": "Character",
+            "x-owl-characteristics": [
+              "asymmetric",
+              "irreflexive"
+            ]
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "subject",
+              "predicate",
+              "object"
+            ],
+            "properties": {
+              "subject": {
+                "type": "string",
+                "minLength": 1
+              },
+              "predicate": {
+                "const": "participatesIn"
+              },
+              "object": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "description": "участвует в событии; domain=Character ∪ Group; range=Event.",
+            "x-rdfs-domain": [
+              "Character",
+              "Group"
+            ],
+            "x-rdfs-range": "Event",
+            "x-owl-characteristics": []
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "subject",
+              "predicate",
+              "object"
+            ],
+            "properties": {
+              "subject": {
+                "type": "string",
+                "minLength": 1
+              },
+              "predicate": {
+                "const": "relatedTo"
+              },
+              "object": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "description": "связан с; domain=MythologicalEntity; range=MythologicalEntity.",
+            "x-rdfs-domain": "MythologicalEntity",
+            "x-rdfs-range": "MythologicalEntity",
+            "x-owl-characteristics": [
+              "symmetric",
+              "irreflexive"
+            ]
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "subject",
+              "predicate",
+              "object"
+            ],
+            "properties": {
+              "subject": {
+                "type": "string",
+                "minLength": 1
+              },
+              "predicate": {
+                "const": "rulesOver"
+              },
+              "object": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "description": "управляет местом; domain=Character; range=Place.",
+            "x-rdfs-domain": "Character",
+            "x-rdfs-range": "Place",
+            "x-owl-characteristics": []
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "subject",
+              "predicate",
+              "object"
+            ],
+            "properties": {
+              "subject": {
+                "type": "string",
+                "minLength": 1
+              },
+              "predicate": {
+                "const": "spouseOf"
+              },
+              "object": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "description": "супруг или супруга; domain=Character; range=Character.",
+            "x-rdfs-domain": "Character",
+            "x-rdfs-range": "Character",
+            "x-owl-characteristics": [
+              "symmetric",
+              "irreflexive"
+            ]
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "subject",
+              "predicate",
+              "object"
+            ],
+            "properties": {
+              "subject": {
+                "type": "string",
+                "minLength": 1
+              },
+              "predicate": {
+                "const": "uses"
+              },
+              "object": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "description": "использует; domain=Character; range=Artifact.",
+            "x-rdfs-domain": "Character",
+            "x-rdfs-range": "Artifact",
+            "x-owl-characteristics": []
+          }
+        ]
+      },
+      "description": "Отношения между экземплярами; subject/object ссылаются на id в entities."
+    }
+  },
+  "$defs": {
+    "Artifact": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "const": "Artifact"
+        },
+        "artifactType": {
+          "oneOf": [
+            {
+              "type": "string",
+              "description": "тип артефакта; RDF range: xsd:string."
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "description": "тип артефакта; RDF range: xsd:string."
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          ],
+          "description": "тип артефакта. Массив — несколько RDF-значений свойства."
+        },
+        "description": {
+          "oneOf": [
+            {
+              "type": "string",
+              "description": "описание; RDF range: xsd:string."
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "description": "описание; RDF range: xsd:string."
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          ],
+          "description": "описание. Массив — несколько RDF-значений свойства."
+        },
+        "material": {
+          "oneOf": [
+            {
+              "type": "string",
+              "description": "материал артефакта; RDF range: xsd:string."
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "description": "материал артефакта; RDF range: xsd:string."
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          ],
+          "description": "материал артефакта. Массив — несколько RDF-значений свойства."
+        },
+        "name": {
+          "oneOf": [
+            {
+              "type": "string",
+              "description": "имя или название; RDF range: xsd:string."
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "description": "имя или название; RDF range: xsd:string."
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          ],
+          "description": "имя или название. Массив — несколько RDF-значений свойства."
+        },
+        "properties": {
+          "oneOf": [
+            {
+              "type": "string",
+              "description": "свойства артефакта; RDF range: xsd:string."
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "description": "свойства артефакта; RDF range: xsd:string."
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          ],
+          "description": "свойства артефакта. Массив — несколько RDF-значений свойства."
+        }
+      },
+      "description": "Экземпляр класса Artifact из T-Box."
+    },
+    "Character": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "const": "Character"
+        },
+        "aliases": {
+          "oneOf": [
+            {
+              "type": "string",
+              "description": "альтернативное имя; RDF range: xsd:string."
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "description": "альтернативное имя; RDF range: xsd:string."
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          ],
+          "description": "альтернативное имя. Массив — несколько RDF-значений свойства."
+        },
+        "description": {
+          "oneOf": [
+            {
+              "type": "string",
+              "description": "описание; RDF range: xsd:string."
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "description": "описание; RDF range: xsd:string."
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          ],
+          "description": "описание. Массив — несколько RDF-значений свойства."
+        },
+        "gender": {
+          "oneOf": [
+            {
+              "type": "string",
+              "description": "пол персонажа; RDF range: xsd:string."
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "description": "пол персонажа; RDF range: xsd:string."
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          ],
+          "description": "пол персонажа. Массив — несколько RDF-значений свойства."
+        },
+        "name": {
+          "oneOf": [
+            {
+              "type": "string",
+              "description": "имя или название; RDF range: xsd:string."
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "description": "имя или название; RDF range: xsd:string."
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          ],
+          "description": "имя или название. Массив — несколько RDF-значений свойства."
+        },
+        "origin": {
+          "oneOf": [
+            {
+              "type": "string",
+              "description": "происхождение персонажа; RDF range: xsd:string."
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "description": "происхождение персонажа; RDF range: xsd:string."
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          ],
+          "description": "происхождение персонажа. Массив — несколько RDF-значений свойства."
+        }
+      },
+      "description": "Экземпляр класса Character из T-Box."
+    },
+    "Creature": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "const": "Creature"
+        },
+        "abilities": {
+          "oneOf": [
+            {
+              "type": "string",
+              "description": "способности существа; RDF range: xsd:string."
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "description": "способности существа; RDF range: xsd:string."
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          ],
+          "description": "способности существа. Массив — несколько RDF-значений свойства."
+        },
+        "aliases": {
+          "oneOf": [
+            {
+              "type": "string",
+              "description": "альтернативное имя; RDF range: xsd:string."
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "description": "альтернативное имя; RDF range: xsd:string."
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          ],
+          "description": "альтернативное имя. Массив — несколько RDF-значений свойства."
+        },
+        "appearance": {
+          "oneOf": [
+            {
+              "type": "string",
+              "description": "внешний вид; RDF range: xsd:string."
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "description": "внешний вид; RDF range: xsd:string."
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          ],
+          "description": "внешний вид. Массив — несколько RDF-значений свойства."
+        },
+        "creatureType": {
+          "oneOf": [
+            {
+              "type": "string",
+              "description": "тип существа; RDF range: xsd:string."
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "description": "тип существа; RDF range: xsd:string."
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          ],
+          "description": "тип существа. Массив — несколько RDF-значений свойства."
+        },
+        "description": {
+          "oneOf": [
+            {
+              "type": "string",
+              "description": "описание; RDF range: xsd:string."
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "description": "описание; RDF range: xsd:string."
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          ],
+          "description": "описание. Массив — несколько RDF-значений свойства."
+        },
+        "gender": {
+          "oneOf": [
+            {
+              "type": "string",
+              "description": "пол персонажа; RDF range: xsd:string."
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "description": "пол персонажа; RDF range: xsd:string."
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          ],
+          "description": "пол персонажа. Массив — несколько RDF-значений свойства."
+        },
+        "name": {
+          "oneOf": [
+            {
+              "type": "string",
+              "description": "имя или название; RDF range: xsd:string."
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "description": "имя или название; RDF range: xsd:string."
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          ],
+          "description": "имя или название. Массив — несколько RDF-значений свойства."
+        },
+        "origin": {
+          "oneOf": [
+            {
+              "type": "string",
+              "description": "происхождение персонажа; RDF range: xsd:string."
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "description": "происхождение персонажа; RDF range: xsd:string."
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          ],
+          "description": "происхождение персонажа. Массив — несколько RDF-значений свойства."
+        }
+      },
+      "description": "Экземпляр класса Creature из T-Box."
+    },
+    "Deity": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "const": "Deity"
+        },
+        "aliases": {
+          "oneOf": [
+            {
+              "type": "string",
+              "description": "альтернативное имя; RDF range: xsd:string."
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "description": "альтернативное имя; RDF range: xsd:string."
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          ],
+          "description": "альтернативное имя. Массив — несколько RDF-значений свойства."
+        },
+        "description": {
+          "oneOf": [
+            {
+              "type": "string",
+              "description": "описание; RDF range: xsd:string."
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "description": "описание; RDF range: xsd:string."
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          ],
+          "description": "описание. Массив — несколько RDF-значений свойства."
+        },
+        "domain": {
+          "oneOf": [
+            {
+              "type": "string",
+              "description": "область влияния; RDF range: xsd:string."
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "description": "область влияния; RDF range: xsd:string."
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          ],
+          "description": "область влияния. Массив — несколько RDF-значений свойства."
+        },
+        "gender": {
+          "oneOf": [
+            {
+              "type": "string",
+              "description": "пол персонажа; RDF range: xsd:string."
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "description": "пол персонажа; RDF range: xsd:string."
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          ],
+          "description": "пол персонажа. Массив — несколько RDF-значений свойства."
+        },
+        "name": {
+          "oneOf": [
+            {
+              "type": "string",
+              "description": "имя или название; RDF range: xsd:string."
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "description": "имя или название; RDF range: xsd:string."
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          ],
+          "description": "имя или название. Массив — несколько RDF-значений свойства."
+        },
+        "origin": {
+          "oneOf": [
+            {
+              "type": "string",
+              "description": "происхождение персонажа; RDF range: xsd:string."
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "description": "происхождение персонажа; RDF range: xsd:string."
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          ],
+          "description": "происхождение персонажа. Массив — несколько RDF-значений свойства."
+        },
+        "powers": {
+          "oneOf": [
+            {
+              "type": "string",
+              "description": "способность или сила; RDF range: xsd:string."
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "description": "способность или сила; RDF range: xsd:string."
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          ],
+          "description": "способность или сила. Массив — несколько RDF-значений свойства."
+        },
+        "symbols": {
+          "oneOf": [
+            {
+              "type": "string",
+              "description": "символ; RDF range: xsd:string."
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "description": "символ; RDF range: xsd:string."
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          ],
+          "description": "символ. Массив — несколько RDF-значений свойства."
+        }
+      },
+      "description": "Экземпляр класса Deity из T-Box."
+    },
+    "Event": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "const": "Event"
+        },
+        "description": {
+          "oneOf": [
+            {
+              "type": "string",
+              "description": "описание; RDF range: xsd:string."
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "description": "описание; RDF range: xsd:string."
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          ],
+          "description": "описание. Массив — несколько RDF-значений свойства."
+        },
+        "eventType": {
+          "oneOf": [
+            {
+              "type": "string",
+              "description": "тип события; RDF range: xsd:string."
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "description": "тип события; RDF range: xsd:string."
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          ],
+          "description": "тип события. Массив — несколько RDF-значений свойства."
+        },
+        "name": {
+          "oneOf": [
+            {
+              "type": "string",
+              "description": "имя или название; RDF range: xsd:string."
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "description": "имя или название; RDF range: xsd:string."
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          ],
+          "description": "имя или название. Массив — несколько RDF-значений свойства."
+        },
+        "significance": {
+          "oneOf": [
+            {
+              "type": "string",
+              "description": "значимость события; RDF range: xsd:string."
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "description": "значимость события; RDF range: xsd:string."
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          ],
+          "description": "значимость события. Массив — несколько RDF-значений свойства."
+        },
+        "timePeriod": {
+          "oneOf": [
+            {
+              "type": "string",
+              "description": "временной период; RDF range: xsd:string."
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "description": "временной период; RDF range: xsd:string."
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          ],
+          "description": "временной период. Массив — несколько RDF-значений свойства."
+        }
+      },
+      "description": "Экземпляр класса Event из T-Box."
+    },
+    "Group": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "const": "Group"
+        },
+        "description": {
+          "oneOf": [
+            {
+              "type": "string",
+              "description": "описание; RDF range: xsd:string."
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "description": "описание; RDF range: xsd:string."
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          ],
+          "description": "описание. Массив — несколько RDF-значений свойства."
+        },
+        "groupType": {
+          "oneOf": [
+            {
+              "type": "string",
+              "description": "тип группы; RDF range: xsd:string."
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "description": "тип группы; RDF range: xsd:string."
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          ],
+          "description": "тип группы. Массив — несколько RDF-значений свойства."
+        },
+        "name": {
+          "oneOf": [
+            {
+              "type": "string",
+              "description": "имя или название; RDF range: xsd:string."
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "description": "имя или название; RDF range: xsd:string."
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          ],
+          "description": "имя или название. Массив — несколько RDF-значений свойства."
+        },
+        "purpose": {
+          "oneOf": [
+            {
+              "type": "string",
+              "description": "назначение группы; RDF range: xsd:string."
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "description": "назначение группы; RDF range: xsd:string."
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          ],
+          "description": "назначение группы. Массив — несколько RDF-значений свойства."
+        }
+      },
+      "description": "Экземпляр класса Group из T-Box."
+    },
+    "Hero": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "const": "Hero"
+        },
+        "aliases": {
+          "oneOf": [
+            {
+              "type": "string",
+              "description": "альтернативное имя; RDF range: xsd:string."
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "description": "альтернативное имя; RDF range: xsd:string."
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          ],
+          "description": "альтернативное имя. Массив — несколько RDF-значений свойства."
+        },
+        "description": {
+          "oneOf": [
+            {
+              "type": "string",
+              "description": "описание; RDF range: xsd:string."
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "description": "описание; RDF range: xsd:string."
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          ],
+          "description": "описание. Массив — несколько RDF-значений свойства."
+        },
+        "epithet": {
+          "oneOf": [
+            {
+              "type": "string",
+              "description": "эпитет героя; RDF range: xsd:string."
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "description": "эпитет героя; RDF range: xsd:string."
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          ],
+          "description": "эпитет героя. Массив — несколько RDF-значений свойства."
+        },
+        "gender": {
+          "oneOf": [
+            {
+              "type": "string",
+              "description": "пол персонажа; RDF range: xsd:string."
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "description": "пол персонажа; RDF range: xsd:string."
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          ],
+          "description": "пол персонажа. Массив — несколько RDF-значений свойства."
+        },
+        "name": {
+          "oneOf": [
+            {
+              "type": "string",
+              "description": "имя или название; RDF range: xsd:string."
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "description": "имя или название; RDF range: xsd:string."
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          ],
+          "description": "имя или название. Массив — несколько RDF-значений свойства."
+        },
+        "notableDeeds": {
+          "oneOf": [
+            {
+              "type": "string",
+              "description": "известные деяния; RDF range: xsd:string."
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "description": "известные деяния; RDF range: xsd:string."
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          ],
+          "description": "известные деяния. Массив — несколько RDF-значений свойства."
+        },
+        "origin": {
+          "oneOf": [
+            {
+              "type": "string",
+              "description": "происхождение персонажа; RDF range: xsd:string."
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "description": "происхождение персонажа; RDF range: xsd:string."
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          ],
+          "description": "происхождение персонажа. Массив — несколько RDF-значений свойства."
+        }
+      },
+      "description": "Экземпляр класса Hero из T-Box."
+    },
+    "Location": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "const": "Location"
+        },
+        "description": {
+          "oneOf": [
+            {
+              "type": "string",
+              "description": "описание; RDF range: xsd:string."
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "description": "описание; RDF range: xsd:string."
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          ],
+          "description": "описание. Массив — несколько RDF-значений свойства."
+        },
+        "geographicalDescription": {
+          "oneOf": [
+            {
+              "type": "string",
+              "description": "географическое описание; RDF range: xsd:string."
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "description": "географическое описание; RDF range: xsd:string."
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          ],
+          "description": "географическое описание. Массив — несколько RDF-значений свойства."
+        },
+        "locationType": {
+          "oneOf": [
+            {
+              "type": "string",
+              "description": "тип локации; RDF range: xsd:string."
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "description": "тип локации; RDF range: xsd:string."
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          ],
+          "description": "тип локации. Массив — несколько RDF-значений свойства."
+        },
+        "name": {
+          "oneOf": [
+            {
+              "type": "string",
+              "description": "имя или название; RDF range: xsd:string."
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "description": "имя или название; RDF range: xsd:string."
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          ],
+          "description": "имя или название. Массив — несколько RDF-значений свойства."
+        }
+      },
+      "description": "Экземпляр класса Location из T-Box."
+    },
+    "Myth": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "const": "Myth"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Название мифа."
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Краткое описание содержания мифа."
+        },
+        "narrative": {
+          "oneOf": [
+            {
+              "type": "string",
+              "description": "повествование мифа; RDF range: xsd:string."
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "description": "повествование мифа; RDF range: xsd:string."
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          ],
+          "description": "повествование мифа. Массив — несколько RDF-значений свойства."
+        },
+        "theme": {
+          "oneOf": [
+            {
+              "type": "string",
+              "description": "тема мифа; RDF range: xsd:string."
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "description": "тема мифа; RDF range: xsd:string."
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          ],
+          "description": "тема мифа. Массив — несколько RDF-значений свойства."
+        }
+      },
+      "description": "Экземпляр класса Myth из T-Box."
+    },
+    "MythologicalEntity": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "const": "MythologicalEntity"
+        },
+        "description": {
+          "oneOf": [
+            {
+              "type": "string",
+              "description": "описание; RDF range: xsd:string."
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "description": "описание; RDF range: xsd:string."
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          ],
+          "description": "описание. Массив — несколько RDF-значений свойства."
+        },
+        "name": {
+          "oneOf": [
+            {
+              "type": "string",
+              "description": "имя или название; RDF range: xsd:string."
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "description": "имя или название; RDF range: xsd:string."
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          ],
+          "description": "имя или название. Массив — несколько RDF-значений свойства."
+        }
+      },
+      "description": "Экземпляр класса MythologicalEntity из T-Box."
+    },
+    "Place": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "const": "Place"
+        },
+        "description": {
+          "oneOf": [
+            {
+              "type": "string",
+              "description": "описание; RDF range: xsd:string."
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "description": "описание; RDF range: xsd:string."
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          ],
+          "description": "описание. Массив — несколько RDF-значений свойства."
+        },
+        "name": {
+          "oneOf": [
+            {
+              "type": "string",
+              "description": "имя или название; RDF range: xsd:string."
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "description": "имя или название; RDF range: xsd:string."
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          ],
+          "description": "имя или название. Массив — несколько RDF-значений свойства."
+        }
+      },
+      "description": "Экземпляр класса Place из T-Box."
+    },
+    "Source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "const": "Source"
+        },
+        "author": {
+          "oneOf": [
+            {
+              "type": "string",
+              "description": "автор источника; RDF range: xsd:string."
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "description": "автор источника; RDF range: xsd:string."
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          ],
+          "description": "автор источника. Массив — несколько RDF-значений свойства."
+        },
+        "description": {
+          "oneOf": [
+            {
+              "type": "string",
+              "description": "описание; RDF range: xsd:string."
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "description": "описание; RDF range: xsd:string."
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          ],
+          "description": "описание. Массив — несколько RDF-значений свойства."
+        },
+        "language": {
+          "oneOf": [
+            {
+              "type": "string",
+              "pattern": "^[A-Za-z]{1,8}(-[A-Za-z0-9]{1,8})*$",
+              "description": "язык источника; RDF range: xsd:language."
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^[A-Za-z]{1,8}(-[A-Za-z0-9]{1,8})*$",
+                "description": "язык источника; RDF range: xsd:language."
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          ],
+          "description": "язык источника. Массив — несколько RDF-значений свойства."
+        },
+        "name": {
+          "oneOf": [
+            {
+              "type": "string",
+              "description": "имя или название; RDF range: xsd:string."
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "description": "имя или название; RDF range: xsd:string."
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          ],
+          "description": "имя или название. Массив — несколько RDF-значений свойства."
+        },
+        "publicationDate": {
+          "oneOf": [
+            {
+              "type": "string",
+              "pattern": "^-?[0-9]{4,}(Z|[+-](0[0-9]|1[0-4]):[0-5][0-9])?$",
+              "description": "год публикации; RDF range: xsd:gYear."
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^-?[0-9]{4,}(Z|[+-](0[0-9]|1[0-4]):[0-5][0-9])?$",
+                "description": "год публикации; RDF range: xsd:gYear."
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          ],
+          "description": "год публикации. Массив — несколько RDF-значений свойства."
+        },
+        "sourceType": {
+          "oneOf": [
+            {
+              "type": "string",
+              "description": "тип источника; RDF range: xsd:string."
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "description": "тип источника; RDF range: xsd:string."
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          ],
+          "description": "тип источника. Массив — несколько RDF-значений свойства."
+        }
+      },
+      "description": "Экземпляр класса Source из T-Box."
+    },
+    "Weapon": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "const": "Weapon"
+        },
+        "artifactType": {
+          "oneOf": [
+            {
+              "type": "string",
+              "description": "тип артефакта; RDF range: xsd:string."
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "description": "тип артефакта; RDF range: xsd:string."
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          ],
+          "description": "тип артефакта. Массив — несколько RDF-значений свойства."
+        },
+        "description": {
+          "oneOf": [
+            {
+              "type": "string",
+              "description": "описание; RDF range: xsd:string."
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "description": "описание; RDF range: xsd:string."
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          ],
+          "description": "описание. Массив — несколько RDF-значений свойства."
+        },
+        "material": {
+          "oneOf": [
+            {
+              "type": "string",
+              "description": "материал артефакта; RDF range: xsd:string."
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "description": "материал артефакта; RDF range: xsd:string."
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          ],
+          "description": "материал артефакта. Массив — несколько RDF-значений свойства."
+        },
+        "name": {
+          "oneOf": [
+            {
+              "type": "string",
+              "description": "имя или название; RDF range: xsd:string."
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "description": "имя или название; RDF range: xsd:string."
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          ],
+          "description": "имя или название. Массив — несколько RDF-значений свойства."
+        },
+        "properties": {
+          "oneOf": [
+            {
+              "type": "string",
+              "description": "свойства артефакта; RDF range: xsd:string."
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "description": "свойства артефакта; RDF range: xsd:string."
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          ],
+          "description": "свойства артефакта. Массив — несколько RDF-значений свойства."
+        },
+        "specialAbilities": {
+          "oneOf": [
+            {
+              "type": "string",
+              "description": "особые способности оружия; RDF range: xsd:string."
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "description": "особые способности оружия; RDF range: xsd:string."
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          ],
+          "description": "особые способности оружия. Массив — несколько RDF-значений свойства."
+        },
+        "weaponType": {
+          "oneOf": [
+            {
+              "type": "string",
+              "description": "тип оружия; RDF range: xsd:string."
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "description": "тип оружия; RDF range: xsd:string."
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          ],
+          "description": "тип оружия. Массив — несколько RDF-значений свойства."
+        }
+      },
+      "description": "Экземпляр класса Weapon из T-Box."
+    },
+    "World": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "const": "World"
+        },
+        "characteristics": {
+          "oneOf": [
+            {
+              "type": "string",
+              "description": "характеристики мира; RDF range: xsd:string."
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "description": "характеристики мира; RDF range: xsd:string."
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          ],
+          "description": "характеристики мира. Массив — несколько RDF-значений свойства."
+        },
+        "cosmologicalRole": {
+          "oneOf": [
+            {
+              "type": "string",
+              "description": "космологическая роль; RDF range: xsd:string."
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "description": "космологическая роль; RDF range: xsd:string."
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          ],
+          "description": "космологическая роль. Массив — несколько RDF-значений свойства."
+        },
+        "description": {
+          "oneOf": [
+            {
+              "type": "string",
+              "description": "описание; RDF range: xsd:string."
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "description": "описание; RDF range: xsd:string."
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          ],
+          "description": "описание. Массив — несколько RDF-значений свойства."
+        },
+        "name": {
+          "oneOf": [
+            {
+              "type": "string",
+              "description": "имя или название; RDF range: xsd:string."
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "description": "имя или название; RDF range: xsd:string."
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          ],
+          "description": "имя или название. Массив — несколько RDF-значений свойства."
+        }
+      },
+      "description": "Экземпляр класса World из T-Box."
+    }
+  },
+  "x-ontology": {
+    "source": "tbox_norse_mythology.ttl",
+    "classes": {
+      "Artifact": {
+        "parents": [
+          "MythologicalEntity"
+        ],
+        "datatypeProperties": [
+          "artifactType",
+          "description",
+          "material",
+          "name",
+          "properties"
+        ]
+      },
+      "Character": {
+        "parents": [
+          "MythologicalEntity"
+        ],
+        "datatypeProperties": [
+          "aliases",
+          "description",
+          "gender",
+          "name",
+          "origin"
+        ]
+      },
+      "Creature": {
+        "parents": [
+          "Character"
+        ],
+        "datatypeProperties": [
+          "abilities",
+          "aliases",
+          "appearance",
+          "creatureType",
+          "description",
+          "gender",
+          "name",
+          "origin"
+        ]
+      },
+      "Deity": {
+        "parents": [
+          "Character"
+        ],
+        "datatypeProperties": [
+          "aliases",
+          "description",
+          "domain",
+          "gender",
+          "name",
+          "origin",
+          "powers",
+          "symbols"
+        ]
+      },
+      "Event": {
+        "parents": [
+          "MythologicalEntity"
+        ],
+        "datatypeProperties": [
+          "description",
+          "eventType",
+          "name",
+          "significance",
+          "timePeriod"
+        ]
+      },
+      "Group": {
+        "parents": [
+          "MythologicalEntity"
+        ],
+        "datatypeProperties": [
+          "description",
+          "groupType",
+          "name",
+          "purpose"
+        ]
+      },
+      "Hero": {
+        "parents": [
+          "Character"
+        ],
+        "datatypeProperties": [
+          "aliases",
+          "description",
+          "epithet",
+          "gender",
+          "name",
+          "notableDeeds",
+          "origin"
+        ]
+      },
+      "Location": {
+        "parents": [
+          "Place"
+        ],
+        "datatypeProperties": [
+          "description",
+          "geographicalDescription",
+          "locationType",
+          "name"
+        ]
+      },
+      "Myth": {
+        "parents": [],
+        "datatypeProperties": [
+          "narrative",
+          "theme"
+        ]
+      },
+      "MythologicalEntity": {
+        "parents": [],
+        "datatypeProperties": [
+          "description",
+          "name"
+        ]
+      },
+      "Place": {
+        "parents": [
+          "MythologicalEntity"
+        ],
+        "datatypeProperties": [
+          "description",
+          "name"
+        ]
+      },
+      "Source": {
+        "parents": [],
+        "datatypeProperties": [
+          "author",
+          "description",
+          "language",
+          "name",
+          "publicationDate",
+          "sourceType"
+        ]
+      },
+      "Weapon": {
+        "parents": [
+          "Artifact"
+        ],
+        "datatypeProperties": [
+          "artifactType",
+          "description",
+          "material",
+          "name",
+          "properties",
+          "specialAbilities",
+          "weaponType"
+        ]
+      },
+      "World": {
+        "parents": [
+          "Place"
+        ],
+        "datatypeProperties": [
+          "characteristics",
+          "cosmologicalRole",
+          "description",
+          "name"
+        ]
+      }
+    },
+    "datatypeProperties": {
+      "abilities": {
+        "domain": [
+          "Creature"
+        ],
+        "range": "string",
+        "label": "способности существа"
+      },
+      "aliases": {
+        "domain": [
+          "Character"
+        ],
+        "range": "string",
+        "label": "альтернативное имя"
+      },
+      "appearance": {
+        "domain": [
+          "Creature"
+        ],
+        "range": "string",
+        "label": "внешний вид"
+      },
+      "artifactType": {
+        "domain": [
+          "Artifact"
+        ],
+        "range": "string",
+        "label": "тип артефакта"
+      },
+      "author": {
+        "domain": [
+          "Source"
+        ],
+        "range": "string",
+        "label": "автор источника"
+      },
+      "characteristics": {
+        "domain": [
+          "World"
+        ],
+        "range": "string",
+        "label": "характеристики мира"
+      },
+      "cosmologicalRole": {
+        "domain": [
+          "World"
+        ],
+        "range": "string",
+        "label": "космологическая роль"
+      },
+      "creatureType": {
+        "domain": [
+          "Creature"
+        ],
+        "range": "string",
+        "label": "тип существа"
+      },
+      "description": {
+        "domain": [
+          "MythologicalEntity",
+          "Source"
+        ],
+        "range": "string",
+        "label": "описание"
+      },
+      "domain": {
+        "domain": [
+          "Deity"
+        ],
+        "range": "string",
+        "label": "область влияния"
+      },
+      "epithet": {
+        "domain": [
+          "Hero"
+        ],
+        "range": "string",
+        "label": "эпитет героя"
+      },
+      "eventType": {
+        "domain": [
+          "Event"
+        ],
+        "range": "string",
+        "label": "тип события"
+      },
+      "gender": {
+        "domain": [
+          "Character"
+        ],
+        "range": "string",
+        "label": "пол персонажа"
+      },
+      "geographicalDescription": {
+        "domain": [
+          "Location"
+        ],
+        "range": "string",
+        "label": "географическое описание"
+      },
+      "groupType": {
+        "domain": [
+          "Group"
+        ],
+        "range": "string",
+        "label": "тип группы"
+      },
+      "language": {
+        "domain": [
+          "Source"
+        ],
+        "range": "language",
+        "label": "язык источника"
+      },
+      "locationType": {
+        "domain": [
+          "Location"
+        ],
+        "range": "string",
+        "label": "тип локации"
+      },
+      "material": {
+        "domain": [
+          "Artifact"
+        ],
+        "range": "string",
+        "label": "материал артефакта"
+      },
+      "name": {
+        "domain": [
+          "MythologicalEntity",
+          "Source"
+        ],
+        "range": "string",
+        "label": "имя или название"
+      },
+      "narrative": {
+        "domain": [
+          "Myth"
+        ],
+        "range": "string",
+        "label": "повествование мифа"
+      },
+      "notableDeeds": {
+        "domain": [
+          "Hero"
+        ],
+        "range": "string",
+        "label": "известные деяния"
+      },
+      "origin": {
+        "domain": [
+          "Character"
+        ],
+        "range": "string",
+        "label": "происхождение персонажа"
+      },
+      "powers": {
+        "domain": [
+          "Deity"
+        ],
+        "range": "string",
+        "label": "способность или сила"
+      },
+      "properties": {
+        "domain": [
+          "Artifact"
+        ],
+        "range": "string",
+        "label": "свойства артефакта"
+      },
+      "publicationDate": {
+        "domain": [
+          "Source"
+        ],
+        "range": "gYear",
+        "label": "год публикации"
+      },
+      "purpose": {
+        "domain": [
+          "Group"
+        ],
+        "range": "string",
+        "label": "назначение группы"
+      },
+      "significance": {
+        "domain": [
+          "Event"
+        ],
+        "range": "string",
+        "label": "значимость события"
+      },
+      "sourceType": {
+        "domain": [
+          "Source"
+        ],
+        "range": "string",
+        "label": "тип источника"
+      },
+      "specialAbilities": {
+        "domain": [
+          "Weapon"
+        ],
+        "range": "string",
+        "label": "особые способности оружия"
+      },
+      "symbols": {
+        "domain": [
+          "Deity"
+        ],
+        "range": "string",
+        "label": "символ"
+      },
+      "theme": {
+        "domain": [
+          "Myth"
+        ],
+        "range": "string",
+        "label": "тема мифа"
+      },
+      "timePeriod": {
+        "domain": [
+          "Event"
+        ],
+        "range": "string",
+        "label": "временной период"
+      },
+      "weaponType": {
+        "domain": [
+          "Weapon"
+        ],
+        "range": "string",
+        "label": "тип оружия"
+      }
+    },
+    "objectProperties": {
+      "describes": {
+        "domain": "Source",
+        "range": "Myth",
+        "characteristics": [],
+        "label": "описывает"
+      },
+      "appearsIn": {
+        "domain": "MythologicalEntity",
+        "range": "Myth",
+        "characteristics": [],
+        "label": "появляется в мифе"
+      },
+      "parentOf": {
+        "domain": "Character",
+        "range": "Character",
+        "characteristics": [
+          "asymmetric",
+          "irreflexive"
+        ],
+        "label": "является родителем"
+      },
+      "childOf": {
+        "domain": "Character",
+        "range": "Character",
+        "characteristics": [
+          "inverseOf:parentOf"
+        ],
+        "label": "является ребёнком"
+      },
+      "spouseOf": {
+        "domain": "Character",
+        "range": "Character",
+        "characteristics": [
+          "symmetric",
+          "irreflexive"
+        ],
+        "label": "супруг или супруга"
+      },
+      "memberOf": {
+        "domain": "Character",
+        "range": "Group",
+        "characteristics": [],
+        "label": "входит в группу"
+      },
+      "livesIn": {
+        "domain": [
+          "Character",
+          "Group"
+        ],
+        "range": "Place",
+        "characteristics": [],
+        "label": "проживает в"
+      },
+      "rulesOver": {
+        "domain": "Character",
+        "range": "Place",
+        "characteristics": [],
+        "label": "управляет местом"
+      },
+      "owns": {
+        "domain": "Character",
+        "range": "Artifact",
+        "characteristics": [],
+        "label": "владеет"
+      },
+      "uses": {
+        "domain": "Character",
+        "range": "Artifact",
+        "characteristics": [],
+        "label": "использует"
+      },
+      "participatesIn": {
+        "domain": [
+          "Character",
+          "Group"
+        ],
+        "range": "Event",
+        "characteristics": [],
+        "label": "участвует в событии"
+      },
+      "opposes": {
+        "domain": "MythologicalEntity",
+        "range": "MythologicalEntity",
+        "characteristics": [
+          "symmetric",
+          "irreflexive"
+        ],
+        "label": "противостоит"
+      },
+      "causes": {
+        "domain": "Event",
+        "range": "Event",
+        "characteristics": [
+          "asymmetric",
+          "irreflexive"
+        ],
+        "label": "вызывает"
+      },
+      "relatedTo": {
+        "domain": "MythologicalEntity",
+        "range": "MythologicalEntity",
+        "characteristics": [
+          "symmetric",
+          "irreflexive"
+        ],
+        "label": "связан с"
+      },
+      "locatedIn": {
+        "domain": "Location",
+        "range": "World",
+        "characteristics": [
+          "functional"
+        ],
+        "label": "расположена в мире"
+      }
+    },
+    "validationNotes": [
+      "Существование id из subject/object в entities проверяется отдельно.",
+      "Проверка domain/range, глобальной уникальности id и межзаписных OWL-ограничений требует отдельной проверки."
+    ]
+  }
+}

@@ -1,0 +1,224 @@
+{
+  "entities": [
+    {
+      "id": "Ases",
+      "type": "Group",
+      "name": "Асы",
+      "description": "Группа богов скандинавского пантеона. Встречаются на Идавёлль-поле, о поясе мира могучем беседуют и вспоминают о славных событьях и рунах древних великого бога.",
+      "groupType": "божественная группа",
+      "purpose": "управление миром и его устройство"
+    },
+    {
+      "id": "Idavoll",
+      "type": "Location",
+      "name": "Идавёлль-поле",
+      "description": "Поле, где встречаются асы после гибели мира. Там снова найдутся в высокой траве тавлеи золотые, что им для игры служили когда-то.",
+      "locationType": "поле",
+      "geographicalDescription": "луговое пространство, место встреч асов"
+    },
+    {
+      "id": "Jormungandr",
+      "type": "Creature",
+      "name": "Ёрмунганд",
+      "description": "Мировой змей. «Пояс мира могучий», о котором беседуют асы на Идавёлль-поле.",
+      "gender": "мужской",
+      "creatureType": "мировой змей",
+      "origin": "порождение Локи"
+    },
+    {
+      "id": "Odin",
+      "type": "Deity",
+      "name": "Один",
+      "description": "Верховный бог. «Великий бог», чьи руны древние вспоминают асы. Хрофт — одно из его имён. Бальдр живёт у Хрофта в чертогах, в жилище богов.",
+      "gender": "мужской",
+      "origin": "сын Бора",
+      "domain": "мудрость, война, поэзия, смерть",
+      "aliases": "Хрофт"
+    },
+    {
+      "id": "Baldr",
+      "type": "Deity",
+      "name": "Бальдр",
+      "description": "Светлый бог, сын Одина и Фригг. Вернётся после гибели мира; жить будет с Хёдом у Хрофта в чертогах, в жилище богов.",
+      "gender": "мужской",
+      "origin": "сын Одина и Фригг",
+      "domain": "свет, красота"
+    },
+    {
+      "id": "Hod",
+      "type": "Deity",
+      "name": "Хёд",
+      "description": "Слепой бог, брат Бальдра. После гибели мира Бальдр будет жить с Хёдом у Хрофта в чертогах.",
+      "gender": "мужской",
+      "origin": "сын Одина",
+      "domain": "слепота, мрак"
+    },
+    {
+      "id": "Honir",
+      "type": "Deity",
+      "name": "Хёнир",
+      "description": "Загадочный бог. Берёт прут жеребьевый после гибели мира.",
+      "gender": "мужской",
+      "domain": "неясна"
+    },
+    {
+      "id": "Baldr_Hod_sons",
+      "type": "Group",
+      "name": "Сыновья Бальдра и Хёда",
+      "description": "Братьев обоих (Бальдра и Хёда?) сыновья живут в доме ветров (небе) после гибели мира.",
+      "groupType": "потомство богов",
+      "purpose": "жизнь в новом мире"
+    },
+    {
+      "id": "Gimle",
+      "type": "Location",
+      "name": "Гимле",
+      "description": "Место, где стоит чертог, солнца чудесней, сияя золотом. Там будут жить дружины верные, вечное счастье там суждено им.",
+      "locationType": "чертог",
+      "geographicalDescription": "место нового мира, сияющее золотом"
+    },
+    {
+      "id": "World_Ruler",
+      "type": "Deity",
+      "name": "Владыка мира",
+      "description": "Нисходит тогда мира владыка, правящий всем властелин могучий. В строфе 65 многие видят влияние христианства; точная идентификация неясна (возможно, Один или христианский Бог).",
+      "gender": "мужской",
+      "domain": "власть над миром"
+    },
+    {
+      "id": "Nidhogg",
+      "type": "Creature",
+      "name": "Нидхёгг",
+      "description": "Чёрный дракон, сверкающий змей с Тёмных Вершин. Несёт над полем, летя, под крыльями трупы. Пора вёльве исчезнуть.",
+      "gender": "мужской",
+      "creatureType": "дракон",
+      "origin": "Тёмные Вершины"
+    },
+    {
+      "id": "Dark_Peaks",
+      "type": "Location",
+      "name": "Тёмные Вершины",
+      "description": "Место, откуда прилетает Нидхёгг — чёрный дракон, сверкающий змей.",
+      "locationType": "горы",
+      "geographicalDescription": "тёмные горные вершины"
+    },
+    {
+      "id": "Wind_House",
+      "type": "Location",
+      "name": "Дом ветров",
+      "description": "Небо. Там живут сыновья братьев обоих (Бальдра и Хёда?) после гибели мира.",
+      "locationType": "небо",
+      "geographicalDescription": "небесная область"
+    },
+    {
+      "id": "Volva",
+      "type": "Character",
+      "name": "Вёльва",
+      "description": "Прорицательница, колдунья. Завершает прорицание: «пора ей исчезнуть» — ей, вёльве, которая говорит прорицание.",
+      "gender": "женский",
+      "origin": "великанского рода"
+    },
+    {
+      "id": "Voluspa",
+      "type": "Myth",
+      "name": "Прорицание вёльвы",
+      "narrative": "Строфы 60–66: асы встречаются на Идавёлль-поле после гибели мира; находят золотые тавлеи; Бальдр возвращается; Хёнир берёт прут жеребьевый; чертог на Гимле; нисходит владыка мира; Нидхёгг прилетает с Тёмных Вершин; вёльве пора исчезнуть.",
+      "theme": "эсхатология, возрождение мира"
+    },
+    {
+      "id": "Event_Ases_Reunion",
+      "type": "Event",
+      "name": "Встреча асов на Идавёлль-поле",
+      "description": "Встречаются асы на Идавёлль-поле, о поясе мира могучем беседуют и вспоминают о славных событьях и рунах древних великого бога. Снова найтись должны на лугу в высокой траве тавлеи золотые, что им для игры служили когда-то.",
+      "eventType": "событие после гибели мира",
+      "timePeriod": "после Рагнарёка",
+      "significance": "возрождение мира и памяти богов"
+    },
+    {
+      "id": "Event_Baldr_Return",
+      "type": "Event",
+      "name": "Возвращение Бальдра",
+      "description": "Заколосятся хлеба без посева, зло станет благом, Бальдр вернётся, жить будет с Хёдом у Хрофта в чертогах, в жилище богов.",
+      "eventType": "событие после гибели мира",
+      "timePeriod": "после Рагнарёка",
+      "significance": "возвращение светлого бога, торжество мира и справедливости"
+    },
+    {
+      "id": "Event_New_World",
+      "type": "Event",
+      "name": "Новый мир",
+      "description": "Заколосятся хлеба без посева, зло станет благом. Чертог солнца чудесней стоит на Гимле, сияя золотом; там будут жить дружины верные, вечное счастье там суждено им. Нисходит тогда мира владыка, правящий всем властелин могучий.",
+      "eventType": "космогоническое событие",
+      "timePeriod": "после Рагнарёка",
+      "significance": "второе рождение мира, торжество мира и справедливости"
+    },
+    {
+      "id": "Event_Nidhogg_Flight",
+      "type": "Event",
+      "name": "Полёт Нидхёгга",
+      "description": "Прилетает чёрный дракон, сверкающий змей с Тёмных Вершин; Нидхёгг несёт, над полем летя, под крыльями трупы. Пора вёльве исчезнуть.",
+      "eventType": "финальное событие",
+      "timePeriod": "конец прорицания",
+      "significance": "завершение прорицания, исчезновение вёльвы"
+    }
+  ],
+  "relations": [
+    { "subject": "Odin", "predicate": "memberOf", "object": "Ases" },
+    { "subject": "Baldr", "predicate": "memberOf", "object": "Ases" },
+    { "subject": "Hod", "predicate": "memberOf", "object": "Ases" },
+    { "subject": "Honir", "predicate": "memberOf", "object": "Ases" },
+    { "subject": "World_Ruler", "predicate": "memberOf", "object": "Ases" },
+
+    { "subject": "Odin", "predicate": "parentOf", "object": "Baldr" },
+    { "subject": "Odin", "predicate": "parentOf", "object": "Hod" },
+    { "subject": "Baldr", "predicate": "childOf", "object": "Odin" },
+    { "subject": "Hod", "predicate": "childOf", "object": "Odin" },
+    { "subject": "Baldr", "predicate": "relatedTo", "object": "Hod" },
+    { "subject": "Baldr", "predicate": "relatedTo", "object": "Baldr_Hod_sons" },
+    { "subject": "Hod", "predicate": "relatedTo", "object": "Baldr_Hod_sons" },
+    { "subject": "Jormungandr", "predicate": "relatedTo", "object": "Ases" },
+
+    { "subject": "Idavoll", "predicate": "locatedIn", "object": "Asgard" },
+    { "subject": "Gimle", "predicate": "locatedIn", "object": "Asgard" },
+    { "subject": "Wind_House", "predicate": "locatedIn", "object": "Asgard" },
+    { "subject": "Dark_Peaks", "predicate": "locatedIn", "object": "Helheim" },
+    { "subject": "Nidhogg", "predicate": "livesIn", "object": "Dark_Peaks" },
+    { "subject": "Baldr", "predicate": "livesIn", "object": "Gimle" },
+    { "subject": "Hod", "predicate": "livesIn", "object": "Gimle" },
+    { "subject": "Baldr_Hod_sons", "predicate": "livesIn", "object": "Wind_House" },
+
+    { "subject": "Ases", "predicate": "participatesIn", "object": "Event_Ases_Reunion" },
+    { "subject": "Odin", "predicate": "participatesIn", "object": "Event_Ases_Reunion" },
+    { "subject": "Baldr", "predicate": "participatesIn", "object": "Event_Baldr_Return" },
+    { "subject": "Hod", "predicate": "participatesIn", "object": "Event_Baldr_Return" },
+    { "subject": "Odin", "predicate": "participatesIn", "object": "Event_Baldr_Return" },
+    { "subject": "Honir", "predicate": "participatesIn", "object": "Event_New_World" },
+    { "subject": "World_Ruler", "predicate": "participatesIn", "object": "Event_New_World" },
+    { "subject": "Baldr_Hod_sons", "predicate": "participatesIn", "object": "Event_New_World" },
+    { "subject": "Nidhogg", "predicate": "participatesIn", "object": "Event_Nidhogg_Flight" },
+    { "subject": "Volva", "predicate": "participatesIn", "object": "Event_Nidhogg_Flight" },
+
+    { "subject": "Event_Ases_Reunion", "predicate": "causes", "object": "Event_Baldr_Return" },
+    { "subject": "Event_Baldr_Return", "predicate": "causes", "object": "Event_New_World" },
+    { "subject": "Event_New_World", "predicate": "causes", "object": "Event_Nidhogg_Flight" },
+
+    { "subject": "Ases", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Idavoll", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Jormungandr", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Odin", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Baldr", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Hod", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Honir", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Baldr_Hod_sons", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Gimle", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "World_Ruler", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Nidhogg", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Dark_Peaks", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Wind_House", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Volva", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Event_Ases_Reunion", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Event_Baldr_Return", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Event_New_World", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Event_Nidhogg_Flight", "predicate": "appearsIn", "object": "Voluspa" }
+  ]
+}

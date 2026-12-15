@@ -1,0 +1,322 @@
+{
+  "head": {
+    "vars": [
+      "event1",
+      "event2"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "event1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Gullinkambi_Crow"
+        },
+        "event2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Heimdall_Trumpet"
+        }
+      },
+      {
+        "event1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Gullinkambi_Crow"
+        },
+        "event2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Yggdrasil_Tremble"
+        }
+      },
+      {
+        "event1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Dwarfs_Clay"
+        },
+        "event2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_First_Humans"
+        }
+      },
+      {
+        "event1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Time_Ordering"
+        },
+        "event2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_GoldenAge"
+        }
+      },
+      {
+        "event1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Time_Ordering"
+        },
+        "event2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_DwarfsCreation"
+        }
+      },
+      {
+        "event1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_GoldenAge"
+        },
+        "event2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_DwarfsCreation"
+        }
+      },
+      {
+        "event1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_New_World"
+        },
+        "event2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Nidhogg_Flight"
+        }
+      },
+      {
+        "event1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Ragnarok_Battle"
+        },
+        "event2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_World_Rebirth"
+        }
+      },
+      {
+        "event1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Ragnarok_Battle"
+        },
+        "event2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_World_Burning"
+        }
+      },
+      {
+        "event1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Ragnarok_Battle"
+        },
+        "event2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Odin_Death"
+        }
+      },
+      {
+        "event1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Ragnarok_Battle"
+        },
+        "event2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Thor_Death"
+        }
+      },
+      {
+        "event1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Gods_Council_War"
+        },
+        "event2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_First_War"
+        }
+      },
+      {
+        "event1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Gods_Council_War"
+        },
+        "event2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Gods_Council_Fortress"
+        }
+      },
+      {
+        "event1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Gods_Council_War"
+        },
+        "event2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Thor_Battle"
+        }
+      },
+      {
+        "event1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_First_War"
+        },
+        "event2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Gods_Council_Fortress"
+        }
+      },
+      {
+        "event1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_First_War"
+        },
+        "event2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Thor_Battle"
+        }
+      },
+      {
+        "event1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Heimdall_Trumpet"
+        },
+        "event2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Yggdrasil_Tremble"
+        }
+      },
+      {
+        "event1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Fenrir_Birth"
+        },
+        "event2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Garm_Bark"
+        }
+      },
+      {
+        "event1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_World_Burning"
+        },
+        "event2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_World_Rebirth"
+        }
+      },
+      {
+        "event1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Ases_Reunion"
+        },
+        "event2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_New_World"
+        }
+      },
+      {
+        "event1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Ases_Reunion"
+        },
+        "event2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Nidhogg_Flight"
+        }
+      },
+      {
+        "event1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Ases_Reunion"
+        },
+        "event2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Baldr_Return"
+        }
+      },
+      {
+        "event1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Baldr_Return"
+        },
+        "event2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_New_World"
+        }
+      },
+      {
+        "event1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Baldr_Return"
+        },
+        "event2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Nidhogg_Flight"
+        }
+      },
+      {
+        "event1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Gods_Council_Fortress"
+        },
+        "event2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Thor_Battle"
+        }
+      },
+      {
+        "event1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Baldr_Death"
+        },
+        "event2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Loki_Punishment"
+        }
+      },
+      {
+        "event1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Baldr_Death"
+        },
+        "event2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Vali_Revenge"
+        }
+      },
+      {
+        "event1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Odin_Death"
+        },
+        "event2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_World_Rebirth"
+        }
+      },
+      {
+        "event1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Odin_Death"
+        },
+        "event2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_World_Burning"
+        }
+      },
+      {
+        "event1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Thor_Death"
+        },
+        "event2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_World_Rebirth"
+        }
+      },
+      {
+        "event1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Thor_Death"
+        },
+        "event2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_World_Burning"
+        }
+      }
+    ]
+  }
+}

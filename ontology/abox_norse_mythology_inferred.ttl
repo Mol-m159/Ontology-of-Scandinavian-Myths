@@ -1,0 +1,1984 @@
+@prefix : <http://example.org/norse-mythology#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://example.org/norse-mythology> a owl:Ontology ;
+    rdfs:label "Онтология скандинавской мифологии"@ru ;
+    rdfs:comment "T-Box: классы, атрибуты, отношения и логические характеристики."@ru ;
+    owl:sameAs <http://example.org/norse-mythology> .
+
+:Dwarfs a _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db12,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        _:nfaedf44402414157987adcc5e20a6e4db9,
+        :Group,
+        :MythologicalEntity,
+        owl:Thing ;
+    :appearsIn :Voluspa ;
+    :description "Племя карликов, созданное богами из крови Бримира и кости Блаина."@ru ;
+    :groupType "мифологический народ"@ru ;
+    :name "Карлики (цверги)"@ru ;
+    :purpose "создание и владение сокровищами"@ru ;
+    owl:sameAs :Dwarfs .
+
+:Event_Time_Ordering a _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        :Event,
+        :MythologicalEntity,
+        owl:Thing ;
+    :appearsIn :Voluspa ;
+    :causes :Event_GoldenAge ;
+    :description "Боги сели на троны могущества и стали совещаться; назвали ночь и дали прозвища её отпрыскам — вечеру, утру и середине дня, чтобы исчислять время."@ru ;
+    :eventType "космогоническое событие"@ru ;
+    :name "Упорядочение времени"@ru ;
+    :significance "установление счёта времени"@ru ;
+    :timePeriod "начало времён"@ru ;
+    owl:sameAs :Event_Time_Ordering .
+
+:Giantess_1 a _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db12,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        _:nfaedf44402414157987adcc5e20a6e4db9,
+        :Character,
+        :Creature,
+        :MythologicalEntity,
+        owl:Thing ;
+    :appearsIn :Voluspa ;
+    :creatureType "великанша"@ru ;
+    :description "Одна из трёх могучих дев из Ётунхейма, явившихся в золотой век. Точная идентификация неясна."@ru ;
+    :gender "женский"@ru ;
+    :memberOf :Giantesses ;
+    :name "Великанша (первая)"@ru ;
+    :origin "Ётунхейм"@ru ;
+    :participatesIn :Event_GoldenAge ;
+    owl:sameAs :Giantess_1 .
+
+:Giantess_2 a _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db12,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        _:nfaedf44402414157987adcc5e20a6e4db9,
+        :Character,
+        :Creature,
+        :MythologicalEntity,
+        owl:Thing ;
+    :appearsIn :Voluspa ;
+    :creatureType "великанша"@ru ;
+    :description "Одна из трёх могучих дев из Ётунхейма."@ru ;
+    :gender "женский"@ru ;
+    :memberOf :Giantesses ;
+    :name "Великанша (вторая)"@ru ;
+    :origin "Ётунхейм"@ru ;
+    :participatesIn :Event_GoldenAge ;
+    owl:sameAs :Giantess_2 .
+
+:Giantess_3 a _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db12,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        _:nfaedf44402414157987adcc5e20a6e4db9,
+        :Character,
+        :Creature,
+        :MythologicalEntity,
+        owl:Thing ;
+    :appearsIn :Voluspa ;
+    :creatureType "великанша"@ru ;
+    :description "Одна из трёх могучих дев из Ётунхейма."@ru ;
+    :gender "женский"@ru ;
+    :memberOf :Giantesses ;
+    :name "Великанша (третья)"@ru ;
+    :origin "Ётунхейм"@ru ;
+    :participatesIn :Event_GoldenAge ;
+    owl:sameAs :Giantess_3 .
+
+:Idavoll a _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        :Location,
+        :MythologicalEntity,
+        :Place,
+        owl:Thing ;
+    :appearsIn :Voluspa ;
+    :description "Поле, где встретились асы и начали строить капища, ковать сокровища и создавать орудия."@ru ;
+    :geographicalDescription "луговое пространство, место встреч асов"@ru ;
+    :locationType "поле, место собраний богов"@ru ;
+    :name "Идавёлль-поле"@ru ;
+    owl:sameAs :Idavoll .
+
+:Jotunheim a _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        :MythologicalEntity,
+        :Place,
+        :World,
+        owl:Thing ;
+    :appearsIn :Voluspa ;
+    :characteristics "находится за пределами Мидгарда"@ru ;
+    :cosmologicalRole "мир великанов"@ru ;
+    :description "Жилище или страна великанов (ётунов)."@ru ;
+    :name "Ётунхейм"@ru ;
+    owl:sameAs :Jotunheim .
+
+:Midgard a _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        :MythologicalEntity,
+        :Place,
+        :World,
+        owl:Thing ;
+    :appearsIn :Voluspa ;
+    :characteristics "создан сынами Бора; ограждён от внешних сил"@ru ;
+    :cosmologicalRole "срединный мир, обитель людей"@ru ;
+    :description "Мир, обитаемый людьми. Буквально — «средняя ограда, среднее огороженное пространство»."@ru ;
+    :name "Мидгард"@ru ;
+    owl:sameAs :Midgard .
+
+:Source_Edda_1975 a _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        :Source,
+        owl:Thing ;
+    :author "А. И. Корсун (перевод), М. И. Стеблин-Каменский (примечания)"@ru ;
+    :describes :Voluspa ;
+    :description "Издание в серии «Библиотека всемирной литературы», т. 9. Перевод А. И. Корсуна, примечания М. И. Стеблин-Каменского."@ru ;
+    :language "ru"^^xsd:language ;
+    :name "Беовульф. Старшая Эдда. Песнь о Нибелунгах"@ru ;
+    :publicationDate "1975"^^xsd:gYear ;
+    :sourceType "книга"@ru ;
+    owl:sameAs :Source_Edda_1975 .
+
+:Yggdrasil a _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        :MythologicalEntity,
+        :Place,
+        owl:Thing ;
+    :appearsIn :Voluspa ;
+    :description "Мировое древо, ясень. Буквально — «конь Одина». Его ветви раскинуты над всем миром и кладут ему предел в пространстве. Один повесился на этом древе, чтобы приобрести тайные знания."@ru ;
+    :name "Иггдрасиль"@ru ;
+    owl:sameAs :Yggdrasil .
+
+rdf:HTML a rdfs:Datatype ;
+    owl:sameAs rdf:HTML .
+
+rdf:PlainLiteral a rdfs:Datatype ;
+    owl:sameAs rdf:PlainLiteral .
+
+rdf:XMLLiteral a rdfs:Datatype ;
+    owl:sameAs rdf:XMLLiteral .
+
+rdf:first owl:sameAs rdf:first .
+
+rdf:rest owl:sameAs rdf:rest .
+
+rdf:type owl:sameAs rdf:type .
+
+rdfs:Literal a rdfs:Datatype ;
+    owl:sameAs rdfs:Literal .
+
+rdfs:comment a owl:AnnotationProperty ;
+    owl:sameAs rdfs:comment .
+
+rdfs:domain owl:sameAs rdfs:domain .
+
+rdfs:isDefinedBy a owl:AnnotationProperty ;
+    owl:sameAs rdfs:isDefinedBy .
+
+rdfs:label a owl:AnnotationProperty ;
+    owl:sameAs rdfs:label .
+
+rdfs:range owl:sameAs rdfs:range .
+
+rdfs:seeAlso a owl:AnnotationProperty ;
+    owl:sameAs rdfs:seeAlso .
+
+rdfs:subClassOf owl:sameAs rdfs:subClassOf .
+
+rdfs:subPropertyOf owl:sameAs rdfs:subPropertyOf .
+
+xsd:NCName a rdfs:Datatype ;
+    owl:sameAs xsd:NCName .
+
+xsd:NMTOKEN a rdfs:Datatype ;
+    owl:sameAs xsd:NMTOKEN .
+
+xsd:Name a rdfs:Datatype ;
+    owl:sameAs xsd:Name .
+
+xsd:anyURI a rdfs:Datatype ;
+    owl:sameAs xsd:anyURI .
+
+xsd:base64Binary a rdfs:Datatype ;
+    owl:sameAs xsd:base64Binary .
+
+xsd:boolean a rdfs:Datatype ;
+    owl:sameAs xsd:boolean .
+
+xsd:byte a rdfs:Datatype ;
+    owl:sameAs xsd:byte .
+
+xsd:date a rdfs:Datatype ;
+    owl:sameAs xsd:date .
+
+xsd:dateTime a rdfs:Datatype ;
+    owl:sameAs xsd:dateTime .
+
+xsd:dateTimeStamp a rdfs:Datatype ;
+    owl:sameAs xsd:dateTimeStamp .
+
+xsd:decimal a rdfs:Datatype ;
+    owl:sameAs xsd:decimal .
+
+xsd:double a rdfs:Datatype ;
+    owl:sameAs xsd:double .
+
+xsd:float a rdfs:Datatype ;
+    owl:sameAs xsd:float .
+
+xsd:hexBinary a rdfs:Datatype ;
+    owl:sameAs xsd:hexBinary .
+
+xsd:int a rdfs:Datatype ;
+    owl:sameAs xsd:int .
+
+xsd:integer a rdfs:Datatype ;
+    owl:sameAs xsd:integer .
+
+xsd:long a rdfs:Datatype ;
+    owl:sameAs xsd:long .
+
+xsd:negativeInteger a rdfs:Datatype ;
+    owl:sameAs xsd:negativeInteger .
+
+xsd:nonNegativeInteger a rdfs:Datatype ;
+    owl:sameAs xsd:nonNegativeInteger .
+
+xsd:nonPositiveInteger a rdfs:Datatype ;
+    owl:sameAs xsd:nonPositiveInteger .
+
+xsd:positiveInteger a rdfs:Datatype ;
+    owl:sameAs xsd:positiveInteger .
+
+xsd:short a rdfs:Datatype ;
+    owl:sameAs xsd:short .
+
+xsd:time a rdfs:Datatype ;
+    owl:sameAs xsd:time .
+
+xsd:unsignedByte a rdfs:Datatype ;
+    owl:sameAs xsd:unsignedByte .
+
+xsd:unsignedInt a rdfs:Datatype ;
+    owl:sameAs xsd:unsignedInt .
+
+xsd:unsignedLong a rdfs:Datatype ;
+    owl:sameAs xsd:unsignedLong .
+
+xsd:unsignedShort a rdfs:Datatype ;
+    owl:sameAs xsd:unsignedShort .
+
+owl:backwardCompatibleWith a owl:AnnotationProperty ;
+    owl:sameAs owl:backwardCompatibleWith .
+
+owl:deprecated a owl:AnnotationProperty ;
+    owl:sameAs owl:deprecated .
+
+owl:equivalentClass owl:sameAs owl:equivalentClass .
+
+owl:equivalentProperty owl:sameAs owl:equivalentProperty .
+
+owl:incompatibleWith a owl:AnnotationProperty ;
+    owl:sameAs owl:incompatibleWith .
+
+owl:inverseOf owl:sameAs owl:inverseOf .
+
+owl:priorVersion a owl:AnnotationProperty ;
+    owl:sameAs owl:priorVersion .
+
+owl:sameAs owl:sameAs owl:sameAs .
+
+owl:unionOf owl:sameAs owl:unionOf .
+
+owl:versionInfo a owl:AnnotationProperty ;
+    owl:sameAs owl:versionInfo .
+
+:Gjallarhorn a _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        :Artifact,
+        :MythologicalEntity,
+        owl:Thing ;
+    :appearsIn :Voluspa ;
+    :artifactType "рог"@ru ;
+    :description "Рог Хеймдалля, в который он затрубит перед гибелью богов."@ru ;
+    :material "не указан"@ru ;
+    :name "Гьяллархорн"@ru ;
+    :properties "звук рога возвещает начало Рагнарёка"@ru ;
+    owl:sameAs :Gjallarhorn .
+
+:Gungnir a _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        :Artifact,
+        :MythologicalEntity,
+        :Weapon,
+        owl:Thing ;
+    :appearsIn :Voluspa ;
+    :artifactType "копьё"@ru ;
+    :description "Копьё Одина."@ru ;
+    :material "не указан"@ru ;
+    :name "Гунгнир"@ru ;
+    :properties "символ власти Одина"@ru ;
+    :specialAbilities "не указаны в тексте"@ru ;
+    :weaponType "копьё"@ru ;
+    owl:sameAs :Gungnir .
+
+:People a _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db12,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        _:nfaedf44402414157987adcc5e20a6e4db9,
+        :Group,
+        :MythologicalEntity,
+        owl:Thing ;
+    :appearsIn :Voluspa ;
+    :description "Люди, называемые детьми Хеймдалля."@ru ;
+    :groupType "народ"@ru ;
+    :name "Люди (дети Хеймдалля)"@ru ;
+    :purpose "население Мидгарда"@ru ;
+    :relatedTo :Heimdall ;
+    owl:sameAs :People .
+
+:Ve a _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db12,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        _:nfaedf44402414157987adcc5e20a6e4db9,
+        :Character,
+        :Deity,
+        :MythologicalEntity,
+        owl:Thing ;
+    :appearsIn :Voluspa ;
+    :childOf :Bor ;
+    :description "Брат Одина, сын Бора. Участвовал вместе с Одином и Вили в создании Мидгарда."@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Ases ;
+    :name "Ве"@ru ;
+    :origin "сын Бора"@ru ;
+    :participatesIn :Event_Creation_Midgard ;
+    owl:sameAs :Ve .
+
+:Vili a _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db12,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        _:nfaedf44402414157987adcc5e20a6e4db9,
+        :Character,
+        :Deity,
+        :MythologicalEntity,
+        owl:Thing ;
+    :appearsIn :Voluspa ;
+    :childOf :Bor ;
+    :description "Брат Одина, сын Бора. Участвовал вместе с Одином и Ве в создании Мидгарда."@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Ases ;
+    :name "Вили"@ru ;
+    :origin "сын Бора"@ru ;
+    :participatesIn :Event_Creation_Midgard ;
+    owl:sameAs :Vili .
+
+:Volva a _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db12,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        _:nfaedf44402414157987adcc5e20a6e4db9,
+        :Character,
+        :MythologicalEntity,
+        owl:Thing ;
+    :aliases "прорицательница, колдунья"@ru ;
+    :appearsIn :Voluspa ;
+    :description "Прорицательница, колдунья. От её лица ведётся повествование в «Прорицании вёльвы». Она вещает, выполняя просьбу Одина."@ru ;
+    :gender "женский"@ru ;
+    :name "Вёльва"@ru ;
+    :origin "великанского рода (породили её великаны)"@ru ;
+    :relatedTo :Odin ;
+    owl:sameAs :Volva .
+
+:Ymir a _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db12,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        _:nfaedf44402414157987adcc5e20a6e4db9,
+        :Character,
+        :Creature,
+        :MythologicalEntity,
+        owl:Thing ;
+    :abilities "его тело послужило материалом для создания мира"@ru ;
+    :aliases "Бримир, Блаин"@ru ;
+    :appearance "огромный великан"@ru ;
+    :appearsIn :Voluspa ;
+    :creatureType "великан, первосущество"@ru ;
+    :description "Древнейший из великанов, первосущество. Из его тела был создан мир. Отождествляется с Бримиром и, возможно, Блаином."@ru ;
+    :gender "мужской"@ru ;
+    :name "Имир"@ru ;
+    :origin "рождён до века"@ru ;
+    :relatedTo :Odin ;
+    owl:sameAs :Ymir .
+
+xsd:normalizedString a rdfs:Datatype ;
+    owl:sameAs xsd:normalizedString .
+
+xsd:string a rdfs:Datatype ;
+    owl:sameAs xsd:string .
+
+xsd:token a rdfs:Datatype ;
+    owl:sameAs xsd:token .
+
+owl:FunctionalProperty owl:sameAs owl:FunctionalProperty .
+
+owl:Ontology owl:sameAs owl:Ontology .
+
+"1975"^^xsd:gYear a xsd:gYear ;
+    owl:sameAs "1975"^^xsd:gYear .
+
+"ru"^^xsd:language a xsd:language,
+        xsd:normalizedString,
+        xsd:string,
+        xsd:token ;
+    owl:sameAs "ru"^^xsd:language .
+
+"T-Box: классы, атрибуты, отношения и логические характеристики."@ru owl:sameAs "T-Box: классы, атрибуты, отношения и логические характеристики."@ru .
+
+"А. И. Корсун (перевод), М. И. Стеблин-Каменский (примечания)"@ru a rdf:langString ;
+    owl:sameAs "А. И. Корсун (перевод), М. И. Стеблин-Каменский (примечания)"@ru .
+
+"Артефакт"@ru owl:sameAs "Артефакт"@ru .
+
+"Асы"@ru a rdf:langString ;
+    owl:sameAs "Асы"@ru .
+
+"Асы встретились на Идавёлль-поле, строили капища, ковали сокровища, создали клещи и орудия. На лугу веселились, играли в тавлеи, всё у них было только из золота — пока не явились три великанши из Ётунхейма."@ru a rdf:langString ;
+    owl:sameAs "Асы встретились на Идавёлль-поле, строили капища, ковали сокровища, создали клещи и орудия. На лугу веселились, играли в тавлеи, всё у них было только из золота — пока не явились три великанши из Ётунхейма."@ru .
+
+"Беовульф. Старшая Эдда. Песнь о Нибелунгах"@ru a rdf:langString ;
+    owl:sameAs "Беовульф. Старшая Эдда. Песнь о Нибелунгах"@ru .
+
+"Боги сели на троны могущества и стали совещаться; назвали ночь и дали прозвища её отпрыскам — вечеру, утру и середине дня, чтобы исчислять время."@ru a rdf:langString ;
+    owl:sameAs "Боги сели на троны могущества и стали совещаться; назвали ночь и дали прозвища её отпрыскам — вечеру, утру и середине дня, чтобы исчислять время."@ru .
+
+"Боги совещались, кто должен создать племя карликов из крови Бримира и кости Блаина."@ru a rdf:langString ;
+    owl:sameAs "Боги совещались, кто должен создать племя карликов из крови Бримира и кости Блаина."@ru .
+
+"Божество"@ru owl:sameAs "Божество"@ru .
+
+"Бор"@ru a rdf:langString ;
+    owl:sameAs "Бор"@ru .
+
+"Брат Одина, сын Бора. Участвовал вместе с Одином и Ве в создании Мидгарда."@ru a rdf:langString ;
+    owl:sameAs "Брат Одина, сын Бора. Участвовал вместе с Одином и Ве в создании Мидгарда."@ru .
+
+"Брат Одина, сын Бора. Участвовал вместе с Одином и Вили в создании Мидгарда."@ru a rdf:langString ;
+    owl:sameAs "Брат Одина, сын Бора. Участвовал вместе с Одином и Вили в создании Мидгарда."@ru .
+
+"Бримир, Блаин"@ru a rdf:langString ;
+    owl:sameAs "Бримир, Блаин"@ru .
+
+"Ве"@ru a rdf:langString ;
+    owl:sameAs "Ве"@ru .
+
+"Великанша (вторая)"@ru a rdf:langString ;
+    owl:sameAs "Великанша (вторая)"@ru .
+
+"Великанша (первая)"@ru a rdf:langString ;
+    owl:sameAs "Великанша (первая)"@ru .
+
+"Великанша (третья)"@ru a rdf:langString ;
+    owl:sameAs "Великанша (третья)"@ru .
+
+"Верховный бог скандинавского пантеона, сын Бора, брат Вили и Ве. Бог мудрости, войны, поэзии и смерти."@ru a rdf:langString ;
+    owl:sameAs "Верховный бог скандинавского пантеона, сын Бора, брат Вили и Ве. Бог мудрости, войны, поэзии и смерти."@ru .
+
+"Вили"@ru a rdf:langString ;
+    owl:sameAs "Вили"@ru .
+
+"Всеотец"@ru a rdf:langString ;
+    owl:sameAs "Всеотец"@ru .
+
+"Вёльва"@ru a rdf:langString ;
+    owl:sameAs "Вёльва"@ru .
+
+"Герой"@ru owl:sameAs "Герой"@ru .
+
+"Группа"@ru owl:sameAs "Группа"@ru .
+
+"Группа богов скандинавского пантеона, к которой принадлежат Один, Хеймдалль, Бор, Вили, Ве и др."@ru a rdf:langString ;
+    owl:sameAs "Группа богов скандинавского пантеона, к которой принадлежат Один, Хеймдалль, Бор, Вили, Ве и др."@ru .
+
+"Гунгнир"@ru a rdf:langString ;
+    owl:sameAs "Гунгнир"@ru .
+
+"Гьяллархорн"@ru a rdf:langString ;
+    owl:sameAs "Гьяллархорн"@ru .
+
+"Древнейший из великанов, первосущество. Из его тела был создан мир. Отождествляется с Бримиром и, возможно, Блаином."@ru a rdf:langString ;
+    owl:sameAs "Древнейший из великанов, первосущество. Из его тела был создан мир. Отождествляется с Бримиром и, возможно, Блаином."@ru .
+
+"Жилище или страна великанов (ётунов)."@ru a rdf:langString ;
+    owl:sameAs "Жилище или страна великанов (ётунов)."@ru .
+
+"Золотой век"@ru a rdf:langString ;
+    owl:sameAs "Золотой век"@ru .
+
+"Иггдрасиль"@ru a rdf:langString ;
+    owl:sameAs "Иггдрасиль"@ru .
+
+"Идавёлль-поле"@ru a rdf:langString ;
+    owl:sameAs "Идавёлль-поле"@ru .
+
+"Издание в серии «Библиотека всемирной литературы», т. 9. Перевод А. И. Корсуна, примечания М. И. Стеблин-Каменского."@ru a rdf:langString ;
+    owl:sameAs "Издание в серии «Библиотека всемирной литературы», т. 9. Перевод А. И. Корсуна, примечания М. И. Стеблин-Каменского."@ru .
+
+"Имир"@ru a rdf:langString ;
+    owl:sameAs "Имир"@ru .
+
+"Источник"@ru owl:sameAs "Источник"@ru .
+
+"Карлики (цверги)"@ru a rdf:langString ;
+    owl:sameAs "Карлики (цверги)"@ru .
+
+"Копьё Одина."@ru a rdf:langString ;
+    owl:sameAs "Копьё Одина."@ru .
+
+"Локация"@ru owl:sameAs "Локация"@ru .
+
+"Люди (дети Хеймдалля)"@ru a rdf:langString ;
+    owl:sameAs "Люди (дети Хеймдалля)"@ru .
+
+"Люди, называемые детьми Хеймдалля."@ru a rdf:langString ;
+    owl:sameAs "Люди, называемые детьми Хеймдалля."@ru .
+
+"Место"@ru owl:sameAs "Место"@ru .
+
+"Мидгард"@ru a rdf:langString ;
+    owl:sameAs "Мидгард"@ru .
+
+"Мир, обитаемый людьми. Буквально — «средняя ограда, среднее огороженное пространство»."@ru a rdf:langString ;
+    owl:sameAs "Мир, обитаемый людьми. Буквально — «средняя ограда, среднее огороженное пространство»."@ru .
+
+"Мировое древо, ясень. Буквально — «конь Одина». Его ветви раскинуты над всем миром и кладут ему предел в пространстве. Один повесился на этом древе, чтобы приобрести тайные знания."@ru a rdf:langString ;
+    owl:sameAs "Мировое древо, ясень. Буквально — «конь Одина». Его ветви раскинуты над всем миром и кладут ему предел в пространстве. Один повесился на этом древе, чтобы приобрести тайные знания."@ru .
+
+"Миф"@ru owl:sameAs "Миф"@ru .
+
+"Мифологическая сущность"@ru owl:sameAs "Мифологическая сущность"@ru .
+
+"Мифологический мир"@ru owl:sameAs "Мифологический мир"@ru .
+
+"Мифологическое существо"@ru owl:sameAs "Мифологическое существо"@ru .
+
+"Могучие девы из Ётунхейма, явившиеся в золотой век. Неясно, кто они, но, видимо, это не три норны."@ru a rdf:langString ;
+    owl:sameAs "Могучие девы из Ётунхейма, явившиеся в золотой век. Неясно, кто они, но, видимо, это не три норны."@ru .
+
+"Общая категория мифологических сущностей; имеет имя и описание."@ru owl:sameAs "Общая категория мифологических сущностей; имеет имя и описание."@ru .
+
+"Один"@ru a rdf:langString ;
+    owl:sameAs "Один"@ru .
+
+"Одна из трёх могучих дев из Ётунхейма, явившихся в золотой век. Точная идентификация неясна."@ru a rdf:langString ;
+    owl:sameAs "Одна из трёх могучих дев из Ётунхейма, явившихся в золотой век. Точная идентификация неясна."@ru .
+
+"Онтология скандинавской мифологии"@ru owl:sameAs "Онтология скандинавской мифологии"@ru .
+
+"Оружие"@ru owl:sameAs "Оружие"@ru .
+
+"Отец Одина, Вили и Ве. Один из первых богов."@ru a rdf:langString ;
+    owl:sameAs "Отец Одина, Вили и Ве. Один из первых богов."@ru .
+
+"Персонаж"@ru owl:sameAs "Персонаж"@ru .
+
+"Песнь вложена в уста вёльвы, которая вещает по просьбе Одина. Она рассказывает о прошлом (сотворение мира, золотой век) и о будущем (гибель богов и возрождение мира)."@ru a rdf:langString ;
+    owl:sameAs "Песнь вложена в уста вёльвы, которая вещает по просьбе Одина. Она рассказывает о прошлом (сотворение мира, золотой век) и о будущем (гибель богов и возрождение мира)."@ru .
+
+"Племя карликов, созданное богами из крови Бримира и кости Блаина."@ru a rdf:langString ;
+    owl:sameAs "Племя карликов, созданное богами из крови Бримира и кости Блаина."@ru .
+
+"Поле, где встретились асы и начали строить капища, ковать сокровища и создавать орудия."@ru a rdf:langString ;
+    owl:sameAs "Поле, где встретились асы и начали строить капища, ковать сокровища и создавать орудия."@ru .
+
+"Прорицание вёльвы"@ru a rdf:langString ;
+    owl:sameAs "Прорицание вёльвы"@ru .
+
+"Прорицательница, колдунья. От её лица ведётся повествование в «Прорицании вёльвы». Она вещает, выполняя просьбу Одина."@ru a rdf:langString ;
+    owl:sameAs "Прорицательница, колдунья. От её лица ведётся повествование в «Прорицании вёльвы». Она вещает, выполняя просьбу Одина."@ru .
+
+"Рог Хеймдалля, в который он затрубит перед гибелью богов."@ru a rdf:langString ;
+    owl:sameAs "Рог Хеймдалля, в который он затрубит перед гибелью богов."@ru .
+
+"Самая знаменитая песнь «Старшей Эдды», содержащая картину истории мира от сотворения до гибели богов и второго рождения."@ru a rdf:langString ;
+    owl:sameAs "Самая знаменитая песнь «Старшей Эдды», содержащая картину истории мира от сотворения до гибели богов и второго рождения."@ru .
+
+"Событие"@ru owl:sameAs "Событие"@ru .
+
+"Создание Мидгарда"@ru a rdf:langString ;
+    owl:sameAs "Создание Мидгарда"@ru .
+
+"Создание племени карликов"@ru a rdf:langString ;
+    owl:sameAs "Создание племени карликов"@ru .
+
+"Страж богов, «светлейший из асов». Родился от девяти матерей. Перед гибелью богов затрубит в свой рог."@ru a rdf:langString ;
+    owl:sameAs "Страж богов, «светлейший из асов». Родился от девяти матерей. Перед гибелью богов затрубит в свой рог."@ru .
+
+"Сыны Бора (Один, Вили, Ве) создали великолепный Мидгард, подняли землю, после чего солнце с юга осветило камни и на земле выросли зелёные травы."@ru a rdf:langString ;
+    owl:sameAs "Сыны Бора (Один, Вили, Ве) создали великолепный Мидгард, подняли землю, после чего солнце с юга осветило камни и на земле выросли зелёные травы."@ru .
+
+"Три великанши"@ru a rdf:langString ;
+    owl:sameAs "Три великанши"@ru .
+
+"Упорядочение времени"@ru a rdf:langString ;
+    owl:sameAs "Упорядочение времени"@ru .
+
+"Хеймдалль"@ru a rdf:langString ;
+    owl:sameAs "Хеймдалль"@ru .
+
+"автор источника"@ru owl:sameAs "автор источника"@ru .
+
+"альтернативное имя"@ru owl:sameAs "альтернативное имя"@ru .
+
+"божественная группа"@ru a rdf:langString ;
+    owl:sameAs "божественная группа"@ru .
+
+"великан, первосущество"@ru a rdf:langString ;
+    owl:sameAs "великан, первосущество"@ru .
+
+"великанского рода (породили её великаны)"@ru a rdf:langString ;
+    owl:sameAs "великанского рода (породили её великаны)"@ru .
+
+"владеет"@ru owl:sameAs "владеет"@ru .
+
+"внешний вид"@ru owl:sameAs "внешний вид"@ru .
+
+"временной период"@ru owl:sameAs "временной период"@ru .
+
+"всеведение, способность к перевоплощению, власть над валькириями"@ru a rdf:langString ;
+    owl:sameAs "всеведение, способность к перевоплощению, власть над валькириями"@ru .
+
+"входит в группу"@ru owl:sameAs "входит в группу"@ru .
+
+"вызывает"@ru owl:sameAs "вызывает"@ru .
+
+"географическое описание"@ru owl:sameAs "географическое описание"@ru .
+
+"год публикации"@ru owl:sameAs "год публикации"@ru .
+
+"группа великанш"@ru a rdf:langString ;
+    owl:sameAs "группа великанш"@ru .
+
+"его тело послужило материалом для создания мира"@ru a rdf:langString ;
+    owl:sameAs "его тело послужило материалом для создания мира"@ru .
+
+"звук рога возвещает начало Рагнарёка"@ru a rdf:langString ;
+    owl:sameAs "звук рога возвещает начало Рагнарёка"@ru .
+
+"значимость события"@ru owl:sameAs "значимость события"@ru .
+
+"известные деяния"@ru owl:sameAs "известные деяния"@ru .
+
+"имя или название"@ru owl:sameAs "имя или название"@ru .
+
+"использует"@ru owl:sameAs "использует"@ru .
+
+"книга"@ru a rdf:langString ;
+    owl:sameAs "книга"@ru .
+
+"копьё Гунгнир, вороны Хугин и Мунин, волки Гери и Фреки"@ru a rdf:langString ;
+    owl:sameAs "копьё Гунгнир, вороны Хугин и Мунин, волки Гери и Фреки"@ru .
+
+"космогония и эсхатология"@ru a rdf:langString ;
+    owl:sameAs "космогония и эсхатология"@ru .
+
+"космологическая роль"@ru owl:sameAs "космологическая роль"@ru .
+
+"луговое пространство, место встреч асов"@ru a rdf:langString ;
+    owl:sameAs "луговое пространство, место встреч асов"@ru .
+
+"материал артефакта"@ru owl:sameAs "материал артефакта"@ru .
+
+"мир великанов"@ru a rdf:langString ;
+    owl:sameAs "мир великанов"@ru .
+
+"мифологический народ"@ru a rdf:langString ;
+    owl:sameAs "мифологический народ"@ru .
+
+"мудрость, война, поэзия, смерть"@ru a rdf:langString ;
+    owl:sameAs "мудрость, война, поэзия, смерть"@ru .
+
+"назначение группы"@ru owl:sameAs "назначение группы"@ru .
+
+"народ"@ru a rdf:langString ;
+    owl:sameAs "народ"@ru .
+
+"население Мидгарда"@ru a rdf:langString ;
+    owl:sameAs "население Мидгарда"@ru .
+
+"находится за пределами Мидгарда"@ru a rdf:langString ;
+    owl:sameAs "находится за пределами Мидгарда"@ru .
+
+"не указаны в тексте"@ru a rdf:langString ;
+    owl:sameAs "не указаны в тексте"@ru .
+
+"неизвестно (нарушение золотого века)"@ru a rdf:langString ;
+    owl:sameAs "неизвестно (нарушение золотого века)"@ru .
+
+"необычайно острые зрение и слух, не нуждается во сне"@ru a rdf:langString ;
+    owl:sameAs "необычайно острые зрение и слух, не нуждается во сне"@ru .
+
+"область влияния"@ru owl:sameAs "область влияния"@ru .
+
+"огромный великан"@ru a rdf:langString ;
+    owl:sameAs "огромный великан"@ru .
+
+"описание"@ru owl:sameAs "описание"@ru .
+
+"описывает"@ru owl:sameAs "описывает"@ru .
+
+"особые способности оружия"@ru owl:sameAs "особые способности оружия"@ru .
+
+"повествование мифа"@ru owl:sameAs "повествование мифа"@ru .
+
+"пол персонажа"@ru owl:sameAs "пол персонажа"@ru .
+
+"поле, место собраний богов"@ru a rdf:langString ;
+    owl:sameAs "поле, место собраний богов"@ru .
+
+"после создания Мидгарда, до появления великанш"@ru a rdf:langString ;
+    owl:sameAs "после создания Мидгарда, до появления великанш"@ru .
+
+"появляется в мифе"@ru owl:sameAs "появляется в мифе"@ru .
+
+"проживает в"@ru owl:sameAs "проживает в"@ru .
+
+"происхождение персонажа"@ru owl:sameAs "происхождение персонажа"@ru .
+
+"прорицательница, колдунья"@ru a rdf:langString ;
+    owl:sameAs "прорицательница, колдунья"@ru .
+
+"противостоит"@ru owl:sameAs "противостоит"@ru .
+
+"расположена в мире"@ru owl:sameAs "расположена в мире"@ru .
+
+"рог"@ru a rdf:langString ;
+    owl:sameAs "рог"@ru .
+
+"рог Гьяллархорн"@ru a rdf:langString ;
+    owl:sameAs "рог Гьяллархорн"@ru .
+
+"рождён до века"@ru a rdf:langString ;
+    owl:sameAs "рождён до века"@ru .
+
+"рождён от девяти матерей"@ru a rdf:langString ;
+    owl:sameAs "рождён от девяти матерей"@ru .
+
+"свойства артефакта"@ru owl:sameAs "свойства артефакта"@ru .
+
+"связан с"@ru owl:sameAs "связан с"@ru .
+
+"символ"@ru owl:sameAs "символ"@ru .
+
+"символ власти Одина"@ru a rdf:langString ;
+    owl:sameAs "символ власти Одина"@ru .
+
+"создан сынами Бора; ограждён от внешних сил"@ru a rdf:langString ;
+    owl:sameAs "создан сынами Бора; ограждён от внешних сил"@ru .
+
+"создание и владение сокровищами"@ru a rdf:langString ;
+    owl:sameAs "создание и владение сокровищами"@ru .
+
+"создание обитаемого мира людей"@ru a rdf:langString ;
+    owl:sameAs "создание обитаемого мира людей"@ru .
+
+"создание племени карликов"@ru a rdf:langString ;
+    owl:sameAs "создание племени карликов"@ru .
+
+"способности существа"@ru owl:sameAs "способности существа"@ru .
+
+"способность или сила"@ru owl:sameAs "способность или сила"@ru .
+
+"срединный мир, обитель людей"@ru a rdf:langString ;
+    owl:sameAs "срединный мир, обитель людей"@ru .
+
+"стража, бдение"@ru a rdf:langString ;
+    owl:sameAs "стража, бдение"@ru .
+
+"супруг или супруга"@ru owl:sameAs "супруг или супруга"@ru .
+
+"тема мифа"@ru owl:sameAs "тема мифа"@ru .
+
+"тип артефакта"@ru owl:sameAs "тип артефакта"@ru .
+
+"тип группы"@ru owl:sameAs "тип группы"@ru .
+
+"тип источника"@ru owl:sameAs "тип источника"@ru .
+
+"тип локации"@ru owl:sameAs "тип локации"@ru .
+
+"тип оружия"@ru owl:sameAs "тип оружия"@ru .
+
+"тип события"@ru owl:sameAs "тип события"@ru .
+
+"тип существа"@ru owl:sameAs "тип существа"@ru .
+
+"управление миром и его устройство"@ru a rdf:langString ;
+    owl:sameAs "управление миром и его устройство"@ru .
+
+"управляет местом"@ru owl:sameAs "управляет местом"@ru .
+
+"установление счёта времени"@ru a rdf:langString ;
+    owl:sameAs "установление счёта времени"@ru .
+
+"участвует в событии"@ru owl:sameAs "участвует в событии"@ru .
+
+"характеристики мира"@ru owl:sameAs "характеристики мира"@ru .
+
+"эпитет героя"@ru owl:sameAs "эпитет героя"@ru .
+
+"эпоха изобилия и невинности богов, закончившаяся с приходом великанш"@ru a rdf:langString ;
+    owl:sameAs "эпоха изобилия и невинности богов, закончившаяся с приходом великанш"@ru .
+
+"эпоха/событие"@ru a rdf:langString ;
+    owl:sameAs "эпоха/событие"@ru .
+
+"является ребёнком"@ru owl:sameAs "является ребёнком"@ru .
+
+"является родителем"@ru owl:sameAs "является родителем"@ru .
+
+"язык источника"@ru owl:sameAs "язык источника"@ru .
+
+:Event_DwarfsCreation a _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        :Event,
+        :MythologicalEntity,
+        owl:Thing ;
+    :appearsIn :Voluspa ;
+    :description "Боги совещались, кто должен создать племя карликов из крови Бримира и кости Блаина."@ru ;
+    :eventType "космогоническое событие"@ru ;
+    :name "Создание племени карликов"@ru ;
+    :significance "создание племени карликов"@ru ;
+    :timePeriod "начало времён"@ru ;
+    owl:sameAs :Event_DwarfsCreation .
+
+:Heimdall a _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db12,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        _:nfaedf44402414157987adcc5e20a6e4db9,
+        :Character,
+        :Deity,
+        :MythologicalEntity,
+        owl:Thing ;
+    :appearsIn :Voluspa ;
+    :description "Страж богов, «светлейший из асов». Родился от девяти матерей. Перед гибелью богов затрубит в свой рог."@ru ;
+    :domain "стража, бдение"@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Ases ;
+    :name "Хеймдалль"@ru ;
+    :origin "рождён от девяти матерей"@ru ;
+    :owns :Gjallarhorn ;
+    :powers "необычайно острые зрение и слух, не нуждается во сне"@ru ;
+    :relatedTo :Odin,
+        :People ;
+    :symbols "рог Гьяллархорн"@ru ;
+    owl:sameAs :Heimdall .
+
+:abilities a owl:DatatypeProperty ;
+    rdfs:label "способности существа"@ru ;
+    rdfs:domain _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db12,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        _:nfaedf44402414157987adcc5e20a6e4db9,
+        :Character,
+        :Creature,
+        :MythologicalEntity,
+        owl:Thing ;
+    rdfs:range rdf:langString ;
+    rdfs:subPropertyOf :abilities ;
+    owl:equivalentProperty :abilities ;
+    owl:sameAs :abilities .
+
+:aliases a owl:DatatypeProperty ;
+    rdfs:label "альтернативное имя"@ru ;
+    rdfs:domain _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db12,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        _:nfaedf44402414157987adcc5e20a6e4db9,
+        :Character,
+        :MythologicalEntity,
+        owl:Thing ;
+    rdfs:range rdf:langString ;
+    rdfs:subPropertyOf :aliases ;
+    owl:equivalentProperty :aliases ;
+    owl:sameAs :aliases .
+
+:appearance a owl:DatatypeProperty ;
+    rdfs:label "внешний вид"@ru ;
+    rdfs:domain _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db12,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        _:nfaedf44402414157987adcc5e20a6e4db9,
+        :Character,
+        :Creature,
+        :MythologicalEntity,
+        owl:Thing ;
+    rdfs:range rdf:langString ;
+    rdfs:subPropertyOf :appearance ;
+    owl:equivalentProperty :appearance ;
+    owl:sameAs :appearance .
+
+:appearsIn a owl:ObjectProperty ;
+    rdfs:label "появляется в мифе"@ru ;
+    rdfs:domain _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        :MythologicalEntity,
+        owl:Thing ;
+    rdfs:range _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        :Myth,
+        owl:Thing ;
+    rdfs:subPropertyOf :appearsIn ;
+    owl:equivalentProperty :appearsIn ;
+    owl:sameAs :appearsIn .
+
+:artifactType a owl:DatatypeProperty ;
+    rdfs:label "тип артефакта"@ru ;
+    rdfs:domain _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        :Artifact,
+        :MythologicalEntity,
+        owl:Thing ;
+    rdfs:range rdf:langString ;
+    rdfs:subPropertyOf :artifactType ;
+    owl:equivalentProperty :artifactType ;
+    owl:sameAs :artifactType .
+
+:author a owl:DatatypeProperty ;
+    rdfs:label "автор источника"@ru ;
+    rdfs:domain _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        :Source,
+        owl:Thing ;
+    rdfs:range rdf:langString ;
+    rdfs:subPropertyOf :author ;
+    owl:equivalentProperty :author ;
+    owl:sameAs :author .
+
+:causes a owl:AsymmetricProperty,
+        owl:IrreflexiveProperty,
+        owl:ObjectProperty ;
+    rdfs:label "вызывает"@ru ;
+    rdfs:domain _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        :Event,
+        :MythologicalEntity,
+        owl:Thing ;
+    rdfs:range _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        :Event,
+        :MythologicalEntity,
+        owl:Thing ;
+    rdfs:subPropertyOf :causes ;
+    owl:equivalentProperty :causes ;
+    owl:sameAs :causes .
+
+:characteristics a owl:DatatypeProperty ;
+    rdfs:label "характеристики мира"@ru ;
+    rdfs:domain _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        :MythologicalEntity,
+        :Place,
+        :World,
+        owl:Thing ;
+    rdfs:range rdf:langString ;
+    rdfs:subPropertyOf :characteristics ;
+    owl:equivalentProperty :characteristics ;
+    owl:sameAs :characteristics .
+
+:childOf a owl:ObjectProperty ;
+    rdfs:label "является ребёнком"@ru ;
+    rdfs:domain _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db12,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        _:nfaedf44402414157987adcc5e20a6e4db9,
+        :Character,
+        :MythologicalEntity,
+        owl:Thing ;
+    rdfs:range _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db12,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        _:nfaedf44402414157987adcc5e20a6e4db9,
+        :Character,
+        :MythologicalEntity,
+        owl:Thing ;
+    rdfs:subPropertyOf :childOf ;
+    owl:equivalentProperty :childOf ;
+    owl:inverseOf :parentOf ;
+    owl:sameAs :childOf .
+
+:cosmologicalRole a owl:DatatypeProperty ;
+    rdfs:label "космологическая роль"@ru ;
+    rdfs:domain _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        :MythologicalEntity,
+        :Place,
+        :World,
+        owl:Thing ;
+    rdfs:range rdf:langString ;
+    rdfs:subPropertyOf :cosmologicalRole ;
+    owl:equivalentProperty :cosmologicalRole ;
+    owl:sameAs :cosmologicalRole .
+
+:creatureType a owl:DatatypeProperty ;
+    rdfs:label "тип существа"@ru ;
+    rdfs:domain _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db12,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        _:nfaedf44402414157987adcc5e20a6e4db9,
+        :Character,
+        :Creature,
+        :MythologicalEntity,
+        owl:Thing ;
+    rdfs:range rdf:langString ;
+    rdfs:subPropertyOf :creatureType ;
+    owl:equivalentProperty :creatureType ;
+    owl:sameAs :creatureType .
+
+:describes a owl:ObjectProperty ;
+    rdfs:label "описывает"@ru ;
+    rdfs:domain _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        :Source,
+        owl:Thing ;
+    rdfs:range _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        :Myth,
+        owl:Thing ;
+    rdfs:subPropertyOf :describes ;
+    owl:equivalentProperty :describes ;
+    owl:sameAs :describes .
+
+:description a owl:DatatypeProperty ;
+    rdfs:label "описание"@ru ;
+    rdfs:domain _:nfaedf44402414157987adcc5e20a6e4db5,
+        owl:Thing ;
+    rdfs:range rdf:langString ;
+    rdfs:subPropertyOf :description ;
+    owl:equivalentProperty :description ;
+    owl:sameAs :description .
+
+:domain a owl:DatatypeProperty ;
+    rdfs:label "область влияния"@ru ;
+    rdfs:domain _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db12,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        _:nfaedf44402414157987adcc5e20a6e4db9,
+        :Character,
+        :Deity,
+        :MythologicalEntity,
+        owl:Thing ;
+    rdfs:range rdf:langString ;
+    rdfs:subPropertyOf :domain ;
+    owl:equivalentProperty :domain ;
+    owl:sameAs :domain .
+
+:epithet a owl:DatatypeProperty ;
+    rdfs:label "эпитет героя"@ru ;
+    rdfs:domain _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db12,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        _:nfaedf44402414157987adcc5e20a6e4db9,
+        :Character,
+        :Hero,
+        :MythologicalEntity,
+        owl:Thing ;
+    rdfs:range rdf:langString ;
+    rdfs:subPropertyOf :epithet ;
+    owl:equivalentProperty :epithet ;
+    owl:sameAs :epithet .
+
+:eventType a owl:DatatypeProperty ;
+    rdfs:label "тип события"@ru ;
+    rdfs:domain _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        :Event,
+        :MythologicalEntity,
+        owl:Thing ;
+    rdfs:range rdf:langString ;
+    rdfs:subPropertyOf :eventType ;
+    owl:equivalentProperty :eventType ;
+    owl:sameAs :eventType .
+
+:gender a owl:DatatypeProperty ;
+    rdfs:label "пол персонажа"@ru ;
+    rdfs:domain _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db12,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        _:nfaedf44402414157987adcc5e20a6e4db9,
+        :Character,
+        :MythologicalEntity,
+        owl:Thing ;
+    rdfs:range rdf:langString ;
+    rdfs:subPropertyOf :gender ;
+    owl:equivalentProperty :gender ;
+    owl:sameAs :gender .
+
+:geographicalDescription a owl:DatatypeProperty ;
+    rdfs:label "географическое описание"@ru ;
+    rdfs:domain _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        :Location,
+        :MythologicalEntity,
+        :Place,
+        owl:Thing ;
+    rdfs:range rdf:langString ;
+    rdfs:subPropertyOf :geographicalDescription ;
+    owl:equivalentProperty :geographicalDescription ;
+    owl:sameAs :geographicalDescription .
+
+:groupType a owl:DatatypeProperty ;
+    rdfs:label "тип группы"@ru ;
+    rdfs:domain _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db12,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        _:nfaedf44402414157987adcc5e20a6e4db9,
+        :Group,
+        :MythologicalEntity,
+        owl:Thing ;
+    rdfs:range rdf:langString ;
+    rdfs:subPropertyOf :groupType ;
+    owl:equivalentProperty :groupType ;
+    owl:sameAs :groupType .
+
+:language a owl:DatatypeProperty ;
+    rdfs:label "язык источника"@ru ;
+    rdfs:domain _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        :Source,
+        owl:Thing ;
+    rdfs:range xsd:language ;
+    rdfs:subPropertyOf :language ;
+    owl:equivalentProperty :language ;
+    owl:sameAs :language .
+
+:livesIn a owl:ObjectProperty ;
+    rdfs:label "проживает в"@ru ;
+    rdfs:domain _:nfaedf44402414157987adcc5e20a6e4db9,
+        owl:Thing ;
+    rdfs:range _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        :MythologicalEntity,
+        :Place,
+        owl:Thing ;
+    rdfs:subPropertyOf :livesIn ;
+    owl:equivalentProperty :livesIn ;
+    owl:sameAs :livesIn .
+
+:locatedIn a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "расположена в мире"@ru ;
+    rdfs:domain _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        :Location,
+        :MythologicalEntity,
+        :Place,
+        owl:Thing ;
+    rdfs:range _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        :MythologicalEntity,
+        :Place,
+        :World,
+        owl:Thing ;
+    rdfs:subPropertyOf :locatedIn ;
+    owl:equivalentProperty :locatedIn ;
+    owl:sameAs :locatedIn .
+
+:locationType a owl:DatatypeProperty ;
+    rdfs:label "тип локации"@ru ;
+    rdfs:domain _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        :Location,
+        :MythologicalEntity,
+        :Place,
+        owl:Thing ;
+    rdfs:range rdf:langString ;
+    rdfs:subPropertyOf :locationType ;
+    owl:equivalentProperty :locationType ;
+    owl:sameAs :locationType .
+
+:material a owl:DatatypeProperty ;
+    rdfs:label "материал артефакта"@ru ;
+    rdfs:domain _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        :Artifact,
+        :MythologicalEntity,
+        owl:Thing ;
+    rdfs:range rdf:langString ;
+    rdfs:subPropertyOf :material ;
+    owl:equivalentProperty :material ;
+    owl:sameAs :material .
+
+:memberOf a owl:ObjectProperty ;
+    rdfs:label "входит в группу"@ru ;
+    rdfs:domain _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db12,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        _:nfaedf44402414157987adcc5e20a6e4db9,
+        :Character,
+        :MythologicalEntity,
+        owl:Thing ;
+    rdfs:range _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db12,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        _:nfaedf44402414157987adcc5e20a6e4db9,
+        :Group,
+        :MythologicalEntity,
+        owl:Thing ;
+    rdfs:subPropertyOf :memberOf ;
+    owl:equivalentProperty :memberOf ;
+    owl:sameAs :memberOf .
+
+:name a owl:DatatypeProperty ;
+    rdfs:label "имя или название"@ru ;
+    rdfs:domain _:nfaedf44402414157987adcc5e20a6e4db1,
+        owl:Thing ;
+    rdfs:range rdf:langString ;
+    rdfs:subPropertyOf :name ;
+    owl:equivalentProperty :name ;
+    owl:sameAs :name .
+
+:narrative a owl:DatatypeProperty ;
+    rdfs:label "повествование мифа"@ru ;
+    rdfs:domain _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        :Myth,
+        owl:Thing ;
+    rdfs:range rdf:langString ;
+    rdfs:subPropertyOf :narrative ;
+    owl:equivalentProperty :narrative ;
+    owl:sameAs :narrative .
+
+:notableDeeds a owl:DatatypeProperty ;
+    rdfs:label "известные деяния"@ru ;
+    rdfs:domain _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db12,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        _:nfaedf44402414157987adcc5e20a6e4db9,
+        :Character,
+        :Hero,
+        :MythologicalEntity,
+        owl:Thing ;
+    rdfs:range rdf:langString ;
+    rdfs:subPropertyOf :notableDeeds ;
+    owl:equivalentProperty :notableDeeds ;
+    owl:sameAs :notableDeeds .
+
+:opposes a owl:IrreflexiveProperty,
+        owl:ObjectProperty,
+        owl:SymmetricProperty ;
+    rdfs:label "противостоит"@ru ;
+    rdfs:domain _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        :MythologicalEntity,
+        owl:Thing ;
+    rdfs:range _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        :MythologicalEntity,
+        owl:Thing ;
+    rdfs:subPropertyOf :opposes ;
+    owl:equivalentProperty :opposes ;
+    owl:sameAs :opposes .
+
+:origin a owl:DatatypeProperty ;
+    rdfs:label "происхождение персонажа"@ru ;
+    rdfs:domain _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db12,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        _:nfaedf44402414157987adcc5e20a6e4db9,
+        :Character,
+        :MythologicalEntity,
+        owl:Thing ;
+    rdfs:range rdf:langString ;
+    rdfs:subPropertyOf :origin ;
+    owl:equivalentProperty :origin ;
+    owl:sameAs :origin .
+
+:owns a owl:ObjectProperty ;
+    rdfs:label "владеет"@ru ;
+    rdfs:domain _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db12,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        _:nfaedf44402414157987adcc5e20a6e4db9,
+        :Character,
+        :MythologicalEntity,
+        owl:Thing ;
+    rdfs:range _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        :Artifact,
+        :MythologicalEntity,
+        owl:Thing ;
+    rdfs:subPropertyOf :owns ;
+    owl:equivalentProperty :owns ;
+    owl:sameAs :owns .
+
+:participatesIn a owl:ObjectProperty ;
+    rdfs:label "участвует в событии"@ru ;
+    rdfs:domain _:nfaedf44402414157987adcc5e20a6e4db12,
+        owl:Thing ;
+    rdfs:range _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        :Event,
+        :MythologicalEntity,
+        owl:Thing ;
+    rdfs:subPropertyOf :participatesIn ;
+    owl:equivalentProperty :participatesIn ;
+    owl:sameAs :participatesIn .
+
+:powers a owl:DatatypeProperty ;
+    rdfs:label "способность или сила"@ru ;
+    rdfs:domain _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db12,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        _:nfaedf44402414157987adcc5e20a6e4db9,
+        :Character,
+        :Deity,
+        :MythologicalEntity,
+        owl:Thing ;
+    rdfs:range rdf:langString ;
+    rdfs:subPropertyOf :powers ;
+    owl:equivalentProperty :powers ;
+    owl:sameAs :powers .
+
+:properties a owl:DatatypeProperty ;
+    rdfs:label "свойства артефакта"@ru ;
+    rdfs:domain _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        :Artifact,
+        :MythologicalEntity,
+        owl:Thing ;
+    rdfs:range rdf:langString ;
+    rdfs:subPropertyOf :properties ;
+    owl:equivalentProperty :properties ;
+    owl:sameAs :properties .
+
+:publicationDate a owl:DatatypeProperty ;
+    rdfs:label "год публикации"@ru ;
+    rdfs:domain _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        :Source,
+        owl:Thing ;
+    rdfs:range xsd:gYear ;
+    rdfs:subPropertyOf :publicationDate ;
+    owl:equivalentProperty :publicationDate ;
+    owl:sameAs :publicationDate .
+
+:purpose a owl:DatatypeProperty ;
+    rdfs:label "назначение группы"@ru ;
+    rdfs:domain _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db12,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        _:nfaedf44402414157987adcc5e20a6e4db9,
+        :Group,
+        :MythologicalEntity,
+        owl:Thing ;
+    rdfs:range rdf:langString ;
+    rdfs:subPropertyOf :purpose ;
+    owl:equivalentProperty :purpose ;
+    owl:sameAs :purpose .
+
+:relatedTo a owl:IrreflexiveProperty,
+        owl:ObjectProperty,
+        owl:SymmetricProperty ;
+    rdfs:label "связан с"@ru ;
+    rdfs:domain _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        :MythologicalEntity,
+        owl:Thing ;
+    rdfs:range _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        :MythologicalEntity,
+        owl:Thing ;
+    rdfs:subPropertyOf :relatedTo ;
+    owl:equivalentProperty :relatedTo ;
+    owl:sameAs :relatedTo .
+
+:rulesOver a owl:ObjectProperty ;
+    rdfs:label "управляет местом"@ru ;
+    rdfs:domain _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db12,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        _:nfaedf44402414157987adcc5e20a6e4db9,
+        :Character,
+        :MythologicalEntity,
+        owl:Thing ;
+    rdfs:range _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        :MythologicalEntity,
+        :Place,
+        owl:Thing ;
+    rdfs:subPropertyOf :rulesOver ;
+    owl:equivalentProperty :rulesOver ;
+    owl:sameAs :rulesOver .
+
+:significance a owl:DatatypeProperty ;
+    rdfs:label "значимость события"@ru ;
+    rdfs:domain _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        :Event,
+        :MythologicalEntity,
+        owl:Thing ;
+    rdfs:range rdf:langString ;
+    rdfs:subPropertyOf :significance ;
+    owl:equivalentProperty :significance ;
+    owl:sameAs :significance .
+
+:sourceType a owl:DatatypeProperty ;
+    rdfs:label "тип источника"@ru ;
+    rdfs:domain _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        :Source,
+        owl:Thing ;
+    rdfs:range rdf:langString ;
+    rdfs:subPropertyOf :sourceType ;
+    owl:equivalentProperty :sourceType ;
+    owl:sameAs :sourceType .
+
+:specialAbilities a owl:DatatypeProperty ;
+    rdfs:label "особые способности оружия"@ru ;
+    rdfs:domain _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        :Artifact,
+        :MythologicalEntity,
+        :Weapon,
+        owl:Thing ;
+    rdfs:range rdf:langString ;
+    rdfs:subPropertyOf :specialAbilities ;
+    owl:equivalentProperty :specialAbilities ;
+    owl:sameAs :specialAbilities .
+
+:spouseOf a owl:IrreflexiveProperty,
+        owl:ObjectProperty,
+        owl:SymmetricProperty ;
+    rdfs:label "супруг или супруга"@ru ;
+    rdfs:domain _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db12,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        _:nfaedf44402414157987adcc5e20a6e4db9,
+        :Character,
+        :MythologicalEntity,
+        owl:Thing ;
+    rdfs:range _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db12,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        _:nfaedf44402414157987adcc5e20a6e4db9,
+        :Character,
+        :MythologicalEntity,
+        owl:Thing ;
+    rdfs:subPropertyOf :spouseOf ;
+    owl:equivalentProperty :spouseOf ;
+    owl:sameAs :spouseOf .
+
+:symbols a owl:DatatypeProperty ;
+    rdfs:label "символ"@ru ;
+    rdfs:domain _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db12,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        _:nfaedf44402414157987adcc5e20a6e4db9,
+        :Character,
+        :Deity,
+        :MythologicalEntity,
+        owl:Thing ;
+    rdfs:range rdf:langString ;
+    rdfs:subPropertyOf :symbols ;
+    owl:equivalentProperty :symbols ;
+    owl:sameAs :symbols .
+
+:theme a owl:DatatypeProperty ;
+    rdfs:label "тема мифа"@ru ;
+    rdfs:domain _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        :Myth,
+        owl:Thing ;
+    rdfs:range rdf:langString ;
+    rdfs:subPropertyOf :theme ;
+    owl:equivalentProperty :theme ;
+    owl:sameAs :theme .
+
+:timePeriod a owl:DatatypeProperty ;
+    rdfs:label "временной период"@ru ;
+    rdfs:domain _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        :Event,
+        :MythologicalEntity,
+        owl:Thing ;
+    rdfs:range rdf:langString ;
+    rdfs:subPropertyOf :timePeriod ;
+    owl:equivalentProperty :timePeriod ;
+    owl:sameAs :timePeriod .
+
+:uses a owl:ObjectProperty ;
+    rdfs:label "использует"@ru ;
+    rdfs:domain _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db12,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        _:nfaedf44402414157987adcc5e20a6e4db9,
+        :Character,
+        :MythologicalEntity,
+        owl:Thing ;
+    rdfs:range _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        :Artifact,
+        :MythologicalEntity,
+        owl:Thing ;
+    rdfs:subPropertyOf :uses ;
+    owl:equivalentProperty :uses ;
+    owl:sameAs :uses .
+
+:weaponType a owl:DatatypeProperty ;
+    rdfs:label "тип оружия"@ru ;
+    rdfs:domain _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        :Artifact,
+        :MythologicalEntity,
+        :Weapon,
+        owl:Thing ;
+    rdfs:range rdf:langString ;
+    rdfs:subPropertyOf :weaponType ;
+    owl:equivalentProperty :weaponType ;
+    owl:sameAs :weaponType .
+
+xsd:gYear owl:sameAs xsd:gYear .
+
+xsd:language a rdfs:Datatype ;
+    owl:sameAs xsd:language .
+
+owl:AsymmetricProperty owl:sameAs owl:AsymmetricProperty .
+
+owl:Nothing a owl:Class ;
+    rdfs:subClassOf _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db12,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        _:nfaedf44402414157987adcc5e20a6e4db9,
+        :Artifact,
+        :Character,
+        :Creature,
+        :Deity,
+        :Event,
+        :Group,
+        :Hero,
+        :Location,
+        :Myth,
+        :MythologicalEntity,
+        :Place,
+        :Source,
+        :Weapon,
+        :World,
+        owl:Nothing,
+        owl:Thing ;
+    owl:equivalentClass owl:Nothing ;
+    owl:sameAs owl:Nothing .
+
+"Одна из трёх могучих дев из Ётунхейма."@ru a rdf:langString ;
+    owl:sameAs "Одна из трёх могучих дев из Ётунхейма."@ru .
+
+"копьё"@ru a rdf:langString ;
+    owl:sameAs "копьё"@ru .
+
+"не указан"@ru a rdf:langString ;
+    owl:sameAs "не указан"@ru .
+
+:Bor a _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db12,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        _:nfaedf44402414157987adcc5e20a6e4db9,
+        :Character,
+        :Deity,
+        :MythologicalEntity,
+        owl:Thing ;
+    :appearsIn :Voluspa ;
+    :description "Отец Одина, Вили и Ве. Один из первых богов."@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Ases ;
+    :name "Бор"@ru ;
+    :parentOf :Odin,
+        :Ve,
+        :Vili ;
+    owl:sameAs :Bor .
+
+:Event_Creation_Midgard a _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        :Event,
+        :MythologicalEntity,
+        owl:Thing ;
+    :appearsIn :Voluspa ;
+    :description "Сыны Бора (Один, Вили, Ве) создали великолепный Мидгард, подняли землю, после чего солнце с юга осветило камни и на земле выросли зелёные травы."@ru ;
+    :eventType "космогоническое событие"@ru ;
+    :name "Создание Мидгарда"@ru ;
+    :significance "создание обитаемого мира людей"@ru ;
+    :timePeriod "начало времён"@ru ;
+    owl:sameAs :Event_Creation_Midgard .
+
+:parentOf a owl:AsymmetricProperty,
+        owl:IrreflexiveProperty,
+        owl:ObjectProperty ;
+    rdfs:label "является родителем"@ru ;
+    rdfs:domain _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db12,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        _:nfaedf44402414157987adcc5e20a6e4db9,
+        :Character,
+        :MythologicalEntity,
+        owl:Thing ;
+    rdfs:range _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db12,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        _:nfaedf44402414157987adcc5e20a6e4db9,
+        :Character,
+        :MythologicalEntity,
+        owl:Thing ;
+    rdfs:subPropertyOf :parentOf ;
+    owl:equivalentProperty :parentOf ;
+    owl:sameAs :parentOf .
+
+owl:SymmetricProperty owl:sameAs owl:SymmetricProperty .
+
+"великанша"@ru a rdf:langString ;
+    owl:sameAs "великанша"@ru .
+
+"космогоническое событие"@ru a rdf:langString ;
+    owl:sameAs "космогоническое событие"@ru .
+
+"начало времён"@ru a rdf:langString ;
+    owl:sameAs "начало времён"@ru .
+
+"сын Бора"@ru a rdf:langString ;
+    owl:sameAs "сын Бора"@ru .
+
+:Giantesses a _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db12,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        _:nfaedf44402414157987adcc5e20a6e4db9,
+        :Group,
+        :MythologicalEntity,
+        owl:Thing ;
+    :appearsIn :Voluspa ;
+    :description "Могучие девы из Ётунхейма, явившиеся в золотой век. Неясно, кто они, но, видимо, это не три норны."@ru ;
+    :groupType "группа великанш"@ru ;
+    :name "Три великанши"@ru ;
+    :opposes :Ases ;
+    :purpose "неизвестно (нарушение золотого века)"@ru ;
+    owl:sameAs :Giantesses .
+
+:Odin a _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db12,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        _:nfaedf44402414157987adcc5e20a6e4db9,
+        :Character,
+        :Deity,
+        :MythologicalEntity,
+        owl:Thing ;
+    :aliases "Всеотец"@ru ;
+    :appearsIn :Voluspa ;
+    :childOf :Bor ;
+    :description "Верховный бог скандинавского пантеона, сын Бора, брат Вили и Ве. Бог мудрости, войны, поэзии и смерти."@ru ;
+    :domain "мудрость, война, поэзия, смерть"@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Ases ;
+    :name "Один"@ru ;
+    :origin "сын Бора"@ru ;
+    :owns :Gungnir ;
+    :participatesIn :Event_Creation_Midgard,
+        :Event_DwarfsCreation,
+        :Event_GoldenAge ;
+    :powers "всеведение, способность к перевоплощению, власть над валькириями"@ru ;
+    :relatedTo :Heimdall,
+        :Volva,
+        :Ymir ;
+    :symbols "копьё Гунгнир, вороны Хугин и Мунин, волки Гери и Фреки"@ru ;
+    owl:sameAs :Odin .
+
+() owl:sameAs () .
+
+"Ётунхейм"@ru a rdf:langString ;
+    owl:sameAs "Ётунхейм"@ru .
+
+"женский"@ru a rdf:langString ;
+    owl:sameAs "женский"@ru .
+
+:Event_GoldenAge a _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        :Event,
+        :MythologicalEntity,
+        owl:Thing ;
+    :appearsIn :Voluspa ;
+    :causes :Event_DwarfsCreation ;
+    :description "Асы встретились на Идавёлль-поле, строили капища, ковали сокровища, создали клещи и орудия. На лугу веселились, играли в тавлеи, всё у них было только из золота — пока не явились три великанши из Ётунхейма."@ru ;
+    :eventType "эпоха/событие"@ru ;
+    :name "Золотой век"@ru ;
+    :significance "эпоха изобилия и невинности богов, закончившаяся с приходом великанш"@ru ;
+    :timePeriod "после создания Мидгарда, до появления великанш"@ru ;
+    owl:sameAs :Event_GoldenAge .
+
+:Hero a owl:Class ;
+    rdfs:label "Герой"@ru ;
+    rdfs:subClassOf _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db12,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        _:nfaedf44402414157987adcc5e20a6e4db9,
+        :Character,
+        :Hero,
+        :MythologicalEntity,
+        owl:Thing ;
+    owl:equivalentClass :Hero ;
+    owl:sameAs :Hero .
+
+owl:IrreflexiveProperty owl:sameAs owl:IrreflexiveProperty .
+
+:Ases a _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db12,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        _:nfaedf44402414157987adcc5e20a6e4db9,
+        :Group,
+        :MythologicalEntity,
+        owl:Thing ;
+    :appearsIn :Voluspa ;
+    :description "Группа богов скандинавского пантеона, к которой принадлежат Один, Хеймдалль, Бор, Вили, Ве и др."@ru ;
+    :groupType "божественная группа"@ru ;
+    :name "Асы"@ru ;
+    :opposes :Giantesses ;
+    :purpose "управление миром и его устройство"@ru ;
+    owl:sameAs :Ases .
+
+:Weapon a owl:Class ;
+    rdfs:label "Оружие"@ru ;
+    rdfs:subClassOf _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        :Artifact,
+        :MythologicalEntity,
+        :Weapon,
+        owl:Thing ;
+    owl:equivalentClass :Weapon ;
+    owl:sameAs :Weapon .
+
+"мужской"@ru a rdf:langString ;
+    owl:sameAs "мужской"@ru .
+
+:Location a owl:Class ;
+    rdfs:label "Локация"@ru ;
+    rdfs:subClassOf _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        :Location,
+        :MythologicalEntity,
+        :Place,
+        owl:Thing ;
+    owl:equivalentClass :Location ;
+    owl:sameAs :Location .
+
+:World a owl:Class ;
+    rdfs:label "Мифологический мир"@ru ;
+    rdfs:subClassOf _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        :MythologicalEntity,
+        :Place,
+        :World,
+        owl:Thing ;
+    owl:equivalentClass :World ;
+    owl:sameAs :World .
+
+owl:AnnotationProperty owl:sameAs owl:AnnotationProperty .
+
+:Creature a owl:Class ;
+    rdfs:label "Мифологическое существо"@ru ;
+    rdfs:subClassOf _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db12,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        _:nfaedf44402414157987adcc5e20a6e4db9,
+        :Character,
+        :Creature,
+        :MythologicalEntity,
+        owl:Thing ;
+    owl:equivalentClass :Creature ;
+    owl:sameAs :Creature .
+
+:Myth a owl:Class ;
+    rdfs:label "Миф"@ru ;
+    rdfs:subClassOf _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        :Myth,
+        owl:Thing ;
+    owl:equivalentClass :Myth ;
+    owl:sameAs :Myth .
+
+:Deity a owl:Class ;
+    rdfs:label "Божество"@ru ;
+    rdfs:subClassOf _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db12,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        _:nfaedf44402414157987adcc5e20a6e4db9,
+        :Character,
+        :Deity,
+        :MythologicalEntity,
+        owl:Thing ;
+    owl:equivalentClass :Deity ;
+    owl:sameAs :Deity .
+
+:Source a owl:Class ;
+    rdfs:label "Источник"@ru ;
+    rdfs:subClassOf _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        :Source,
+        owl:Thing ;
+    owl:equivalentClass :Source ;
+    owl:sameAs :Source .
+
+:Group a owl:Class ;
+    rdfs:label "Группа"@ru ;
+    rdfs:subClassOf _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db12,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        _:nfaedf44402414157987adcc5e20a6e4db9,
+        :Group,
+        :MythologicalEntity,
+        owl:Thing ;
+    owl:equivalentClass :Group ;
+    owl:sameAs :Group .
+
+:Artifact a owl:Class ;
+    rdfs:label "Артефакт"@ru ;
+    rdfs:subClassOf _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        :Artifact,
+        :MythologicalEntity,
+        owl:Thing ;
+    owl:equivalentClass :Artifact ;
+    owl:sameAs :Artifact .
+
+:Event a owl:Class ;
+    rdfs:label "Событие"@ru ;
+    rdfs:subClassOf _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        :Event,
+        :MythologicalEntity,
+        owl:Thing ;
+    owl:equivalentClass :Event ;
+    owl:sameAs :Event .
+
+owl:ObjectProperty owl:sameAs owl:ObjectProperty .
+
+:Place a owl:Class ;
+    rdfs:label "Место"@ru ;
+    rdfs:subClassOf _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        :MythologicalEntity,
+        :Place,
+        owl:Thing ;
+    owl:equivalentClass :Place ;
+    owl:sameAs :Place .
+
+owl:Class owl:sameAs owl:Class .
+
+:Voluspa a _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        :Myth,
+        owl:Thing ;
+    :description "Самая знаменитая песнь «Старшей Эдды», содержащая картину истории мира от сотворения до гибели богов и второго рождения."@ru ;
+    :name "Прорицание вёльвы"@ru ;
+    :narrative "Песнь вложена в уста вёльвы, которая вещает по просьбе Одина. Она рассказывает о прошлом (сотворение мира, золотой век) и о будущем (гибель богов и возрождение мира)."@ru ;
+    :theme "космогония и эсхатология"@ru ;
+    owl:sameAs :Voluspa .
+
+owl:DatatypeProperty owl:sameAs owl:DatatypeProperty .
+
+rdfs:Datatype owl:sameAs rdfs:Datatype .
+
+:Character a owl:Class ;
+    rdfs:label "Персонаж"@ru ;
+    rdfs:subClassOf _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db12,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        _:nfaedf44402414157987adcc5e20a6e4db9,
+        :Character,
+        :MythologicalEntity,
+        owl:Thing ;
+    owl:equivalentClass :Character ;
+    owl:sameAs :Character .
+
+:MythologicalEntity a owl:Class ;
+    rdfs:label "Мифологическая сущность"@ru ;
+    rdfs:comment "Общая категория мифологических сущностей; имеет имя и описание."@ru ;
+    rdfs:subClassOf _:nfaedf44402414157987adcc5e20a6e4db1,
+        _:nfaedf44402414157987adcc5e20a6e4db5,
+        :MythologicalEntity,
+        owl:Thing ;
+    owl:equivalentClass :MythologicalEntity ;
+    owl:sameAs :MythologicalEntity .
+
+owl:Thing a owl:Class ;
+    rdfs:subClassOf owl:Thing ;
+    owl:equivalentClass owl:Thing ;
+    owl:sameAs owl:Thing .
+
+rdf:langString a rdfs:Datatype ;
+    owl:sameAs rdf:langString .
+
+_:nfaedf44402414157987adcc5e20a6e4db10 rdf:first :Character ;
+    rdf:rest _:nfaedf44402414157987adcc5e20a6e4db11 ;
+    owl:sameAs _:nfaedf44402414157987adcc5e20a6e4db10 .
+
+_:nfaedf44402414157987adcc5e20a6e4db11 rdf:first :Group ;
+    rdf:rest () ;
+    owl:sameAs _:nfaedf44402414157987adcc5e20a6e4db11 .
+
+_:nfaedf44402414157987adcc5e20a6e4db13 rdf:first :Character ;
+    rdf:rest _:nfaedf44402414157987adcc5e20a6e4db14 ;
+    owl:sameAs _:nfaedf44402414157987adcc5e20a6e4db13 .
+
+_:nfaedf44402414157987adcc5e20a6e4db14 rdf:first :Group ;
+    rdf:rest () ;
+    owl:sameAs _:nfaedf44402414157987adcc5e20a6e4db14 .
+
+_:nfaedf44402414157987adcc5e20a6e4db2 rdf:first :MythologicalEntity ;
+    rdf:rest _:nfaedf44402414157987adcc5e20a6e4db3 ;
+    owl:sameAs _:nfaedf44402414157987adcc5e20a6e4db2 .
+
+_:nfaedf44402414157987adcc5e20a6e4db3 rdf:first :Source ;
+    rdf:rest _:nfaedf44402414157987adcc5e20a6e4db4 ;
+    owl:sameAs _:nfaedf44402414157987adcc5e20a6e4db3 .
+
+_:nfaedf44402414157987adcc5e20a6e4db4 rdf:first :Myth ;
+    rdf:rest () ;
+    owl:sameAs _:nfaedf44402414157987adcc5e20a6e4db4 .
+
+_:nfaedf44402414157987adcc5e20a6e4db6 rdf:first :MythologicalEntity ;
+    rdf:rest _:nfaedf44402414157987adcc5e20a6e4db7 ;
+    owl:sameAs _:nfaedf44402414157987adcc5e20a6e4db6 .
+
+_:nfaedf44402414157987adcc5e20a6e4db7 rdf:first :Source ;
+    rdf:rest _:nfaedf44402414157987adcc5e20a6e4db8 ;
+    owl:sameAs _:nfaedf44402414157987adcc5e20a6e4db7 .
+
+_:nfaedf44402414157987adcc5e20a6e4db8 rdf:first :Myth ;
+    rdf:rest () ;
+    owl:sameAs _:nfaedf44402414157987adcc5e20a6e4db8 .
+
+_:nfaedf44402414157987adcc5e20a6e4db12 a owl:Class ;
+    rdfs:subClassOf _:nfaedf44402414157987adcc5e20a6e4db12,
+        owl:Thing ;
+    owl:equivalentClass _:nfaedf44402414157987adcc5e20a6e4db12 ;
+    owl:sameAs _:nfaedf44402414157987adcc5e20a6e4db12 ;
+    owl:unionOf _:nfaedf44402414157987adcc5e20a6e4db13 .
+
+_:nfaedf44402414157987adcc5e20a6e4db9 a owl:Class ;
+    rdfs:subClassOf _:nfaedf44402414157987adcc5e20a6e4db9,
+        owl:Thing ;
+    owl:equivalentClass _:nfaedf44402414157987adcc5e20a6e4db9 ;
+    owl:sameAs _:nfaedf44402414157987adcc5e20a6e4db9 ;
+    owl:unionOf _:nfaedf44402414157987adcc5e20a6e4db10 .
+
+_:nfaedf44402414157987adcc5e20a6e4db1 a owl:Class ;
+    rdfs:subClassOf _:nfaedf44402414157987adcc5e20a6e4db1,
+        owl:Thing ;
+    owl:equivalentClass _:nfaedf44402414157987adcc5e20a6e4db1 ;
+    owl:sameAs _:nfaedf44402414157987adcc5e20a6e4db1 ;
+    owl:unionOf _:nfaedf44402414157987adcc5e20a6e4db2 .
+
+_:nfaedf44402414157987adcc5e20a6e4db5 a owl:Class ;
+    rdfs:subClassOf _:nfaedf44402414157987adcc5e20a6e4db5,
+        owl:Thing ;
+    owl:equivalentClass _:nfaedf44402414157987adcc5e20a6e4db5 ;
+    owl:sameAs _:nfaedf44402414157987adcc5e20a6e4db5 ;
+    owl:unionOf _:nfaedf44402414157987adcc5e20a6e4db6 .
+

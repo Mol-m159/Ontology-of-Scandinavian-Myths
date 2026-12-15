@@ -1,0 +1,1852 @@
+@prefix : <http://example.org/norse-mythology#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+:Ai a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "карлик"@ru ;
+    :description "Карлик из «Прорицания вёльвы». Имя упоминается дважды (строфы 11 и 15); оба упоминания сведены в одну сущность."@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Dvalin_troop,
+        :Dwarfs ;
+    :name "Аи"@ru .
+
+:Alfheim a :World ;
+    :characteristics "связан с альвами; в эддической традиции упоминается как отдельный мир"@ru ;
+    :cosmologicalRole "мир альвов"@ru ;
+    :description "Мир альвов (эльфов)."@ru ;
+    :name "Альвхейм"@ru .
+
+:Alfs a :Group ;
+    :appearsIn :Voluspa ;
+    :description "Альвы (эльфы). Что же с альвами — вопрос вёльвы."@ru ;
+    :groupType "альвы"@ru ;
+    :name "Альвы"@ru ;
+    :purpose "неясно"@ru .
+
+:Altiov a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "карлик"@ru ;
+    :description "Карлик из «Прорицания вёльвы»."@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Dwarfs ;
+    :name "Альтиов"@ru .
+
+:Alv a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "карлик"@ru ;
+    :description "Карлик из «войска Двалина»."@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Dvalin_troop ;
+    :name "Альв"@ru .
+
+:An a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "карлик"@ru ;
+    :description "Карлик из «Прорицания вёльвы»."@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Dwarfs ;
+    :name "Ан"@ru .
+
+:Anar a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "карлик"@ru ;
+    :description "Карлик из «Прорицания вёльвы»."@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Dwarfs ;
+    :name "Анар"@ru .
+
+:Andvari a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "карлик"@ru ;
+    :description "Карлик из «войска Двалина»."@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Dvalin_troop ;
+    :name "Андвари"@ru .
+
+:Ases_dwelling a :Location ;
+    :appearsIn :Voluspa ;
+    :description "Жилище богов — небо. Кровью зальёт его мерзостный тролль, похититель солнца."@ru ;
+    :geographicalDescription "небесная область"@ru ;
+    :locatedIn :Asgard ;
+    :locationType "небо"@ru ;
+    :name "Жилище богов"@ru .
+
+:Ases_fortress a :Location ;
+    :appearsIn :Voluspa ;
+    :description "Крепость асов, стены которой рухнули в дни первой войны."@ru ;
+    :locatedIn :Asgard ;
+    :locationType "крепость"@ru ;
+    :name "Крепость асов"@ru .
+
+:Ask a :Character ;
+    :appearsIn :Voluspa ;
+    :description "Первый человек на земле, буквально «ясень». Создан асами из дерева."@ru ;
+    :gender "мужской"@ru ;
+    :name "Аск"@ru ;
+    :origin "создан асами из ясеня"@ru ;
+    :participatesIn :Event_First_Humans .
+
+:Aurvang a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "карлик"@ru ;
+    :description "Карлик из «Прорицания вёльвы»."@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Dwarfs ;
+    :name "Аурванг"@ru .
+
+:Austri a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "карлик"@ru ;
+    :description "Карлик из «Прорицания вёльвы»; имя означает «восточный»."@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Dwarfs ;
+    :name "Аустри"@ru .
+
+:Bavor a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "карлик"@ru ;
+    :description "Карлик из «Прорицания вёльвы»."@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Dwarfs ;
+    :name "Бавёр"@ru .
+
+:Bivor a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "карлик"@ru ;
+    :description "Карлик из «Прорицания вёльвы»."@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Dwarfs ;
+    :name "Бивёр"@ru .
+
+:Bombur a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "карлик"@ru ;
+    :description "Карлик из «Прорицания вёльвы»."@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Dwarfs ;
+    :name "Бёмбур"@ru .
+
+:Bor a :Deity ;
+    :appearsIn :Voluspa ;
+    :description "Отец Одина, Вили и Ве. Один из первых богов."@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Ases ;
+    :name "Бор"@ru ;
+    :parentOf :Odin,
+        :Ve,
+        :Vili .
+
+:Dolgthrasir a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "карлик"@ru ;
+    :description "Карлик из «войска Двалина»."@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Dvalin_troop ;
+    :name "Дольгтрасир"@ru .
+
+:Dori a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "карлик"@ru ;
+    :description "Карлик из «войска Двалина»."@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Dvalin_troop ;
+    :name "Дори"@ru .
+
+:Draupnir a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "карлик"@ru ;
+    :description "Карлик из «войска Двалина», появившийся из камня земли."@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Dvalin_troop ;
+    :name "Драупнир"@ru .
+
+:Durin a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "карлик"@ru ;
+    :description "Второй из племени карликов. Карлики слепили подобия людские из глины, как Дурин велел."@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Dwarfs ;
+    :name "Дурин"@ru ;
+    :origin "племя карликов"@ru .
+
+:Duv a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "карлик"@ru ;
+    :description "Карлик из «войска Двалина»."@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Dvalin_troop ;
+    :name "Дув"@ru .
+
+:Eggder a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "великан/пастух"@ru ;
+    :description "Весёлый пастух великанши. Сидел на холме, играл на арфе."@ru ;
+    :gender "мужской"@ru ;
+    :livesIn :Ironwood ;
+    :name "Эггдер"@ru ;
+    :origin "пастух великанши"@ru .
+
+:Eikinskjaldi a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "карлик"@ru ;
+    :description "Карлик из «Прорицания вёльвы». Имя упоминается дважды (строфы 13 и 16); оба упоминания сведены в одну сущность."@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Dvalin_troop,
+        :Dwarfs ;
+    :name "Эйкинскьяльди"@ru .
+
+:Einherjar a :Group ;
+    :appearsIn :Voluspa ;
+    :description "Герои Отца Дружин — воины, живущие у Одина. Их будит Гуллинкамби."@ru ;
+    :groupType "дружина Одина"@ru ;
+    :name "Эйнхерии"@ru ;
+    :participatesIn :Event_Gullinkambi_Crow ;
+    :purpose "служение Одину, битва при Рагнарёке"@ru .
+
+:Embla a :Character ;
+    :appearsIn :Voluspa ;
+    :description "Первая женщина на земле, буквально «ива». Создана асами из дерева."@ru ;
+    :gender "женский"@ru ;
+    :name "Эмбла"@ru ;
+    :origin "создана асами из ивы"@ru ;
+    :participatesIn :Event_First_Humans .
+
+:Event_Dwarfs_Clay a :Event ;
+    :appearsIn :Voluspa ;
+    :causes :Event_First_Humans ;
+    :description "Карлики много слепили подобий людских из глины, как Дурин велел."@ru ;
+    :eventType "космогоническое событие"@ru ;
+    :name "Создание подобий людских из глины"@ru ;
+    :significance "создание подобий людей"@ru ;
+    :timePeriod "начало времён"@ru .
+
+:Event_Dwarfs_Naming a :Event ;
+    :appearsIn :Voluspa ;
+    :description "Перечисление имён карликов: Мотсогнир, Дурин и многие другие."@ru ;
+    :eventType "космогоническое событие"@ru ;
+    :name "Наречение карликов"@ru ;
+    :significance "установление имён племени карликов"@ru ;
+    :timePeriod "начало времён"@ru .
+
+:Event_Moral_Decay a :Event ;
+    :appearsIn :Voluspa ;
+    :description "Братья начнут биться друг с другом, родичи близкие в распрях погибнут; тягостно в мире, великий блуд, век мечей и секир, треснут щиты, век бурь и волков до гибели мира; щадить человек человека не станет."@ru ;
+    :eventType "эсхатологическое событие"@ru ;
+    :name "Моральное разложение перед гибелью богов"@ru ;
+    :significance "описание морального разложения, предшествующего Рагнарёку (усматривают христианское влияние)"@ru ;
+    :timePeriod "перед гибелью богов"@ru .
+
+:Event_Time_Ordering a :Event ;
+    :appearsIn :Voluspa ;
+    :causes :Event_GoldenAge ;
+    :description "Боги сели на троны могущества и стали совещаться; назвали ночь и дали прозвища её отпрыскам — вечеру, утру и середине дня, чтобы исчислять время."@ru ;
+    :eventType "космогоническое событие"@ru ;
+    :name "Упорядочение времени"@ru ;
+    :significance "установление счёта времени"@ru ;
+    :timePeriod "начало времён"@ru .
+
+:Fili a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "карлик"@ru ;
+    :description "Карлик из «Прорицания вёльвы»."@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Dwarfs ;
+    :name "Фили"@ru .
+
+:Finn a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "карлик"@ru ;
+    :description "Карлик из «войска Двалина»."@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Dvalin_troop ;
+    :name "Финн"@ru .
+
+:Fjalar a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "карлик"@ru ;
+    :description "Карлик из «войска Двалина»."@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Dvalin_troop ;
+    :name "Фьялар"@ru .
+
+:Fjalar_rooster a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "петух"@ru ;
+    :description "Багряный кочет, распевающий на деревьях лесных над Эггдером."@ru ;
+    :gender "мужской"@ru ;
+    :livesIn :Ironwood ;
+    :name "Фьялар (петух)"@ru ;
+    :origin "деревья лесные"@ru .
+
+:Frar a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "карлик"@ru ;
+    :description "Карлик из «Прорицания вёльвы»."@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Dwarfs ;
+    :name "Фрар"@ru .
+
+:Freg a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "карлик"@ru ;
+    :description "Карлик из «Прорицания вёльвы»."@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Dwarfs ;
+    :name "Фрег"@ru .
+
+:Frosti a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "карлик"@ru ;
+    :description "Карлик из «войска Двалина»."@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Dvalin_troop ;
+    :name "Фрости"@ru .
+
+:Fundin a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "карлик"@ru ;
+    :description "Карлик из «Прорицания вёльвы»."@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Dwarfs ;
+    :name "Фундин"@ru .
+
+:Gandalf a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "карлик"@ru ;
+    :description "Карлик из «Прорицания вёльвы»."@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Dwarfs ;
+    :name "Гандальв"@ru .
+
+:Geirskogul a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "валькирия"@ru ;
+    :description "Валькирия, дева Одина."@ru ;
+    :gender "женский"@ru ;
+    :memberOf :Valkyries ;
+    :name "Гейрскёгуль"@ru ;
+    :origin "дева Одина"@ru .
+
+:Giantess_1 a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "великанша"@ru ;
+    :description "Одна из трёх могучих дев из Ётунхейма, явившихся в золотой век. Точная идентификация неясна."@ru ;
+    :gender "женский"@ru ;
+    :memberOf :Giantesses ;
+    :name "Великанша (первая)"@ru ;
+    :origin "Ётунхейм"@ru ;
+    :participatesIn :Event_GoldenAge .
+
+:Giantess_2 a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "великанша"@ru ;
+    :description "Одна из трёх могучих дев из Ётунхейма."@ru ;
+    :gender "женский"@ru ;
+    :memberOf :Giantesses ;
+    :name "Великанша (вторая)"@ru ;
+    :origin "Ётунхейм"@ru ;
+    :participatesIn :Event_GoldenAge .
+
+:Giantess_3 a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "великанша"@ru ;
+    :description "Одна из трёх могучих дев из Ётунхейма."@ru ;
+    :gender "женский"@ru ;
+    :memberOf :Giantesses ;
+    :name "Великанша (третья)"@ru ;
+    :origin "Ётунхейм"@ru ;
+    :participatesIn :Event_GoldenAge .
+
+:Ginnar a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "карлик"@ru ;
+    :description "Карлик из «войска Двалина»."@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Dvalin_troop ;
+    :name "Гиннар"@ru .
+
+:Gloi a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "карлик"@ru ;
+    :description "Карлик из «войска Двалина»."@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Dvalin_troop ;
+    :name "Глои"@ru .
+
+:Gondul a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "валькирия"@ru ;
+    :description "Валькирия, дева Одина."@ru ;
+    :gender "женский"@ru ;
+    :memberOf :Valkyries ;
+    :name "Гёндуль"@ru ;
+    :origin "дева Одина"@ru .
+
+:Gotar a :Group ;
+    :appearsIn :Voluspa ;
+    :description "Племя, знаменитое своей воинственностью; название стало нарицательным для воинов. К племени готов готовы спешить валькирии."@ru ;
+    :groupType "племя воинов"@ru ;
+    :name "Готы"@ru ;
+    :purpose "война"@ru .
+
+:Gullinkambi a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "петух"@ru ;
+    :description "«Золотой гребешок». Петух, запевающий над асами; будит героев Отца Дружин."@ru ;
+    :gender "мужской"@ru ;
+    :name "Гуллинкамби"@ru ;
+    :origin "над асами"@ru ;
+    :participatesIn :Event_Gullinkambi_Crow .
+
+:Gullveig a :Character ;
+    :aliases "Хейд"@ru ;
+    :appearsIn :Voluspa ;
+    :description "Женщина, воплощающая жадность к золоту; имя значит «сила золота». Послана ванами асам. Погибла, пронзённая копьями; её жгло пламя в чертоге Одина; трижды сожгли её, трижды рождённую, и всё же она доселе живёт."@ru ;
+    :gender "женский"@ru ;
+    :name "Гулльвейг"@ru ;
+    :origin "послана ванами асам"@ru ;
+    :participatesIn :Event_First_War ;
+    :relatedTo :Heid .
+
+:Gunn a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "валькирия"@ru ;
+    :description "Валькирия, дева Одина."@ru ;
+    :gender "женский"@ru ;
+    :memberOf :Valkyries ;
+    :name "Гунн"@ru ;
+    :origin "дева Одина"@ru .
+
+:Hanar a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "карлик"@ru ;
+    :description "Карлик из «Прорицания вёльвы»."@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Dwarfs ;
+    :name "Ханар"@ru .
+
+:Har a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "карлик"@ru ;
+    :description "Карлик из «войска Двалина»."@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Dvalin_troop ;
+    :name "Хар"@ru .
+
+:Haugspori a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "карлик"@ru ;
+    :description "Карлик из «войска Двалина»."@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Dvalin_troop ;
+    :name "Хаугспори"@ru .
+
+:Hefti a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "карлик"@ru ;
+    :description "Карлик из «Прорицания вёльвы»."@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Dwarfs ;
+    :name "Хефти"@ru .
+
+:Hel_rooster a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "петух"@ru ;
+    :description "Петух, который под землёй вторит Гуллинкамби, у чертога Хель."@ru ;
+    :gender "мужской"@ru ;
+    :livesIn :Hel_hall ;
+    :name "Чёрно-красный петух"@ru ;
+    :origin "у чертога Хель"@ru ;
+    :participatesIn :Event_Gullinkambi_Crow .
+
+:Hild a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "валькирия"@ru ;
+    :description "Валькирия, дева Одина."@ru ;
+    :gender "женский"@ru ;
+    :memberOf :Valkyries ;
+    :name "Хильд"@ru ;
+    :origin "дева Одина"@ru .
+
+:Hlevang a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "карлик"@ru ;
+    :description "Карлик из «войска Двалина»."@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Dvalin_troop ;
+    :name "Хлеванг"@ru .
+
+:Honir a :Deity ;
+    :appearsIn :Voluspa ;
+    :description "Загадочный бог скандинавского пантеона; его сущность остаётся спорной. Дал Аску и Эмбле дух."@ru,
+        "Загадочный бог. Берёт прут жеребьевый после гибели мира."@ru ;
+    :domain "неясна"@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Ases ;
+    :name "Хёнир"@ru ;
+    :participatesIn :Event_First_Humans,
+        :Event_New_World .
+
+:Hornbori a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "карлик"@ru ;
+    :description "Карлик из «Прорицания вёльвы»."@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Dwarfs ;
+    :name "Хорнбори"@ru .
+
+:Hrolf_Kraki a :Hero ;
+    :appearsIn :Hrolf_Kraki_Saga ;
+    :description "Легендарный датский конунг, центральный персонаж древнескандинавского героического сказания."@ru ;
+    :epithet "Краки"@ru ;
+    :gender "мужской"@ru ;
+    :name "Хрольв Краки"@ru ;
+    :notableDeeds "Прославился как правитель и воин; его подвиги описаны в саге о Хрольве Краки."@ru ;
+    :origin "легендарная датская традиция"@ru ;
+    :owns :Skofnung .
+
+:Hrym a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "великан"@ru ;
+    :description "Великан. Едет с востока, щитом заслонясь."@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Giants ;
+    :name "Хрюм"@ru ;
+    :origin "с востока"@ru ;
+    :participatesIn :Event_Ragnarok_Battle .
+
+:Idavoll a :Location ;
+    :appearsIn :Voluspa ;
+    :description "Поле, где встретились асы и начали строить капища, ковать сокровища и создавать орудия."@ru,
+        "Поле, где встречаются асы после гибели мира. Там снова найдутся в высокой траве тавлеи золотые, что им для игры служили когда-то."@ru ;
+    :geographicalDescription "луговое пространство, место встреч асов"@ru ;
+    :locatedIn :Asgard ;
+    :locationType "поле"@ru,
+        "поле, место собраний богов"@ru ;
+    :name "Идавёлль-поле"@ru .
+
+:Ingvi a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "карлик"@ru ;
+    :description "Карлик из «войска Двалина»."@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Dvalin_troop ;
+    :name "Ингви"@ru .
+
+:Jari a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "карлик"@ru ;
+    :description "Карлик из «Прорицания вёльвы»."@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Dwarfs ;
+    :name "Яри"@ru .
+
+:Kili a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "карлик"@ru ;
+    :description "Карлик из «Прорицания вёльвы»."@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Dwarfs ;
+    :name "Кили"@ru .
+
+:Lit a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "карлик"@ru ;
+    :description "Карлик из «Прорицания вёльвы»."@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Dwarfs ;
+    :name "Лит"@ru .
+
+:Lodur a :Deity ;
+    :appearsIn :Voluspa ;
+    :description "Фигура ещё менее ясная, чем Хёнир. Дал Аску и Эмбле тепло и румянец лицам."@ru ;
+    :domain "неясна"@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Ases ;
+    :name "Лодур"@ru ;
+    :participatesIn :Event_First_Humans .
+
+:Loni a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "карлик"@ru ;
+    :description "Карлик из «Прорицания вёльвы»."@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Dwarfs ;
+    :name "Лони"@ru .
+
+:Mimir_well a :Place ;
+    :appearsIn :Voluspa ;
+    :description "Славный источник, в котором скрыт глаз Одина (залог Владыки). Каждое утро Мимир пьёт мёд с залога Владыки. С залога Владыки течёт мутный водопад."@ru ;
+    :name "Источник Мимира"@ru .
+
+:Mimirs_children a :Group ;
+    :appearsIn :Voluspa ;
+    :description "Великаны или реки и ручьи (?). Завели игру, возвестив конец."@ru ;
+    :groupType "великаны или реки/ручьи (неясно)"@ru ;
+    :name "Дети Мимира"@ru ;
+    :participatesIn :Event_Heimdall_Trumpet ;
+    :purpose "возвещение конца"@ru ;
+    :relatedTo :Mimir .
+
+:Mjodvitnir a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "карлик"@ru ;
+    :description "Карлик из «Прорицания вёльвы»."@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Dwarfs ;
+    :name "Мьёдвитнир"@ru .
+
+:Motsognir a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "карлик"@ru ;
+    :description "Старший из племени карликов, названный первым."@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Dwarfs ;
+    :name "Мотсогнир"@ru ;
+    :origin "племя карликов"@ru .
+
+:Muspell a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "огненный великан"@ru ;
+    :description "По-видимому, имя огненного великана. В древневерхненемецком произведении X в. встречается слово muspilli — «конец мира, страшный суд». Неясно, христианского происхождения это слово или языческого. С востока в ладье Муспелля люди плывут по волнам."@ru ;
+    :gender "мужской"@ru ;
+    :livesIn :Muspelheim ;
+    :memberOf :Giants ;
+    :name "Муспелль"@ru ;
+    :origin "Муспельхейм"@ru ;
+    :participatesIn :Event_Ragnarok_Battle .
+
+:Naglfar a :Artifact ;
+    :appearsIn :Voluspa ;
+    :artifactType "корабль"@ru ;
+    :description "Корабль, который будет построен из ногтей мертвецов. Плывёт в час гибели богов. В Исландии до сих пор распространено поверье, что у мёртвых надо обрезать ногти, дабы их не использовали злые силы."@ru ;
+    :material "ногти мертвецов"@ru ;
+    :name "Нагльфар"@ru ;
+    :properties "плывёт при гибели богов"@ru ;
+    :relatedTo :Event_Ragnarok_Battle .
+
+:Nali a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "карлик"@ru ;
+    :description "Карлик из «Прорицания вёльвы»."@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Dwarfs ;
+    :name "Нали"@ru .
+
+:Nar a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "карлик"@ru ;
+    :description "Карлик из «Прорицания вёльвы»."@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Dwarfs ;
+    :name "Нар"@ru .
+
+:Nidhogg a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "дракон"@ru ;
+    :description "Чёрный дракон, сверкающий змей с Тёмных Вершин. Несёт над полем, летя, под крыльями трупы. Пора вёльве исчезнуть."@ru,
+        "Чёрный дракон. Глодал трупы умерших, терзал мужей на Береге Мертвых."@ru ;
+    :gender "мужской"@ru ;
+    :livesIn :Dark_Peaks,
+        :Nastrond ;
+    :name "Нидхёгг"@ru ;
+    :origin "Берег Мертвых"@ru,
+        "Тёмные Вершины"@ru ;
+    :participatesIn :Event_Nidhogg_Flight .
+
+:Nidi a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "карлик"@ru ;
+    :description "Карлик из «Прорицания вёльвы»."@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Dwarfs ;
+    :name "Ниди"@ru .
+
+:Niflheim a :World ;
+    :characteristics "связан с холодом и первозданным туманом; соотношение Нифльхейма с другими северными областями в источниках описывается неодинаково"@ru ;
+    :cosmologicalRole "мир тумана и холода"@ru ;
+    :description "Мир тумана, холода и мрака."@ru ;
+    :name "Нифльхейм"@ru .
+
+:Nii a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "карлик"@ru ;
+    :description "Карлик из «Прорицания вёльвы»."@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Dwarfs ;
+    :name "Нии"@ru .
+
+:Nordri a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "карлик"@ru ;
+    :description "Карлик из «Прорицания вёльвы»; имя означает «северный»."@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Dwarfs ;
+    :name "Нордри"@ru .
+
+:Nori a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "карлик"@ru ;
+    :description "Карлик из «Прорицания вёльвы»."@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Dwarfs ;
+    :name "Нори"@ru .
+
+:Nyrad a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "карлик"@ru ;
+    :description "Карлик из «Прорицания вёльвы»."@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Dwarfs ;
+    :name "Нюрад"@ru .
+
+:Ori a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "карлик"@ru ;
+    :description "Карлик из «войска Двалина»."@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Dvalin_troop ;
+    :name "Ори"@ru .
+
+:Radsvinn a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "карлик"@ru ;
+    :description "Карлик из «Прорицания вёльвы»."@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Dwarfs ;
+    :name "Радсвинн"@ru .
+
+:Regin a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "карлик"@ru ;
+    :description "Карлик из «Прорицания вёльвы»."@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Dwarfs ;
+    :name "Регин"@ru .
+
+:Sigurd a :Hero ;
+    :appearsIn :Sigurd_and_Fafnir ;
+    :description "Легендарный герой германо-скандинавского эпического предания, известный победой над драконом Фафниром."@ru ;
+    :epithet "Убийца Фафнира"@ru ;
+    :gender "мужской"@ru ;
+    :name "Сигурд"@ru ;
+    :notableDeeds "Победил дракона Фафнира и завладел его сокровищем."@ru ;
+    :origin "германо-скандинавская героическая традиция"@ru ;
+    :uses :Gram .
+
+:Skafinn a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "карлик"@ru ;
+    :description "Карлик из «войска Двалина»."@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Dvalin_troop ;
+    :name "Скафинн"@ru .
+
+:Skirvir a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "карлик"@ru ;
+    :description "Карлик из «войска Двалина»."@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Dvalin_troop ;
+    :name "Скирвир"@ru .
+
+:Skogul a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "валькирия"@ru ;
+    :description "Валькирия, дева Одина, вторая из перечисленных."@ru ;
+    :gender "женский"@ru ;
+    :memberOf :Valkyries ;
+    :name "Скёгуль"@ru ;
+    :origin "дева Одина"@ru .
+
+:Skuld a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "валькирия"@ru,
+        "норна"@ru ;
+    :description "Валькирия, дева Одина, со щитом. Одна из перечисленных валькирий, которым любо скакать повсюду. (Также норна — id Skuld из фрагмента 3; при слиянии объединить.)"@ru,
+        "Третья из трёх норн, богинь судьбы. Буквально «долг». Одна из мудрых дев, возникших у ключа под древом высоким. Резала руны, судила судьбы, выбирала жизнь детям людей, готовила жребий."@ru ;
+    :gender "женский"@ru ;
+    :memberOf :Norns,
+        :Valkyries ;
+    :name "Скульд"@ru ;
+    :origin "возникла у ключа под древом высоким"@ru,
+        "дева Одина"@ru ;
+    :participatesIn :Event_Norns_Emerge .
+
+:Sli%C3%B0 a :Location ;
+    :appearsIn :Voluspa ;
+    :description "Поток холодный, льётся с востока, несёт мечи. «Свирепый»."@ru ;
+    :locatedIn :Midgard ;
+    :locationType "поток"@ru ;
+    :name "Слид"@ru .
+
+:Source_Edda_1975 a :Source ;
+    :author "А. И. Корсун (перевод), М. И. Стеблин-Каменский (примечания)"@ru ;
+    :describes :Voluspa ;
+    :description "Издание в серии «Библиотека всемирной литературы», т. 9. Перевод А. И. Корсуна, примечания М. И. Стеблин-Каменского."@ru ;
+    :language "ru"^^xsd:language ;
+    :name "Беовульф. Старшая Эдда. Песнь о Нибелунгах"@ru ;
+    :publicationDate "1975"^^xsd:gYear ;
+    :sourceType "книга"@ru .
+
+:Sudri a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "карлик"@ru ;
+    :description "Карлик из «Прорицания вёльвы»; имя означает «южный»."@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Dwarfs ;
+    :name "Судри"@ru .
+
+:Svartalfheim a :World ;
+    :characteristics "отождествление и границы этого мира в источниках трактуются неодинаково; не следует автоматически считать его тождественным Нидавеллиру"@ru ;
+    :cosmologicalRole "мир тёмных альвов"@ru ;
+    :description "Мир, название которого связывают с тёмными альвами."@ru ;
+    :name "Свартальвхейм"@ru .
+
+:Svior a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "карлик"@ru ;
+    :description "Карлик из «Прорицания вёльвы»."@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Dwarfs ;
+    :name "Свиор"@ru .
+
+:Thekk a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "карлик"@ru ;
+    :description "Карлик из «Прорицания вёльвы»."@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Dwarfs ;
+    :name "Текк"@ru .
+
+:Thorin a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "карлик"@ru ;
+    :description "Карлик из «Прорицания вёльвы»."@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Dwarfs ;
+    :name "Торин"@ru .
+
+:Thrain a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "карлик"@ru ;
+    :description "Карлик из «Прорицания вёльвы»."@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Dwarfs ;
+    :name "Траин"@ru .
+
+:Thror a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "карлик"@ru ;
+    :description "Карлик из «Прорицания вёльвы»."@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Dwarfs ;
+    :name "Трор"@ru .
+
+:Troll_SunStealer a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "тролль"@ru ;
+    :description "Из рода Фенрира. Станет похитителем солнца; будет грызть трупы людей, кровью зальёт жилище богов; солнце померкнет в летнюю пору, бури взъярятся."@ru ;
+    :gender "мужской"@ru ;
+    :name "Мерзостный тролль (похититель солнца)"@ru ;
+    :origin "род Фенрира"@ru ;
+    :participatesIn :Event_Fenrir_Birth ;
+    :relatedTo :Fenrir .
+
+:Urd a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "норна"@ru ;
+    :description "Одна из норн. Буквально «судьба». У источника Урд вечно зеленеет Иггдрасиль."@ru,
+        "Первая из трёх норн, богинь судьбы. Буквально «судьба»/«становление». Одна из мудрых дев, возникших у ключа под древом высоким. Резала руны, судила судьбы, выбирала жизнь детям людей, готовила жребий."@ru ;
+    :gender "женский"@ru ;
+    :memberOf :Norns ;
+    :name "Урд"@ru ;
+    :origin "возникла у ключа под древом высоким"@ru,
+        "норны"@ru ;
+    :participatesIn :Event_Norns_Emerge .
+
+:Urd_well a :Location ;
+    :appearsIn :Voluspa ;
+    :description "Ключ под древом высоким, у которого возникли норны."@ru ;
+    :locatedIn :Asgard ;
+    :locationType "источник"@ru ;
+    :name "Источник Урд"@ru .
+
+:Vanaheim a :World ;
+    :characteristics "связан с ванами; в мифологической традиции упоминается как отдельный мир"@ru ;
+    :cosmologicalRole "мир богов-ванов"@ru ;
+    :description "Мир ванов — группы божеств, связанных, в частности, с плодородием и благополучием."@ru ;
+    :name "Ванахейм"@ru .
+
+:Veig a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "карлик"@ru ;
+    :description "Карлик из «Прорицания вёльвы»."@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Dwarfs ;
+    :name "Вейг"@ru .
+
+:Verdandi a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "норна"@ru ;
+    :description "Вторая из трёх норн, богинь судьбы. Буквально «становление». Одна из мудрых дев, возникших у ключа под древом высоким. Резала руны, судила судьбы, выбирала жизнь детям людей, готовила жребий."@ru ;
+    :gender "женский"@ru ;
+    :memberOf :Norns ;
+    :name "Верданди"@ru ;
+    :origin "возникла у ключа под древом высоким"@ru ;
+    :participatesIn :Event_Norns_Emerge .
+
+:Vestri a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "карлик"@ru ;
+    :description "Карлик из «Прорицания вёльвы»; имя означает «западный»."@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Dwarfs ;
+    :name "Вестри"@ru .
+
+:Vili_dwarf a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "карлик"@ru ;
+    :description "Карлик из «Прорицания вёльвы»."@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Dwarfs ;
+    :name "Вили"@ru .
+
+:Vindalf a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "карлик"@ru ;
+    :description "Карлик из «Прорицания вёльвы»."@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Dwarfs ;
+    :name "Виндальв"@ru .
+
+:Virvir a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "карлик"@ru ;
+    :description "Карлик из «войска Двалина»."@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Dvalin_troop ;
+    :name "Вирвир"@ru .
+
+:Vit a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "карлик"@ru ;
+    :description "Карлик из «Прорицания вёльвы»."@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Dwarfs ;
+    :name "Вит"@ru .
+
+:World_Ruler a :Deity ;
+    :appearsIn :Voluspa ;
+    :description "Нисходит тогда мира владыка, правящий всем властелин могучий. В строфе 65 многие видят влияние христианства; точная идентификация неясна (возможно, Один или христианский Бог)."@ru ;
+    :domain "власть над миром"@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Ases ;
+    :name "Владыка мира"@ru ;
+    :participatesIn :Event_New_World .
+
+:Yggdrasil a :Place ;
+    :appearsIn :Voluspa ;
+    :description "Мировое древо, ясень высокий. Трепещет, гудит древний ствол, когда турс вырывается."@ru,
+        "Мировое древо, ясень. Буквально — «конь Одина». Его ветви раскинуты над всем миром и кладут ему предел в пространстве. Один повесился на этом древе, чтобы приобрести тайные знания."@ru,
+        "Мировое древо, ясень. Древо высокое, до неба встающее. Под ним спрятан слух Хеймдалля."@ru,
+        "Мировое древо, ясень. Древо, омытое влагою мутной; росы с него на долы нисходят; над источником Урд зеленеет он вечно."@ru ;
+    :name "Иггдрасиль"@ru .
+
+:Beli a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "великан"@ru ;
+    :description "Великан, которого убил Фрейр."@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Giants ;
+    :name "Бели"@ru ;
+    :opposes :Frey ;
+    :origin "великан"@ru .
+
+:Brimir_hall a :Location ;
+    :appearsIn :Voluspa ;
+    :description "Чертог великанов на Окольнир."@ru ;
+    :locatedIn :Jotunheim ;
+    :locationType "чертог"@ru ;
+    :name "Бримир (чертог)"@ru .
+
+:Byleist a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "ётун"@ru ;
+    :description "Брат Локи."@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Giants ;
+    :name "Бюлейст"@ru ;
+    :origin "ётун"@ru ;
+    :participatesIn :Event_Ragnarok_Battle .
+
+:Dark_Peaks a :Location ;
+    :appearsIn :Voluspa ;
+    :description "Место, откуда прилетает Нидхёгг — чёрный дракон, сверкающий змей."@ru ;
+    :geographicalDescription "тёмные горные вершины"@ru ;
+    :locatedIn :Helheim ;
+    :locationType "горы"@ru ;
+    :name "Тёмные Вершины"@ru .
+
+:Dvalin a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "карлик"@ru ;
+    :description "Карлик из «Прорицания вёльвы». Упомянуто «войско Двалина» — род карликов."@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Dwarfs ;
+    :name "Двалин"@ru .
+
+:Event_Gods_Council_War a :Event ;
+    :appearsIn :Voluspa ;
+    :causes :Event_First_War ;
+    :description "Тогда сели боги на троны могущества и совещаться стали священные: стерпят ли асы обиду без выкупа иль боги в отмщенье выкуп возьмут."@ru ;
+    :eventType "совещание богов"@ru ;
+    :name "Совещание богов о выкупе"@ru ;
+    :significance "попытка урегулировать конфликт"@ru ;
+    :timePeriod "дни первой войны"@ru .
+
+:Event_World_Rebirth a :Event ;
+    :appearsIn :Voluspa ;
+    :description "Вздымается снова из моря земля, зеленея, как прежде; падают воды, орёл пролетает, рыбу из волн хочет он выловить."@ru ;
+    :eventType "космогоническое событие"@ru ;
+    :name "Возрождение земли"@ru ;
+    :significance "новое рождение мира"@ru ;
+    :timePeriod "после Рагнарёка"@ru .
+
+:Fensalir a :Location ;
+    :appearsIn :Voluspa ;
+    :description "Жилище Фригг."@ru ;
+    :locatedIn :Asgard ;
+    :locationType "чертог"@ru ;
+    :name "Фенсалир"@ru .
+
+:Fjorgyn a :Deity ;
+    :aliases "Хлодюн"@ru ;
+    :appearsIn :Voluspa ;
+    :description "Мать Тора. Также известна как Хлодюн."@ru ;
+    :gender "женский"@ru ;
+    :name "Фьёргюн (Хлодюн)"@ru ;
+    :origin "мать Тора"@ru ;
+    :parentOf :Thor .
+
+:Garm a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "пёс/волк"@ru ;
+    :description "Чудовищный пёс, охраняющий преисподнюю (по одной версии), или волк Фенрир (по другой). Лает громко у Гнипахеллира; привязь не выдержит — вырвется Жадный."@ru ;
+    :gender "мужской"@ru ;
+    :livesIn :Gnipahellir ;
+    :name "Гарм"@ru ;
+    :origin "Гнипахеллир"@ru ;
+    :participatesIn :Event_Garm_Bark .
+
+:Gjallarhorn a :Artifact ;
+    :appearsIn :Voluspa ;
+    :artifactType "рог"@ru ;
+    :description "Рог Хеймдалля, в который он затрубит перед гибелью богов."@ru ;
+    :material "не указан"@ru ;
+    :name "Гьяллархорн"@ru ;
+    :properties "звук рога возвещает начало Рагнарёка"@ru .
+
+:Gram a :Weapon ;
+    :appearsIn :Sigurd_and_Fafnir ;
+    :artifactType "меч"@ru ;
+    :description "Знаменитый меч, связанный с героическим циклом о Сигурде."@ru ;
+    :material "не уточняется в данном фрагменте"@ru ;
+    :name "Грам"@ru ;
+    :properties "Связан с подвигом Сигурда и победой над Фафниром."@ru ;
+    :specialAbilities "В преданиях выступает как исключительное героическое оружие."@ru ;
+    :weaponType "меч"@ru .
+
+:Gungnir a :Weapon ;
+    :appearsIn :Voluspa ;
+    :artifactType "копьё"@ru ;
+    :description "Копьё Одина."@ru ;
+    :material "не указан"@ru ;
+    :name "Гунгнир"@ru ;
+    :properties "символ власти Одина"@ru ;
+    :specialAbilities "не указаны в тексте"@ru ;
+    :weaponType "копьё"@ru .
+
+:Heid a :Character ;
+    :aliases "Гулльвейг"@ru ;
+    :appearsIn :Voluspa ;
+    :description "Имя Гулльвейг, под которым её называли, встречая в домах. Вещая колдунья, творила волшбу жезлом колдовским; умы покорялись её чародейству злым женам на радость. Обычное имя колдуний."@ru ;
+    :gender "женский"@ru ;
+    :name "Хейд"@ru ;
+    :origin "ипостась Гулльвейг"@ru ;
+    :participatesIn :Event_First_War .
+
+:Hel_hall a :Location ;
+    :appearsIn :Voluspa ;
+    :description "Чертог Хель, под землёй. Там чёрно-красный петух вторит Гуллинкамби."@ru ;
+    :geographicalDescription "подземный чертог"@ru ;
+    :locatedIn :Helheim ;
+    :locationType "чертог"@ru ;
+    :name "Чертог Хель"@ru .
+
+:Lovar a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "карлик"@ru ;
+    :description "Карлик, чьими предками названы карлики из «войска Двалина»."@ru ;
+    :gender "мужской"@ru ;
+    :name "Ловар"@ru .
+
+:Mimir a :Deity ;
+    :appearsIn :Voluspa ;
+    :description "Мудрец, брат Бестлы, матери Одина. В его источнике сокрыт глаз Одина (залог Владыки). Каждое утро Мимир пьёт мёд с залога Владыки."@ru,
+        "Мудрец. В «Саге об Инглингах» асы послали Мимира заложником к ванам, те отрубили ему голову и послали назад асам, а Один сохранил её при помощи колдовства; она открывала ему тайны. «Дети Мимира» — великаны или реки и ручьи (?)."@ru ;
+    :gender "мужской"@ru ;
+    :name "Мимир"@ru ;
+    :origin "брат Бестлы"@ru ;
+    :participatesIn :Event_Heimdall_Trumpet ;
+    :relatedTo :Odin .
+
+:Nastrond a :Location ;
+    :appearsIn :Voluspa ;
+    :description "Место, далёкое от солнца. Дом, дверью на север; из змей живых сплетен. Нидхёгг глодал там трупы."@ru ;
+    :locatedIn :Helheim ;
+    :locationType "берег/область мёртвых"@ru ;
+    :name "Берег Мертвых"@ru .
+
+:Nidavellir a :World ;
+    :appearsIn :Voluspa ;
+    :characteristics "связан с карликами и их чертогом; в A-Box фрагменте 04 уже присутствует как Place и при объединении должен быть переклассифицирован в World"@ru ;
+    :cosmologicalRole "мир карликов (цвергов)"@ru ;
+    :description "Мир карликов (цвергов); в «Прорицании вёльвы» упоминается как место, где находится золотой чертог карликов."@ru ;
+    :name "Нидавеллир"@ru .
+
+:Okolnir a :Location ;
+    :appearsIn :Voluspa ;
+    :description "«Неохлаждающийся». Там стоял дом — чертог великанов, зовётся Бримир."@ru ;
+    :locatedIn :Jotunheim ;
+    :locationType "область"@ru ;
+    :name "Окольнир"@ru .
+
+:Old_woman a :Creature ;
+    :appearsIn :Voluspa ;
+    :creatureType "ведьма/великанша"@ru ;
+    :description "Сидела в Железном Лесу и породила там Фенрира род. Вероятно, великанша/ведьма."@ru ;
+    :gender "женский"@ru ;
+    :livesIn :Ironwood ;
+    :name "Старуха из Железного Леса"@ru ;
+    :origin "Железный Лес"@ru ;
+    :participatesIn :Event_Fenrir_Birth .
+
+:People a :Group ;
+    :appearsIn :Voluspa ;
+    :description "Люди, называемые детьми Хеймдалля."@ru ;
+    :groupType "народ"@ru ;
+    :name "Люди (дети Хеймдалля)"@ru ;
+    :purpose "население Мидгарда"@ru ;
+    :relatedTo :Heimdall .
+
+:Sigyn a :Deity ;
+    :appearsIn :Voluspa ;
+    :description "Жена Локи. Сидит под Хвералундом, о муже своём горько печалясь."@ru ;
+    :gender "женский"@ru ;
+    :livesIn :Hveralund ;
+    :name "Сигюн"@ru ;
+    :origin "жена Локи"@ru ;
+    :participatesIn :Event_Loki_Punishment ;
+    :spouseOf :Loki .
+
+:Skofnung a :Weapon ;
+    :appearsIn :Hrolf_Kraki_Saga ;
+    :artifactType "меч"@ru ;
+    :description "Знаменитый меч, связанный с Хрольвом Краки и его дружиной."@ru ;
+    :material "не уточняется в данном фрагменте"@ru ;
+    :name "Скофнунг"@ru ;
+    :properties "Считается одним из прославленных мечей скандинавской героической традиции."@ru ;
+    :specialAbilities "В преданиях ему приписываются особые боевые свойства."@ru ;
+    :weaponType "меч"@ru .
+
+:Surtr a :Creature ;
+    :abilities "правит огнём; губит ветви (огонь)"@ru ;
+    :appearsIn :Voluspa ;
+    :creatureType "огненный великан"@ru ;
+    :description "Подземный великан, правящий огнём; буквально «чёрный». Предполагают, что он — отражение исландских вулканов. Едет с юга с губящим ветви (огнём); солнце блестит на мечах богов; рушатся горы, мрут великанши; в Хель идут люди, расколото небо."@ru ;
+    :gender "мужской"@ru ;
+    :livesIn :Muspelheim ;
+    :memberOf :Giants ;
+    :name "Сурт"@ru ;
+    :opposes :Frey ;
+    :origin "подземный мир"@ru ;
+    :participatesIn :Event_Ragnarok_Battle,
+        :Event_World_Burning .
+
+:Valhalla a :Location ;
+    :appearsIn :Voluspa ;
+    :description "Жилище Одина, чертог павших воинов."@ru ;
+    :locatedIn :Asgard ;
+    :locationType "чертог"@ru ;
+    :name "Вальгалла"@ru .
+
+:Ve a :Deity ;
+    :appearsIn :Voluspa ;
+    :description "Брат Одина, сын Бора. Участвовал вместе с Одином и Вили в создании Мидгарда."@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Ases ;
+    :name "Ве"@ru ;
+    :origin "сын Бора"@ru ;
+    :participatesIn :Event_Creation_Midgard .
+
+:Vili a :Deity ;
+    :appearsIn :Voluspa ;
+    :description "Брат Одина, сын Бора. Участвовал вместе с Одином и Ве в создании Мидгарда."@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Ases ;
+    :name "Вили"@ru ;
+    :origin "сын Бора"@ru ;
+    :participatesIn :Event_Creation_Midgard .
+
+:Volva a :Character ;
+    :aliases "прорицательница, колдунья"@ru ;
+    :appearsIn :Voluspa ;
+    :description "Прорицательница, колдунья. Завершает прорицание: «пора ей исчезнуть» — ей, вёльве, которая говорит прорицание."@ru,
+        "Прорицательница, колдунья. Колдовала тайно однажды, когда князь асов в глаза посмотрел ей. Один дал ей ожерелья и кольца взамен получил с волшбой прорицанья; сквозь все миры взор её проникал."@ru,
+        "Прорицательница, колдунья. От её лица ведётся повествование в «Прорицании вёльвы». Она вещает, выполняя просьбу Одина."@ru ;
+    :gender "женский"@ru ;
+    :name "Вёльва"@ru ;
+    :origin "великанского рода"@ru,
+        "великанского рода (породили её великаны)"@ru ;
+    :participatesIn :Event_Nidhogg_Flight,
+        :Event_Volva_Divination ;
+    :relatedTo :Odin .
+
+:Wind_House a :Location ;
+    :appearsIn :Voluspa ;
+    :description "Небо. Там живут сыновья братьев обоих (Бальдра и Хёда?) после гибели мира."@ru ;
+    :geographicalDescription "небесная область"@ru ;
+    :locatedIn :Asgard ;
+    :locationType "небо"@ru ;
+    :name "Дом ветров"@ru .
+
+:Ymir a :Creature ;
+    :abilities "его тело послужило материалом для создания мира"@ru ;
+    :aliases "Бримир, Блаин"@ru ;
+    :appearance "огромный великан"@ru ;
+    :appearsIn :Voluspa ;
+    :creatureType "великан, первосущество"@ru ;
+    :description "Древнейший из великанов, первосущество. Из его тела был создан мир. Отождествляется с Бримиром и, возможно, Блаином."@ru ;
+    :gender "мужской"@ru ;
+    :name "Имир"@ru ;
+    :origin "рождён до века"@ru ;
+    :relatedTo :Odin .
+
+:Baldr a :Deity ;
+    :appearsIn :Voluspa ;
+    :childOf :Frigg,
+        :Odin ;
+    :description "Светлый бог, сын Одина и Фригг, брат Тора. Стройный, прекрасный; стоял над полем, возвышаясь. Принял смерть от омелы — оружия, брошенного Хёдом по наущению Локи. Все боги оплакивали его."@ru,
+        "Светлый бог, сын Одина и Фригг. Вернётся после гибели мира; жить будет с Хёдом у Хрофта в чертогах, в жилище богов."@ru ;
+    :domain "свет, красота"@ru ;
+    :gender "мужской"@ru ;
+    :livesIn :Gimle ;
+    :memberOf :Ases ;
+    :name "Бальдр"@ru ;
+    :origin "сын Одина и Фригг"@ru ;
+    :participatesIn :Event_Baldr_Death,
+        :Event_Baldr_Return ;
+    :relatedTo :Baldr_Hod_sons,
+        :Hod,
+        :Vali .
+
+:Baldr_Hod_sons a :Group ;
+    :appearsIn :Voluspa ;
+    :description "Братьев обоих (Бальдра и Хёда?) сыновья живут в доме ветров (небе) после гибели мира."@ru ;
+    :groupType "потомство богов"@ru ;
+    :livesIn :Wind_House ;
+    :name "Сыновья Бальдра и Хёда"@ru ;
+    :participatesIn :Event_New_World ;
+    :purpose "жизнь в новом мире"@ru .
+
+:Event_Ases_Reunion a :Event ;
+    :appearsIn :Voluspa ;
+    :causes :Event_Baldr_Return ;
+    :description "Встречаются асы на Идавёлль-поле, о поясе мира могучем беседуют и вспоминают о славных событьях и рунах древних великого бога. Снова найтись должны на лугу в высокой траве тавлеи золотые, что им для игры служили когда-то."@ru ;
+    :eventType "событие после гибели мира"@ru ;
+    :name "Встреча асов на Идавёлль-поле"@ru ;
+    :significance "возрождение мира и памяти богов"@ru ;
+    :timePeriod "после Рагнарёка"@ru .
+
+:Event_DwarfsCreation a :Event ;
+    :appearsIn :Voluspa ;
+    :description "Боги совещались, кто должен создать племя карликов из крови Бримира и кости Блаина."@ru ;
+    :eventType "космогоническое событие"@ru ;
+    :name "Создание племени карликов"@ru ;
+    :significance "создание племени карликов"@ru ;
+    :timePeriod "начало времён"@ru .
+
+:Event_Gods_Council_Fortress a :Event ;
+    :appearsIn :Voluspa ;
+    :causes :Event_Thor_Battle ;
+    :description "Тогда сели боги на троны могущества и совещаться священные стали: кто небосвод сгубить покусился и Ода жену отдать великанам?"@ru ;
+    :eventType "совещание богов"@ru ;
+    :name "Совещание богов о небосводе и Фрейе"@ru ;
+    :significance "выявление нарушителя клятв"@ru ;
+    :timePeriod "после первой войны"@ru .
+
+:Event_Thor_Battle a :Event ;
+    :appearsIn :Voluspa ;
+    :description "Разгневанный Тор один начал битву — не усидит он, узнав о подобном! Крепкие были попраны клятвы, тот договор, что досель соблюдался."@ru ;
+    :eventType "битва"@ru ;
+    :name "Битва Тора"@ru ;
+    :significance "наказание за нарушение клятв"@ru ;
+    :timePeriod "после совещания богов"@ru .
+
+:Event_Volva_Divination a :Event ;
+    :appearsIn :Voluspa ;
+    :description "Один дал вёльве ожерелья и кольца, взамен получил с волшбой прорицанья; сквозь все миры взор её проникал. Она колдовала тайно однажды, когда князь асов в глаза посмотрел ей."@ru ;
+    :eventType "прорицание"@ru ;
+    :name "Прорицание вёльвы"@ru ;
+    :significance "получение Одином прорицания"@ru ;
+    :timePeriod "до начала повествования"@ru .
+
+:Event_Yggdrasil_Tremble a :Event ;
+    :appearsIn :Voluspa ;
+    :description "Трепещет Иггдрасиль, ясень высокий, гудит древний ствол, турс вырывается."@ru ;
+    :eventType "эсхатологическое событие"@ru ;
+    :name "Трепет Иггдрасиля"@ru ;
+    :significance "освобождение Фенрира/турса"@ru ;
+    :timePeriod "начало гибели богов"@ru .
+
+:Frey a :Deity ;
+    :appearsIn :Voluspa ;
+    :description "Убийца Бели. Суртом схватился. Бели — великан, которого убил Фрейр."@ru ;
+    :domain "плодородие, мир"@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Vanes ;
+    :name "Фрейр"@ru ;
+    :opposes :Beli,
+        :Surtr ;
+    :origin "ван"@ru .
+
+:Frigg a :Deity ;
+    :aliases "Хлин"@ru ;
+    :appearsIn :Voluspa ;
+    :description "Жена Одина, мать Бальдра. Взяла клятву со всех вещей, что они не будут вредить Бальдру (кроме побега омелы). Оплакала Бальдра, в Фенсалир сидя, — Вальгаллы скорбь."@ru,
+        "Жена Одина, мать Бальдра. Хлин — одно из её имён. Новое горе Хлин — смерть Одина, старое горе — смерть Бальдра. Радость Фригг — Один."@ru ;
+    :domain "брак, материнство"@ru ;
+    :gender "женский"@ru ;
+    :livesIn :Fensalir ;
+    :memberOf :Ases ;
+    :name "Фригг"@ru ;
+    :origin "жена Одина"@ru ;
+    :parentOf :Baldr ;
+    :participatesIn :Event_Baldr_Death ;
+    :spouseOf :Odin .
+
+:Gimle a :Location ;
+    :appearsIn :Voluspa ;
+    :description "Место, где стоит чертог, солнца чудесней, сияя золотом. Там будут жить дружины верные, вечное счастье там суждено им."@ru ;
+    :geographicalDescription "место нового мира, сияющее золотом"@ru ;
+    :locatedIn :Asgard ;
+    :locationType "чертог"@ru ;
+    :name "Гимле"@ru .
+
+:Gnipahellir a :Location ;
+    :appearsIn :Voluspa ;
+    :description "Место, у которого лает Гарм."@ru,
+        "Место, у которого лает Гарм. Привязь не выдержит — вырвется Жадный."@ru ;
+    :geographicalDescription "пещера/скала, место обитания Гарма"@ru ;
+    :locatedIn :Helheim ;
+    :locationType "пещера"@ru ;
+    :name "Гнипахеллир"@ru .
+
+:Heimdall a :Deity ;
+    :appearsIn :Voluspa ;
+    :description "Страж богов, «светлейший из асов». Родился от девяти матерей. Перед гибелью богов затрубит в свой рог."@ru,
+        "Страж богов. Его слух спрятан под древом, до неба встающим. Возможно, речь идёт о роге, в который он затрубит перед началом гибели богов; по другой версии, он заложил свой слух, как Один — свой глаз."@ru,
+        "Страж богов. Трубит в рог Гьяллархорн, возвещая конец."@ru ;
+    :domain "стража, бдение"@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Ases ;
+    :name "Хеймдалль"@ru ;
+    :origin "рождён от девяти матерей"@ru ;
+    :owns :Gjallarhorn ;
+    :participatesIn :Event_Heimdall_Trumpet ;
+    :powers "необычайно острые зрение и слух, не нуждается во сне"@ru ;
+    :relatedTo :Odin,
+        :People ;
+    :symbols "рог Гьяллархорн"@ru .
+
+:Hod a :Deity ;
+    :appearsIn :Voluspa ;
+    :childOf :Odin ;
+    :description "Слепой бог, брат Бальдра. Бросил омелу — оружие губительное — в Бальдра по наущению Локи; Локи направил руку Хёда. Убийца Бальдра."@ru,
+        "Слепой бог, брат Бальдра. После гибели мира Бальдр будет жить с Хёдом у Хрофта в чертогах."@ru ;
+    :domain "слепота, мрак"@ru ;
+    :gender "мужской"@ru ;
+    :livesIn :Gimle ;
+    :memberOf :Ases ;
+    :name "Хёд"@ru ;
+    :origin "сын Одина"@ru ;
+    :participatesIn :Event_Baldr_Death,
+        :Event_Baldr_Return,
+        :Event_Vali_Revenge ;
+    :relatedTo :Baldr_Hod_sons .
+
+:Hrolf_Kraki_Saga a :Myth ;
+    :narrative "Героическое сказание о Хрольве Краки, легендарном датском конунге, и его окружении. В нём представлены подвиги правителя и его воинов."@ru ;
+    :theme "героизм; воинская доблесть; королевская власть"@ru .
+
+:Hveralund a :Location ;
+    :appearsIn :Voluspa ;
+    :description "«Роща горячих источников». Место наказания Локи."@ru ;
+    :locatedIn :Midgard ;
+    :locationType "роща"@ru ;
+    :name "Хвералунд"@ru .
+
+:Jormungandr a :Creature ;
+    :appearsIn :Voluspa ;
+    :childOf :Loki ;
+    :creatureType "мировой змей"@ru ;
+    :description "Мировой змей. «Пояс мира могучий», о котором беседуют асы на Идавёлль-поле."@ru,
+        "Мировой змей. Гневно поворотился; бьёт о волны. Сражён Тором; сам поражает Тора."@ru ;
+    :gender "мужской"@ru ;
+    :name "Ёрмунганд"@ru ;
+    :opposes :Thor ;
+    :origin "порождение Локи"@ru ;
+    :participatesIn :Event_Ragnarok_Battle,
+        :Event_Thor_Death ;
+    :relatedTo :Ases .
+
+:Muspelheim a :World ;
+    :appearsIn :Voluspa ;
+    :characteristics "откуда плывёт ладья Муспелля"@ru,
+        "связан с огнём и силами Муспеля; в космогонических и эсхатологических сюжетах играет важную роль"@ru ;
+    :cosmologicalRole "мир огня"@ru ;
+    :description "Огненный мир, связанный с Муспелем и огненными силами."@ru,
+        "Огненный мир, связанный с Муспеллем и огненными силами."@ru ;
+    :name "Муспельхейм"@ru .
+
+:Sigurd_and_Fafnir a :Myth ;
+    :narrative "Сказание о Сигурде, который вступает в противостояние с драконом Фафниром и побеждает его. Этот эпизод относится к героическому циклу о Сигурде."@ru ;
+    :theme "героизм; победа над чудовищем; получение сокровища"@ru .
+
+:Vali a :Deity ;
+    :appearsIn :Voluspa ;
+    :childOf :Odin ;
+    :description "Брат Бальдра, сын Одина и Ринд. Народился вскоре после смерти Бальдра; ночь проживя, начал сражаться. Ладоней не мыл, волос не чесал, пока не убил Бальдра убийцу. Сплёл страшные узы, крепкие узы связал из кишок."@ru ;
+    :domain "мщение"@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Ases ;
+    :name "Вали"@ru ;
+    :origin "сын Одина и Ринд"@ru ;
+    :participatesIn :Event_Loki_Punishment,
+        :Event_Vali_Revenge .
+
+:Vanes a :Group ;
+    :appearsIn :Voluspa ;
+    :description "Группа богов плодородия (Ньёрд, Фрейр, Фрейя). Послали асам Гулльвейг. В битве врагов побеждали."@ru ;
+    :groupType "божественная группа"@ru ;
+    :name "Ваны"@ru ;
+    :opposes :Ases ;
+    :purpose "плодородие"@ru .
+
+:Vidar a :Deity ;
+    :appearsIn :Voluspa ;
+    :childOf :Odin ;
+    :description "Сын Отца Побед (Одина). Приходит для боя со зверем трупным (Фенриром); меч вонзает, мстя за отца, — в сердце разит он Хведрунга сына (Фенрира)."@ru ;
+    :domain "мщение"@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Ases ;
+    :name "Видар"@ru ;
+    :opposes :Fenrir ;
+    :origin "сын Одина"@ru ;
+    :participatesIn :Event_Odin_Death .
+
+:Event_Creation_Midgard a :Event ;
+    :appearsIn :Voluspa ;
+    :description "Сыны Бора (Один, Вили, Ве) создали великолепный Мидгард, подняли землю, после чего солнце с юга осветило камни и на земле выросли зелёные травы."@ru ;
+    :eventType "космогоническое событие"@ru ;
+    :name "Создание Мидгарда"@ru ;
+    :significance "создание обитаемого мира людей"@ru ;
+    :timePeriod "начало времён"@ru .
+
+:Event_Fenrir_Birth a :Event ;
+    :appearsIn :Voluspa ;
+    :causes :Event_Garm_Bark ;
+    :description "Сидела старуха в Железном Лесу и породила там Фенрира род. Из этого рода станет один мерзостный тролль — похититель солнца."@ru ;
+    :eventType "космогоническое/эсхатологическое событие"@ru ;
+    :name "Порождение рода Фенрира"@ru ;
+    :significance "появление чудовищ, ведущих к гибели богов"@ru ;
+    :timePeriod "до гибели богов"@ru .
+
+:Event_Garm_Bark a :Event ;
+    :appearsIn :Voluspa ;
+    :description "Гарм лает громко у Гнипахеллира; привязь не выдержит — вырвется Жадный."@ru ;
+    :eventType "предзнаменование"@ru ;
+    :name "Лай Гарма"@ru ;
+    :significance "освобождение Фенрира"@ru ;
+    :timePeriod "перед гибелью богов"@ru .
+
+:Event_Gullinkambi_Crow a :Event ;
+    :appearsIn :Voluspa ;
+    :causes :Event_Heimdall_Trumpet ;
+    :description "Запел над асами Гуллинкамби, будит героев Отца Дружин; другой под землёй первым вторит петух чёрно-красный у Хель чертога."@ru ;
+    :eventType "предзнаменование"@ru ;
+    :name "Пение петухов"@ru ;
+    :significance "сигнал начала Рагнарёка"@ru ;
+    :timePeriod "перед гибелью богов"@ru .
+
+:Event_Nidhogg_Flight a :Event ;
+    :appearsIn :Voluspa ;
+    :description "Прилетает чёрный дракон, сверкающий змей с Тёмных Вершин; Нидхёгг несёт, над полем летя, под крыльями трупы. Пора вёльве исчезнуть."@ru ;
+    :eventType "финальное событие"@ru ;
+    :name "Полёт Нидхёгга"@ru ;
+    :significance "завершение прорицания, исчезновение вёльвы"@ru ;
+    :timePeriod "конец прорицания"@ru .
+
+:Event_Norns_Emerge a :Event ;
+    :appearsIn :Voluspa ;
+    :description "Мудрые девы возникли оттуда — три из ключа под древом высоким. Урд — имя первой, вторая — Верданди, Скульд — имя третьей. Резали руны, судили судьбы, выбирали жизнь детям людей, жребий готовят."@ru ;
+    :eventType "космогоническое событие"@ru ;
+    :name "Появление норн"@ru ;
+    :significance "установление судеб"@ru ;
+    :timePeriod "начало времён"@ru .
+
+:Event_Thor_Death a :Event ;
+    :appearsIn :Voluspa ;
+    :causes :Event_World_Burning ;
+    :description "Хлодюн потомок (Тор) со змеем идёт биться; в гневе разит Мидгарда страж; все люди должны с жизнью расстаться. На девять шагов отступает сын Фьёргюн, змеем сражённый, — достоин он славы."@ru ;
+    :eventType "смерть бога"@ru ;
+    :name "Гибель Тора"@ru ;
+    :significance "гибель Тора и Ёрмунганда"@ru ;
+    :timePeriod "Рагнарёк"@ru .
+
+:Event_Vali_Revenge a :Event ;
+    :appearsIn :Voluspa ;
+    :description "У Бальдра вскоре брат народился — Вали, сын Одина и Ринд. Ночь проживя, он начал сражаться. Ладоней не мыл, волос не чесал, пока не убил Бальдра убийцу. Сплёл страшные узы, крепкие узы связал из кишок."@ru ;
+    :eventType "месть"@ru ;
+    :name "Месть Вали"@ru ;
+    :significance "отмщение за Бальдра"@ru ;
+    :timePeriod "вскоре после смерти Бальдра"@ru .
+
+:Event_World_Burning a :Event ;
+    :appearsIn :Voluspa ;
+    :causes :Event_World_Rebirth ;
+    :description "Солнце померкло, земля тонет в море, срываются с неба светлые звёзды, пламя бушует питателя жизни (огня), жар нестерпимый до неба доходит."@ru ;
+    :eventType "эсхатологическое событие"@ru ;
+    :name "Сожжение мира"@ru ;
+    :significance "уничтожение мира огнём"@ru ;
+    :timePeriod "Рагнарёк"@ru .
+
+:Ironwood a :Location ;
+    :appearsIn :Voluspa ;
+    :description "Жилище ведьм. Там сидела старуха и породила Фенрира род."@ru ;
+    :geographicalDescription "лес, жилище ведьм"@ru ;
+    :locatedIn :Jotunheim ;
+    :locationType "лес"@ru ;
+    :name "Железный Лес"@ru .
+
+:Jotunheim a :World ;
+    :appearsIn :Voluspa ;
+    :characteristics "гудит при начале Рагнарёка"@ru,
+        "находится за пределами Мидгарда"@ru ;
+    :cosmologicalRole "мир великанов"@ru ;
+    :description "Жилище или страна великанов (ётунов)."@ru,
+        "Жилище или страна великанов. Гудит при гибели богов."@ru ;
+    :name "Ётунхейм"@ru .
+
+:Loki a :Deity ;
+    :aliases "Хведрунг"@ru ;
+    :appearsIn :Voluspa ;
+    :description "Зловещий бог, обликом схожий с пленником под Хвералундом. Срезал побег омелы, подговорив слепого Хёда бросить его в Бальдра, и направил руку Хёда. Подвергнут наказанию: пленник под Хвералундом, связанный узами из кишок."@ru,
+        "Правит ладьёй Муспелля. Брат Бюлейста. Хведрунг — одно из его имён. Его сын — Фенрир (Трупный зверь)."@ru ;
+    :domain "хитрость, обман"@ru ;
+    :gender "мужской"@ru ;
+    :livesIn :Hveralund ;
+    :memberOf :Ases,
+        :Giants ;
+    :name "Локи"@ru ;
+    :origin "ётун по происхождению"@ru ;
+    :parentOf :Fenrir,
+        :Jormungandr ;
+    :participatesIn :Event_Baldr_Death,
+        :Event_Loki_Punishment,
+        :Event_Ragnarok_Battle ;
+    :relatedTo :Byleist ;
+    :spouseOf :Sigyn .
+
+:Midgard a :World ;
+    :appearsIn :Voluspa ;
+    :characteristics "создан сынами Бора"@ru,
+        "создан сынами Бора; ограждён от внешних сил"@ru ;
+    :cosmologicalRole "срединный мир, обитель людей"@ru ;
+    :description "Мир, обитаемый людьми."@ru,
+        "Мир, обитаемый людьми. Буквально — «средняя ограда, среднее огороженное пространство»."@ru ;
+    :name "Мидгард"@ru .
+
+:Norns a :Group ;
+    :appearsIn :Voluspa ;
+    :description "Три мудрые девы, богини судьбы: Урд, Верданди, Скульд. Возникли у ключа под древом высоким. Резали руны, судили судьбы, выбирали жизнь детям людей, готовили жребий."@ru ;
+    :groupType "богини судьбы"@ru ;
+    :name "Норны"@ru ;
+    :purpose "определение судеб"@ru .
+
+:Thor a :Deity ;
+    :appearsIn :Voluspa ;
+    :childOf :Fjorgyn,
+        :Odin ;
+    :description "Бог грома. Разгневанный, один начал битву, узнав о том, что небосвод покусились сгубить и Ода жену хотели отдать великанам. Крепкие были попраны клятвы."@ru,
+        "Сын Одина, сын Фьёргюн (Хлодюн), Страж Мидгарда, Хлодюн потомок. Со змеем (Ёрмунгандом) идёт биться; в гневе разит; все люди должны с жизнью расстаться. На девять шагов отступает, змеем сражённый, — достоин он славы."@ru ;
+    :domain "гром, битва, защита"@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Ases ;
+    :name "Тор"@ru ;
+    :opposes :Jormungandr ;
+    :origin "сын Одина"@ru,
+        "сын Одина и Фьёргюн (Хлодюн)"@ru ;
+    :participatesIn :Event_Thor_Battle,
+        :Event_Thor_Death ;
+    :rulesOver :Midgard .
+
+:Event_Baldr_Death a :Event ;
+    :appearsIn :Voluspa ;
+    :causes :Event_Loki_Punishment,
+        :Event_Vali_Revenge ;
+    :description "Бальдр, бог окровавленный, сын Одина, смерть свою принял. Стройный над полем стоял, возвышаясь, тонкий, прекрасный омелы побег. Стал тот побег оружием губительным, Хёд его бросил (по наущению Локи, который направил руку Хёда). Все боги оплакивали Бальдра; Фригг оплакала, в Фенсалир сидя."@ru ;
+    :eventType "смерть бога"@ru ;
+    :name "Смерть Бальдра"@ru ;
+    :significance "гибель светлого бога, первая вестница Рагнарёка"@ru ;
+    :timePeriod "до гибели богов"@ru .
+
+:Event_Baldr_Return a :Event ;
+    :appearsIn :Voluspa ;
+    :causes :Event_New_World ;
+    :description "Заколосятся хлеба без посева, зло станет благом, Бальдр вернётся, жить будет с Хёдом у Хрофта в чертогах, в жилище богов."@ru ;
+    :eventType "событие после гибели мира"@ru ;
+    :name "Возвращение Бальдра"@ru ;
+    :significance "возвращение светлого бога, торжество мира и справедливости"@ru ;
+    :timePeriod "после Рагнарёка"@ru .
+
+:Event_First_War a :Event ;
+    :appearsIn :Voluspa ;
+    :causes :Event_Gods_Council_Fortress ;
+    :description "Первая война в мире: Гулльвейг погибла, пронзённая копьями; жгло её пламя в чертоге Одина; трижды сожгли её, трижды рождённую, и всё же она доселе живёт. Один метнул копьё в войско — это тоже свершилось в дни первой войны. Рухнули стены крепости асов, ваны в битве врагов побеждали."@ru ;
+    :eventType "война"@ru ;
+    :name "Первая война в мире"@ru ;
+    :significance "первая война в мире, между асами и ванами"@ru ;
+    :timePeriod "дни первой войны"@ru .
+
+:Event_Loki_Punishment a :Event ;
+    :appearsIn :Voluspa ;
+    :description "Пленник под Хвералундом, обликом схожий с Локи зловещим. Там Сигюн сидит, о муже своём горько печалясь. Вали сплёл страшные узы, крепкие узы связал из кишок."@ru ;
+    :eventType "наказание"@ru ;
+    :name "Наказание Локи"@ru ;
+    :significance "наказание виновника гибели Бальдра"@ru ;
+    :timePeriod "после смерти Бальдра"@ru .
+
+:Event_New_World a :Event ;
+    :appearsIn :Voluspa ;
+    :causes :Event_Nidhogg_Flight ;
+    :description "Заколосятся хлеба без посева, зло станет благом. Чертог солнца чудесней стоит на Гимле, сияя золотом; там будут жить дружины верные, вечное счастье там суждено им. Нисходит тогда мира владыка, правящий всем властелин могучий."@ru ;
+    :eventType "космогоническое событие"@ru ;
+    :name "Новый мир"@ru ;
+    :significance "второе рождение мира, торжество мира и справедливости"@ru ;
+    :timePeriod "после Рагнарёка"@ru .
+
+:Event_Odin_Death a :Event ;
+    :appearsIn :Voluspa ;
+    :causes :Event_World_Burning ;
+    :description "Один вступил с Волком (Фенриром) в сражение. Настало для Хлин новое горе. Видар приходит для боя со зверем трупным, меч вонзает, мстя за отца, — в сердце разит он Хведрунга сына."@ru ;
+    :eventType "смерть бога"@ru ;
+    :name "Гибель Одина"@ru ;
+    :significance "гибель верховного бога"@ru ;
+    :timePeriod "Рагнарёк"@ru .
+
+:Fenrir a :Creature ;
+    :abilities "проглотит солнце; вырвется из привязи перед гибелью богов"@ru ;
+    :appearsIn :Voluspa ;
+    :childOf :Loki ;
+    :creatureType "волк"@ru ;
+    :description "Чудовищный волк, порождение Локи. «Жадный», «Трупный зверь». Привязь не выдержит — вырвется. Сын Хведрунга (Локи). Вступает в сражение с Одином; Видар мстит за отца, вонзая меч в сердце Фенрира."@ru,
+        "Чудовищный волк, порождение Локи. Проглотит солнце. Его когда-то связали боги; когда он вырвется, начнётся гибель богов. «Жадный», привязь не выдержит."@ru ;
+    :gender "мужской"@ru ;
+    :livesIn :Gnipahellir ;
+    :name "Фенрир"@ru ;
+    :opposes :Odin,
+        :Vidar ;
+    :origin "порождение Локи (Хведрунга)"@ru,
+        "порождение Локи, род Фенрира"@ru ;
+    :participatesIn :Event_Fenrir_Birth,
+        :Event_Garm_Bark,
+        :Event_Odin_Death,
+        :Event_Ragnarok_Battle,
+        :Event_Yggdrasil_Tremble ;
+    :relatedTo :Garm,
+        :Old_woman .
+
+:Giantesses a :Group ;
+    :appearsIn :Voluspa ;
+    :description "Могучие девы из Ётунхейма, явившиеся в золотой век. Неясно, кто они, но, видимо, это не три норны."@ru ;
+    :groupType "группа великанш"@ru ;
+    :name "Три великанши"@ru ;
+    :opposes :Ases ;
+    :purpose "неизвестно (нарушение золотого века)"@ru .
+
+:Helheim a :World ;
+    :appearsIn :Voluspa ;
+    :characteristics "связан с владычеством Хель"@ru,
+        "связан с владычеством Хель; термин и его соотношение с Хель в разных изложениях мифологии могут трактоваться по-разному"@ru ;
+    :cosmologicalRole "мир или область умерших"@ru ;
+    :description "Область, связанная с Хель и пребыванием умерших."@ru,
+        "Область, связанная с Хель и пребыванием умерших. В Хель идут люди при гибели богов."@ru ;
+    :name "Хельхейм"@ru .
+
+:Event_GoldenAge a :Event ;
+    :appearsIn :Voluspa ;
+    :causes :Event_DwarfsCreation ;
+    :description "Асы встретились на Идавёлль-поле, строили капища, ковали сокровища, создали клещи и орудия. На лугу веселились, играли в тавлеи, всё у них было только из золота — пока не явились три великанши из Ётунхейма."@ru ;
+    :eventType "эпоха/событие"@ru ;
+    :name "Золотой век"@ru ;
+    :significance "эпоха изобилия и невинности богов, закончившаяся с приходом великанш"@ru ;
+    :timePeriod "после создания Мидгарда, до появления великанш"@ru .
+
+:Event_Heimdall_Trumpet a :Event ;
+    :appearsIn :Voluspa ;
+    :causes :Event_Yggdrasil_Tremble ;
+    :description "Игру завели Мимира дети, конец возвещён рогом Гьяллархорн; Хеймдалль трубит, поднял он рог, с черепом Мимира Один беседует."@ru ;
+    :eventType "эсхатологическое событие"@ru ;
+    :name "Хеймдалль трубит в Гьяллархорн"@ru ;
+    :significance "возвещение конца"@ru ;
+    :timePeriod "начало гибели богов"@ru .
+
+:Event_First_Humans a :Event ;
+    :appearsIn :Voluspa ;
+    :description "Трое асов пришли к морю и увидели бессильных Аска и Эмблу, судьбы не имевших. Они не дышали, в них не было духа, румянца на лицах, тепла и голоса. Один дал дыханье, Хёнир — дух, Лодур — тепло и лицам румянец."@ru ;
+    :eventType "космогоническое событие"@ru ;
+    :name "Создание Аска и Эмблы"@ru ;
+    :significance "создание первых людей"@ru ;
+    :timePeriod "начало времён"@ru .
+
+:Giants a :Group ;
+    :appearsIn :Voluspa ;
+    :description "Великаны. На Окольнир стоял их дом — чертог, зовущийся Бримир."@ru,
+        "Великаны. Сыны великанов едут с Волком (Фенриром) в ладье Муспелля."@ru ;
+    :groupType "великаны"@ru ;
+    :name "Великаны"@ru ;
+    :participatesIn :Event_Ragnarok_Battle ;
+    :purpose "противостояние богам"@ru ;
+    :relatedTo :Brimir_hall,
+        :Okolnir .
+
+:Valkyries a :Group ;
+    :appearsIn :Voluspa ;
+    :description "Девы Одина: Скульд, Скёгуль, Гунн, Хильд, Гёндуль, Гейрскёгуль и другие. Готовы спешить к племени готов; любо скакать им повсюду."@ru ;
+    :groupType "девы Одина"@ru ;
+    :name "Валькирии"@ru ;
+    :purpose "служение Одину, выбор павших воинов"@ru .
+
+:Asgard a :World ;
+    :characteristics "связан с Одином и другими асами; в мифологической традиции выступает местом пребывания богов"@ru ;
+    :cosmologicalRole "мир богов-асов"@ru ;
+    :description "Мир и обитель асов, богов небесного пантеона."@ru ;
+    :name "Асгард"@ru .
+
+:Event_Ragnarok_Battle a :Event ;
+    :appearsIn :Voluspa ;
+    :causes :Event_Odin_Death,
+        :Event_Thor_Death ;
+    :description "Хрюм едет с востока, щитом заслонясь; Ёрмунганд гневно поворотился; змей бьёт о волны; Нагльфар плывёт. С востока в ладье Муспелля люди плывут, Локи правит; едут с Волком сыны великанов, в ладье с ними брат Бюлейста едет. Сурт едет с юга с губящим ветви; солнце блестит на мечах богов; рушатся горы, мрут великанши; в Хель идут люди, расколото небо."@ru ;
+    :eventType "эсхатологическая битва"@ru ;
+    :name "Битва при Рагнарёке"@ru ;
+    :significance "финальная битва, гибель мира"@ru ;
+    :timePeriod "гибель богов"@ru .
+
+:Odin a :Deity ;
+    :aliases "Всеотец"@ru,
+        "Хрофт"@ru ;
+    :appearsIn :Voluspa ;
+    :description "Верховный бог скандинавского пантеона, сын Бора, брат Вили и Ве. Бог мудрости, войны, поэзии и смерти."@ru,
+        "Верховный бог скандинавского пантеона. Отец Бальдра. Владелец Вальгаллы — жилища павших воинов. Девы Одина — валькирии."@ru,
+        "Верховный бог, Отец Дружин. Беседует с черепом Мимира."@ru,
+        "Верховный бог, Отец Побед, Радость Фригг. Вступил с Волком (Фенриром) в сражение; погибает. Его смерть — новое горе Хлин (Фригг)."@ru,
+        "Верховный бог. «Великий бог», чьи руны древние вспоминают асы. Хрофт — одно из его имён. Бальдр живёт у Хрофта в чертогах, в жилище богов."@ru,
+        "Князь асов. Метнул копьё в войско ванов, начав первую войну. Пытался уничтожить Гулльвейг. Заложил свой глаз в источнике Мимира. Заплатил вёльве за прорицание богатыми подарками — ожерельями и кольцами."@ru ;
+    :domain "мудрость, война, поэзия, смерть"@ru ;
+    :gender "мужской"@ru ;
+    :memberOf :Ases ;
+    :name "Один"@ru ;
+    :opposes :Fenrir ;
+    :origin "сын Бора"@ru ;
+    :owns :Gungnir ;
+    :parentOf :Baldr,
+        :Hod,
+        :Thor,
+        :Vali,
+        :Vidar ;
+    :participatesIn :Event_Ases_Reunion,
+        :Event_Baldr_Return,
+        :Event_Creation_Midgard,
+        :Event_DwarfsCreation,
+        :Event_First_Humans,
+        :Event_First_War,
+        :Event_GoldenAge,
+        :Event_Heimdall_Trumpet,
+        :Event_Odin_Death,
+        :Event_Volva_Divination ;
+    :powers "всеведение, способность к перевоплощению, власть над валькириями"@ru ;
+    :relatedTo :Heimdall,
+        :Volva,
+        :Ymir ;
+    :rulesOver :Valhalla ;
+    :spouseOf :Frigg ;
+    :symbols "копьё Гунгнир, вороны Хугин и Мунин, волки Гери и Фреки"@ru .
+
+:Ases a :Group ;
+    :appearsIn :Voluspa ;
+    :description "Группа богов скандинавского пантеона, к которой принадлежат Один, Хеймдалль, Бор, Вили, Ве и др."@ru,
+        "Группа богов скандинавского пантеона."@ru,
+        "Группа богов скандинавского пантеона. Встречаются на Идавёлль-поле, о поясе мира могучем беседуют и вспоминают о славных событьях и рунах древних великого бога."@ru,
+        "Группа богов скандинавского пантеона. На тинге, когда гудит Ётунхейм."@ru,
+        "Группа богов скандинавского пантеона. Участвовали в первой войне против ванов. Сели на троны могущества и совещались, стерпят ли обиду без выкупа или возьмут выкуп."@ru ;
+    :groupType "божественная группа"@ru ;
+    :name "Асы"@ru ;
+    :opposes :Giantesses,
+        :Vanes ;
+    :participatesIn :Event_Ases_Reunion,
+        :Event_Gods_Council_Fortress,
+        :Event_Gods_Council_War ;
+    :purpose "управление миром и его устройство"@ru .
+
+:Dvalin_troop a :Group ;
+    :appearsIn :Voluspa ;
+    :description "Род карликов, потомки Двалина. Они появились из камня земли, пришли через топь на поле песчаное."@ru ;
+    :groupType "войско"@ru ;
+    :name "Войско Двалина"@ru ;
+    :purpose "происхождение карликов"@ru ;
+    :relatedTo :Dvalin,
+        :Lovar .
+
+:Dwarfs a :Group ;
+    :appearsIn :Voluspa ;
+    :description "Племя карликов, перечисленных в туле «Прорицания вёльвы»."@ru,
+        "Племя карликов, созданное богами из крови Бримира и кости Блаина."@ru,
+        "Племя карликов. В Нидавеллир стоял их чертог золотой."@ru,
+        "Племя карликов. Стонут пред каменным входом в скалах родных."@ru ;
+    :groupType "мифологический народ"@ru ;
+    :name "Карлики (цверги)"@ru ;
+    :purpose "создание и владение сокровищами"@ru ;
+    :relatedTo :Dvalin_troop,
+        :Nidavellir .
+
+:Voluspa a :Myth ;
+    :description "Самая знаменитая песнь «Старшей Эдды», содержащая картину истории мира от сотворения до гибели богов и второго рождения."@ru ;
+    :name "Прорицание вёльвы"@ru ;
+    :narrative "Песнь вложена в уста вёльвы, которая вещает по просьбе Одина. Она рассказывает о прошлом (сотворение мира, золотой век) и о будущем (гибель богов и возрождение мира)."@ru,
+        "Строфы 10–19: перечисление имён карликов; создание первых людей Аска и Эмблы; описание Иггдрасиля и источника Урд."@ru,
+        "Строфы 20–29: появление норн у ключа; первая война асов и ванов; Гулльвейг/Хейд; совещание богов; метание копья Одином; нарушение клятв; слух Хеймдалля и залог Владыки (глаз Одина у Мимира); плата вёльве за прорицание."@ru,
+        "Строфы 30–39: перечисление валькирий; смерть Бальдра от омелы, брошенной Хёдом по наущению Локи; месть Вали; наказание Локи под Хвералундом; поток Слид; чертоги в Нидавеллир и на Окольнир; дом на Береге Мертвых; Нидхёгг."@ru,
+        "Строфы 40–49: старуха в Железном Лесу породила род Фенрира; похититель солнца; пастух Эггдер и петухи Фьялар, Гуллинкамби, чёрно-красный петух у Хель; Гарм у Гнипахеллира; моральное разложение перед гибелью богов; Хеймдалль трубит в Гьяллархорн; Один беседует с черепом Мимира; Иггдрасиль трепещет, турс вырывается."@ru,
+        "Строфы 50–59: Хрюм едет с востока; Ёрмунганд; Нагльфар плывёт; ладья Муспелля с Локи и сынами великанов; Сурт едет с юга с огнём; гибель Одина в битве с Фенриром; месть Видара; Тор сражает Ёрмунганда и сам гибнет; солнце померкло, земля тонет в море; новое рождение земли."@ru,
+        "Строфы 60–66: асы встречаются на Идавёлль-поле после гибели мира; находят золотые тавлеи; Бальдр возвращается; Хёнир берёт прут жеребьевый; чертог на Гимле; нисходит владыка мира; Нидхёгг прилетает с Тёмных Вершин; вёльве пора исчезнуть."@ru ;
+    :theme "космогония"@ru,
+        "космогония и эсхатология"@ru,
+        "космогония, война асов и ванов"@ru,
+        "смерть Бальдра, наказание Локи, эсхатология"@ru,
+        "эсхатология, Рагнарёк"@ru,
+        "эсхатология, возрождение мира"@ru,
+        "эсхатология, начало Рагнарёка"@ru .
+

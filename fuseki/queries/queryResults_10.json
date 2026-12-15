@@ -1,0 +1,1022 @@
+{
+  "head": {
+    "vars": [
+      "character",
+      "group"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ai"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dvalin_troop"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ai"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dwarfs"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Altiov"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dwarfs"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Alv"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dvalin_troop"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#An"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dwarfs"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Anar"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dwarfs"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Andvari"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dvalin_troop"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Aurvang"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dwarfs"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Austri"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dwarfs"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Bavor"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dwarfs"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Bivor"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dwarfs"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Bombur"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dwarfs"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dolgthrasir"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dvalin_troop"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dori"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dvalin_troop"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Draupnir"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dvalin_troop"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Durin"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dwarfs"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Duv"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dvalin_troop"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Eikinskjaldi"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dvalin_troop"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Eikinskjaldi"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dwarfs"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Fili"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dwarfs"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Finn"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dvalin_troop"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Fjalar"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dvalin_troop"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Frar"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dwarfs"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Freg"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dwarfs"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Frosti"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dvalin_troop"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Fundin"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dwarfs"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Gandalf"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dwarfs"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Geirskogul"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Valkyries"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_1"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_2"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_3"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ginnar"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dvalin_troop"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Gloi"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dvalin_troop"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Gondul"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Valkyries"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Gunn"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Valkyries"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hanar"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dwarfs"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Har"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dvalin_troop"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Haugspori"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dvalin_troop"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hefti"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dwarfs"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hild"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Valkyries"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hlevang"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dvalin_troop"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Honir"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hornbori"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dwarfs"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hrym"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giants"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ingvi"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dvalin_troop"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Jari"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dwarfs"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Kili"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dwarfs"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Lit"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dwarfs"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Lodur"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Loni"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dwarfs"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Mjodvitnir"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dwarfs"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Motsognir"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dwarfs"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Muspell"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giants"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Nali"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dwarfs"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Nar"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dwarfs"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Nidi"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dwarfs"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Nii"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dwarfs"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Nordri"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dwarfs"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Nori"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dwarfs"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Nyrad"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dwarfs"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ori"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dvalin_troop"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Radsvinn"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dwarfs"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Regin"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dwarfs"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Skafinn"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dvalin_troop"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Skirvir"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dvalin_troop"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Skogul"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Valkyries"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Skuld"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Valkyries"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Skuld"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Norns"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Sudri"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dwarfs"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Svior"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dwarfs"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Thekk"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dwarfs"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Thorin"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dwarfs"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Thrain"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dwarfs"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Thror"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dwarfs"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Urd"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Norns"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Veig"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dwarfs"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Verdandi"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Norns"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vestri"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dwarfs"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vili_dwarf"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dwarfs"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vindalf"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dwarfs"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Virvir"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dvalin_troop"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vit"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dwarfs"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#World_Ruler"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Beli"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giants"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Frey"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vanes"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Byleist"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giants"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Loki"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Loki"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giants"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dvalin"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dwarfs"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Thor"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Heimdall"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Surtr"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giants"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ve"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Bor"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vili"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Baldr"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hod"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Frigg"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vali"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        }
+      },
+      {
+        "character": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vidar"
+        },
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        }
+      }
+    ]
+  }
+}

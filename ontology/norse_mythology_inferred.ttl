@@ -1,0 +1,4418 @@
+@prefix ns1: <http://example.org/norse-mythology#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://example.org/norse-mythology> a owl:Ontology ;
+    rdfs:label "Онтология скандинавской мифологии"@ru ;
+    rdfs:comment "T-Box: классы, атрибуты, отношения и логические характеристики."@ru ;
+    owl:sameAs <http://example.org/norse-mythology> .
+
+ns1:Ai a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "карлик"@ru ;
+    ns1:description "Карлик из «Прорицания вёльвы». Имя упоминается дважды (строфы 11 и 15); оба упоминания сведены в одну сущность."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:memberOf ns1:Dvalin_troop,
+        ns1:Dwarfs ;
+    ns1:name "Аи"@ru ;
+    owl:sameAs ns1:Ai .
+
+ns1:Alfheim a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:MythologicalEntity,
+        ns1:Place,
+        ns1:World,
+        owl:Thing ;
+    ns1:characteristics "связан с альвами; в эддической традиции упоминается как отдельный мир"@ru ;
+    ns1:cosmologicalRole "мир альвов"@ru ;
+    ns1:description "Мир альвов (эльфов)."@ru ;
+    ns1:name "Альвхейм"@ru ;
+    owl:sameAs ns1:Alfheim .
+
+ns1:Alfs a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Group,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:description "Альвы (эльфы). Что же с альвами — вопрос вёльвы."@ru ;
+    ns1:groupType "альвы"@ru ;
+    ns1:name "Альвы"@ru ;
+    ns1:purpose "неясно"@ru ;
+    owl:sameAs ns1:Alfs .
+
+ns1:Altiov a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "карлик"@ru ;
+    ns1:description "Карлик из «Прорицания вёльвы»."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:memberOf ns1:Dwarfs ;
+    ns1:name "Альтиов"@ru ;
+    owl:sameAs ns1:Altiov .
+
+ns1:Alv a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "карлик"@ru ;
+    ns1:description "Карлик из «войска Двалина»."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:memberOf ns1:Dvalin_troop ;
+    ns1:name "Альв"@ru ;
+    owl:sameAs ns1:Alv .
+
+ns1:An a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "карлик"@ru ;
+    ns1:description "Карлик из «Прорицания вёльвы»."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:memberOf ns1:Dwarfs ;
+    ns1:name "Ан"@ru ;
+    owl:sameAs ns1:An .
+
+ns1:Anar a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "карлик"@ru ;
+    ns1:description "Карлик из «Прорицания вёльвы»."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:memberOf ns1:Dwarfs ;
+    ns1:name "Анар"@ru ;
+    owl:sameAs ns1:Anar .
+
+ns1:Andvari a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "карлик"@ru ;
+    ns1:description "Карлик из «войска Двалина»."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:memberOf ns1:Dvalin_troop ;
+    ns1:name "Андвари"@ru ;
+    owl:sameAs ns1:Andvari .
+
+ns1:Ases_dwelling a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Location,
+        ns1:MythologicalEntity,
+        ns1:Place,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:description "Жилище богов — небо. Кровью зальёт его мерзостный тролль, похититель солнца."@ru ;
+    ns1:geographicalDescription "небесная область"@ru ;
+    ns1:locatedIn ns1:Asgard ;
+    ns1:locationType "небо"@ru ;
+    ns1:name "Жилище богов"@ru ;
+    owl:sameAs ns1:Ases_dwelling .
+
+ns1:Ases_fortress a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Location,
+        ns1:MythologicalEntity,
+        ns1:Place,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:description "Крепость асов, стены которой рухнули в дни первой войны."@ru ;
+    ns1:locatedIn ns1:Asgard ;
+    ns1:locationType "крепость"@ru ;
+    ns1:name "Крепость асов"@ru ;
+    owl:sameAs ns1:Ases_fortress .
+
+ns1:Ask a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:description "Первый человек на земле, буквально «ясень». Создан асами из дерева."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:name "Аск"@ru ;
+    ns1:origin "создан асами из ясеня"@ru ;
+    ns1:participatesIn ns1:Event_First_Humans ;
+    owl:sameAs ns1:Ask .
+
+ns1:Aurvang a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "карлик"@ru ;
+    ns1:description "Карлик из «Прорицания вёльвы»."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:memberOf ns1:Dwarfs ;
+    ns1:name "Аурванг"@ru ;
+    owl:sameAs ns1:Aurvang .
+
+ns1:Austri a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "карлик"@ru ;
+    ns1:description "Карлик из «Прорицания вёльвы»; имя означает «восточный»."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:memberOf ns1:Dwarfs ;
+    ns1:name "Аустри"@ru ;
+    owl:sameAs ns1:Austri .
+
+ns1:Bavor a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "карлик"@ru ;
+    ns1:description "Карлик из «Прорицания вёльвы»."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:memberOf ns1:Dwarfs ;
+    ns1:name "Бавёр"@ru ;
+    owl:sameAs ns1:Bavor .
+
+ns1:Bivor a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "карлик"@ru ;
+    ns1:description "Карлик из «Прорицания вёльвы»."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:memberOf ns1:Dwarfs ;
+    ns1:name "Бивёр"@ru ;
+    owl:sameAs ns1:Bivor .
+
+ns1:Bombur a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "карлик"@ru ;
+    ns1:description "Карлик из «Прорицания вёльвы»."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:memberOf ns1:Dwarfs ;
+    ns1:name "Бёмбур"@ru ;
+    owl:sameAs ns1:Bombur .
+
+ns1:Dolgthrasir a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "карлик"@ru ;
+    ns1:description "Карлик из «войска Двалина»."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:memberOf ns1:Dvalin_troop ;
+    ns1:name "Дольгтрасир"@ru ;
+    owl:sameAs ns1:Dolgthrasir .
+
+ns1:Dori a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "карлик"@ru ;
+    ns1:description "Карлик из «войска Двалина»."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:memberOf ns1:Dvalin_troop ;
+    ns1:name "Дори"@ru ;
+    owl:sameAs ns1:Dori .
+
+ns1:Draupnir a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "карлик"@ru ;
+    ns1:description "Карлик из «войска Двалина», появившийся из камня земли."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:memberOf ns1:Dvalin_troop ;
+    ns1:name "Драупнир"@ru ;
+    owl:sameAs ns1:Draupnir .
+
+ns1:Durin a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "карлик"@ru ;
+    ns1:description "Второй из племени карликов. Карлики слепили подобия людские из глины, как Дурин велел."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:memberOf ns1:Dwarfs ;
+    ns1:name "Дурин"@ru ;
+    ns1:origin "племя карликов"@ru ;
+    owl:sameAs ns1:Durin .
+
+ns1:Duv a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "карлик"@ru ;
+    ns1:description "Карлик из «войска Двалина»."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:memberOf ns1:Dvalin_troop ;
+    ns1:name "Дув"@ru ;
+    owl:sameAs ns1:Duv .
+
+ns1:Eggder a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "великан/пастух"@ru ;
+    ns1:description "Весёлый пастух великанши. Сидел на холме, играл на арфе."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:livesIn ns1:Ironwood ;
+    ns1:name "Эггдер"@ru ;
+    ns1:origin "пастух великанши"@ru ;
+    owl:sameAs ns1:Eggder .
+
+ns1:Eikinskjaldi a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "карлик"@ru ;
+    ns1:description "Карлик из «Прорицания вёльвы». Имя упоминается дважды (строфы 13 и 16); оба упоминания сведены в одну сущность."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:memberOf ns1:Dvalin_troop,
+        ns1:Dwarfs ;
+    ns1:name "Эйкинскьяльди"@ru ;
+    owl:sameAs ns1:Eikinskjaldi .
+
+ns1:Einherjar a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Group,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:description "Герои Отца Дружин — воины, живущие у Одина. Их будит Гуллинкамби."@ru ;
+    ns1:groupType "дружина Одина"@ru ;
+    ns1:name "Эйнхерии"@ru ;
+    ns1:participatesIn ns1:Event_Gullinkambi_Crow ;
+    ns1:purpose "служение Одину, битва при Рагнарёке"@ru ;
+    owl:sameAs ns1:Einherjar .
+
+ns1:Embla a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:description "Первая женщина на земле, буквально «ива». Создана асами из дерева."@ru ;
+    ns1:gender "женский"@ru ;
+    ns1:name "Эмбла"@ru ;
+    ns1:origin "создана асами из ивы"@ru ;
+    ns1:participatesIn ns1:Event_First_Humans ;
+    owl:sameAs ns1:Embla .
+
+ns1:Event_Dwarfs_Clay a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Event,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:causes ns1:Event_First_Humans ;
+    ns1:description "Карлики много слепили подобий людских из глины, как Дурин велел."@ru ;
+    ns1:eventType "космогоническое событие"@ru ;
+    ns1:name "Создание подобий людских из глины"@ru ;
+    ns1:significance "создание подобий людей"@ru ;
+    ns1:timePeriod "начало времён"@ru ;
+    owl:sameAs ns1:Event_Dwarfs_Clay .
+
+ns1:Event_Dwarfs_Naming a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Event,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:description "Перечисление имён карликов: Мотсогнир, Дурин и многие другие."@ru ;
+    ns1:eventType "космогоническое событие"@ru ;
+    ns1:name "Наречение карликов"@ru ;
+    ns1:significance "установление имён племени карликов"@ru ;
+    ns1:timePeriod "начало времён"@ru ;
+    owl:sameAs ns1:Event_Dwarfs_Naming .
+
+ns1:Event_Moral_Decay a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Event,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:description "Братья начнут биться друг с другом, родичи близкие в распрях погибнут; тягостно в мире, великий блуд, век мечей и секир, треснут щиты, век бурь и волков до гибели мира; щадить человек человека не станет."@ru ;
+    ns1:eventType "эсхатологическое событие"@ru ;
+    ns1:name "Моральное разложение перед гибелью богов"@ru ;
+    ns1:significance "описание морального разложения, предшествующего Рагнарёку (усматривают христианское влияние)"@ru ;
+    ns1:timePeriod "перед гибелью богов"@ru ;
+    owl:sameAs ns1:Event_Moral_Decay .
+
+ns1:Event_Time_Ordering a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Event,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:causes ns1:Event_GoldenAge ;
+    ns1:description "Боги сели на троны могущества и стали совещаться; назвали ночь и дали прозвища её отпрыскам — вечеру, утру и середине дня, чтобы исчислять время."@ru ;
+    ns1:eventType "космогоническое событие"@ru ;
+    ns1:name "Упорядочение времени"@ru ;
+    ns1:significance "установление счёта времени"@ru ;
+    ns1:timePeriod "начало времён"@ru ;
+    owl:sameAs ns1:Event_Time_Ordering .
+
+ns1:Fili a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "карлик"@ru ;
+    ns1:description "Карлик из «Прорицания вёльвы»."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:memberOf ns1:Dwarfs ;
+    ns1:name "Фили"@ru ;
+    owl:sameAs ns1:Fili .
+
+ns1:Finn a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "карлик"@ru ;
+    ns1:description "Карлик из «войска Двалина»."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:memberOf ns1:Dvalin_troop ;
+    ns1:name "Финн"@ru ;
+    owl:sameAs ns1:Finn .
+
+ns1:Fjalar a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "карлик"@ru ;
+    ns1:description "Карлик из «войска Двалина»."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:memberOf ns1:Dvalin_troop ;
+    ns1:name "Фьялар"@ru ;
+    owl:sameAs ns1:Fjalar .
+
+ns1:Fjalar_rooster a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "петух"@ru ;
+    ns1:description "Багряный кочет, распевающий на деревьях лесных над Эггдером."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:livesIn ns1:Ironwood ;
+    ns1:name "Фьялар (петух)"@ru ;
+    ns1:origin "деревья лесные"@ru ;
+    owl:sameAs ns1:Fjalar_rooster .
+
+ns1:Frar a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "карлик"@ru ;
+    ns1:description "Карлик из «Прорицания вёльвы»."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:memberOf ns1:Dwarfs ;
+    ns1:name "Фрар"@ru ;
+    owl:sameAs ns1:Frar .
+
+ns1:Freg a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "карлик"@ru ;
+    ns1:description "Карлик из «Прорицания вёльвы»."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:memberOf ns1:Dwarfs ;
+    ns1:name "Фрег"@ru ;
+    owl:sameAs ns1:Freg .
+
+ns1:Frosti a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "карлик"@ru ;
+    ns1:description "Карлик из «войска Двалина»."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:memberOf ns1:Dvalin_troop ;
+    ns1:name "Фрости"@ru ;
+    owl:sameAs ns1:Frosti .
+
+ns1:Fundin a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "карлик"@ru ;
+    ns1:description "Карлик из «Прорицания вёльвы»."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:memberOf ns1:Dwarfs ;
+    ns1:name "Фундин"@ru ;
+    owl:sameAs ns1:Fundin .
+
+ns1:Gandalf a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "карлик"@ru ;
+    ns1:description "Карлик из «Прорицания вёльвы»."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:memberOf ns1:Dwarfs ;
+    ns1:name "Гандальв"@ru ;
+    owl:sameAs ns1:Gandalf .
+
+ns1:Geirskogul a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "валькирия"@ru ;
+    ns1:description "Валькирия, дева Одина."@ru ;
+    ns1:gender "женский"@ru ;
+    ns1:memberOf ns1:Valkyries ;
+    ns1:name "Гейрскёгуль"@ru ;
+    ns1:origin "дева Одина"@ru ;
+    owl:sameAs ns1:Geirskogul .
+
+ns1:Giantess_1 a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "великанша"@ru ;
+    ns1:description "Одна из трёх могучих дев из Ётунхейма, явившихся в золотой век. Точная идентификация неясна."@ru ;
+    ns1:gender "женский"@ru ;
+    ns1:memberOf ns1:Giantesses ;
+    ns1:name "Великанша (первая)"@ru ;
+    ns1:origin "Ётунхейм"@ru ;
+    ns1:participatesIn ns1:Event_GoldenAge ;
+    owl:sameAs ns1:Giantess_1 .
+
+ns1:Giantess_2 a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "великанша"@ru ;
+    ns1:description "Одна из трёх могучих дев из Ётунхейма."@ru ;
+    ns1:gender "женский"@ru ;
+    ns1:memberOf ns1:Giantesses ;
+    ns1:name "Великанша (вторая)"@ru ;
+    ns1:origin "Ётунхейм"@ru ;
+    ns1:participatesIn ns1:Event_GoldenAge ;
+    owl:sameAs ns1:Giantess_2 .
+
+ns1:Giantess_3 a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "великанша"@ru ;
+    ns1:description "Одна из трёх могучих дев из Ётунхейма."@ru ;
+    ns1:gender "женский"@ru ;
+    ns1:memberOf ns1:Giantesses ;
+    ns1:name "Великанша (третья)"@ru ;
+    ns1:origin "Ётунхейм"@ru ;
+    ns1:participatesIn ns1:Event_GoldenAge ;
+    owl:sameAs ns1:Giantess_3 .
+
+ns1:Ginnar a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "карлик"@ru ;
+    ns1:description "Карлик из «войска Двалина»."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:memberOf ns1:Dvalin_troop ;
+    ns1:name "Гиннар"@ru ;
+    owl:sameAs ns1:Ginnar .
+
+ns1:Gloi a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "карлик"@ru ;
+    ns1:description "Карлик из «войска Двалина»."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:memberOf ns1:Dvalin_troop ;
+    ns1:name "Глои"@ru ;
+    owl:sameAs ns1:Gloi .
+
+ns1:Gondul a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "валькирия"@ru ;
+    ns1:description "Валькирия, дева Одина."@ru ;
+    ns1:gender "женский"@ru ;
+    ns1:memberOf ns1:Valkyries ;
+    ns1:name "Гёндуль"@ru ;
+    ns1:origin "дева Одина"@ru ;
+    owl:sameAs ns1:Gondul .
+
+ns1:Gotar a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Group,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:description "Племя, знаменитое своей воинственностью; название стало нарицательным для воинов. К племени готов готовы спешить валькирии."@ru ;
+    ns1:groupType "племя воинов"@ru ;
+    ns1:name "Готы"@ru ;
+    ns1:purpose "война"@ru ;
+    owl:sameAs ns1:Gotar .
+
+ns1:Gullinkambi a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "петух"@ru ;
+    ns1:description "«Золотой гребешок». Петух, запевающий над асами; будит героев Отца Дружин."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:name "Гуллинкамби"@ru ;
+    ns1:origin "над асами"@ru ;
+    ns1:participatesIn ns1:Event_Gullinkambi_Crow ;
+    owl:sameAs ns1:Gullinkambi .
+
+ns1:Gunn a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "валькирия"@ru ;
+    ns1:description "Валькирия, дева Одина."@ru ;
+    ns1:gender "женский"@ru ;
+    ns1:memberOf ns1:Valkyries ;
+    ns1:name "Гунн"@ru ;
+    ns1:origin "дева Одина"@ru ;
+    owl:sameAs ns1:Gunn .
+
+ns1:Hanar a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "карлик"@ru ;
+    ns1:description "Карлик из «Прорицания вёльвы»."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:memberOf ns1:Dwarfs ;
+    ns1:name "Ханар"@ru ;
+    owl:sameAs ns1:Hanar .
+
+ns1:Har a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "карлик"@ru ;
+    ns1:description "Карлик из «войска Двалина»."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:memberOf ns1:Dvalin_troop ;
+    ns1:name "Хар"@ru ;
+    owl:sameAs ns1:Har .
+
+ns1:Haugspori a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "карлик"@ru ;
+    ns1:description "Карлик из «войска Двалина»."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:memberOf ns1:Dvalin_troop ;
+    ns1:name "Хаугспори"@ru ;
+    owl:sameAs ns1:Haugspori .
+
+ns1:Hefti a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "карлик"@ru ;
+    ns1:description "Карлик из «Прорицания вёльвы»."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:memberOf ns1:Dwarfs ;
+    ns1:name "Хефти"@ru ;
+    owl:sameAs ns1:Hefti .
+
+ns1:Hel_rooster a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "петух"@ru ;
+    ns1:description "Петух, который под землёй вторит Гуллинкамби, у чертога Хель."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:livesIn ns1:Hel_hall ;
+    ns1:name "Чёрно-красный петух"@ru ;
+    ns1:origin "у чертога Хель"@ru ;
+    ns1:participatesIn ns1:Event_Gullinkambi_Crow ;
+    owl:sameAs ns1:Hel_rooster .
+
+ns1:Hild a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "валькирия"@ru ;
+    ns1:description "Валькирия, дева Одина."@ru ;
+    ns1:gender "женский"@ru ;
+    ns1:memberOf ns1:Valkyries ;
+    ns1:name "Хильд"@ru ;
+    ns1:origin "дева Одина"@ru ;
+    owl:sameAs ns1:Hild .
+
+ns1:Hlevang a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "карлик"@ru ;
+    ns1:description "Карлик из «войска Двалина»."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:memberOf ns1:Dvalin_troop ;
+    ns1:name "Хлеванг"@ru ;
+    owl:sameAs ns1:Hlevang .
+
+ns1:Honir a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Deity,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:description "Загадочный бог скандинавского пантеона; его сущность остаётся спорной. Дал Аску и Эмбле дух."@ru,
+        "Загадочный бог. Берёт прут жеребьевый после гибели мира."@ru ;
+    ns1:domain "неясна"@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:memberOf ns1:Ases ;
+    ns1:name "Хёнир"@ru ;
+    ns1:participatesIn ns1:Event_First_Humans,
+        ns1:Event_New_World ;
+    owl:sameAs ns1:Honir .
+
+ns1:Hornbori a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "карлик"@ru ;
+    ns1:description "Карлик из «Прорицания вёльвы»."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:memberOf ns1:Dwarfs ;
+    ns1:name "Хорнбори"@ru ;
+    owl:sameAs ns1:Hornbori .
+
+ns1:Hrolf_Kraki a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Hero,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Hrolf_Kraki_Saga ;
+    ns1:description "Легендарный датский конунг, центральный персонаж древнескандинавского героического сказания."@ru ;
+    ns1:epithet "Краки"@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:name "Хрольв Краки"@ru ;
+    ns1:notableDeeds "Прославился как правитель и воин; его подвиги описаны в саге о Хрольве Краки."@ru ;
+    ns1:origin "легендарная датская традиция"@ru ;
+    ns1:owns ns1:Skofnung ;
+    owl:sameAs ns1:Hrolf_Kraki .
+
+ns1:Hrym a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "великан"@ru ;
+    ns1:description "Великан. Едет с востока, щитом заслонясь."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:memberOf ns1:Giants ;
+    ns1:name "Хрюм"@ru ;
+    ns1:origin "с востока"@ru ;
+    ns1:participatesIn ns1:Event_Ragnarok_Battle ;
+    owl:sameAs ns1:Hrym .
+
+ns1:Idavoll a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Location,
+        ns1:MythologicalEntity,
+        ns1:Place,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:description "Поле, где встретились асы и начали строить капища, ковать сокровища и создавать орудия."@ru,
+        "Поле, где встречаются асы после гибели мира. Там снова найдутся в высокой траве тавлеи золотые, что им для игры служили когда-то."@ru ;
+    ns1:geographicalDescription "луговое пространство, место встреч асов"@ru ;
+    ns1:locatedIn ns1:Asgard ;
+    ns1:locationType "поле"@ru,
+        "поле, место собраний богов"@ru ;
+    ns1:name "Идавёлль-поле"@ru ;
+    owl:sameAs ns1:Idavoll .
+
+ns1:Ingvi a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "карлик"@ru ;
+    ns1:description "Карлик из «войска Двалина»."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:memberOf ns1:Dvalin_troop ;
+    ns1:name "Ингви"@ru ;
+    owl:sameAs ns1:Ingvi .
+
+ns1:Jari a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "карлик"@ru ;
+    ns1:description "Карлик из «Прорицания вёльвы»."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:memberOf ns1:Dwarfs ;
+    ns1:name "Яри"@ru ;
+    owl:sameAs ns1:Jari .
+
+ns1:Kili a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "карлик"@ru ;
+    ns1:description "Карлик из «Прорицания вёльвы»."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:memberOf ns1:Dwarfs ;
+    ns1:name "Кили"@ru ;
+    owl:sameAs ns1:Kili .
+
+ns1:Lit a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "карлик"@ru ;
+    ns1:description "Карлик из «Прорицания вёльвы»."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:memberOf ns1:Dwarfs ;
+    ns1:name "Лит"@ru ;
+    owl:sameAs ns1:Lit .
+
+ns1:Lodur a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Deity,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:description "Фигура ещё менее ясная, чем Хёнир. Дал Аску и Эмбле тепло и румянец лицам."@ru ;
+    ns1:domain "неясна"@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:memberOf ns1:Ases ;
+    ns1:name "Лодур"@ru ;
+    ns1:participatesIn ns1:Event_First_Humans ;
+    owl:sameAs ns1:Lodur .
+
+ns1:Loni a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "карлик"@ru ;
+    ns1:description "Карлик из «Прорицания вёльвы»."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:memberOf ns1:Dwarfs ;
+    ns1:name "Лони"@ru ;
+    owl:sameAs ns1:Loni .
+
+ns1:Mimir_well a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:MythologicalEntity,
+        ns1:Place,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:description "Славный источник, в котором скрыт глаз Одина (залог Владыки). Каждое утро Мимир пьёт мёд с залога Владыки. С залога Владыки течёт мутный водопад."@ru ;
+    ns1:name "Источник Мимира"@ru ;
+    owl:sameAs ns1:Mimir_well .
+
+ns1:Mjodvitnir a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "карлик"@ru ;
+    ns1:description "Карлик из «Прорицания вёльвы»."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:memberOf ns1:Dwarfs ;
+    ns1:name "Мьёдвитнир"@ru ;
+    owl:sameAs ns1:Mjodvitnir .
+
+ns1:Motsognir a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "карлик"@ru ;
+    ns1:description "Старший из племени карликов, названный первым."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:memberOf ns1:Dwarfs ;
+    ns1:name "Мотсогнир"@ru ;
+    ns1:origin "племя карликов"@ru ;
+    owl:sameAs ns1:Motsognir .
+
+ns1:Muspell a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "огненный великан"@ru ;
+    ns1:description "По-видимому, имя огненного великана. В древневерхненемецком произведении X в. встречается слово muspilli — «конец мира, страшный суд». Неясно, христианского происхождения это слово или языческого. С востока в ладье Муспелля люди плывут по волнам."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:livesIn ns1:Muspelheim ;
+    ns1:memberOf ns1:Giants ;
+    ns1:name "Муспелль"@ru ;
+    ns1:origin "Муспельхейм"@ru ;
+    ns1:participatesIn ns1:Event_Ragnarok_Battle ;
+    owl:sameAs ns1:Muspell .
+
+ns1:Nali a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "карлик"@ru ;
+    ns1:description "Карлик из «Прорицания вёльвы»."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:memberOf ns1:Dwarfs ;
+    ns1:name "Нали"@ru ;
+    owl:sameAs ns1:Nali .
+
+ns1:Nar a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "карлик"@ru ;
+    ns1:description "Карлик из «Прорицания вёльвы»."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:memberOf ns1:Dwarfs ;
+    ns1:name "Нар"@ru ;
+    owl:sameAs ns1:Nar .
+
+ns1:Nidhogg a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "дракон"@ru ;
+    ns1:description "Чёрный дракон, сверкающий змей с Тёмных Вершин. Несёт над полем, летя, под крыльями трупы. Пора вёльве исчезнуть."@ru,
+        "Чёрный дракон. Глодал трупы умерших, терзал мужей на Береге Мертвых."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:livesIn ns1:Dark_Peaks,
+        ns1:Nastrond ;
+    ns1:name "Нидхёгг"@ru ;
+    ns1:origin "Берег Мертвых"@ru,
+        "Тёмные Вершины"@ru ;
+    ns1:participatesIn ns1:Event_Nidhogg_Flight ;
+    owl:sameAs ns1:Nidhogg .
+
+ns1:Nidi a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "карлик"@ru ;
+    ns1:description "Карлик из «Прорицания вёльвы»."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:memberOf ns1:Dwarfs ;
+    ns1:name "Ниди"@ru ;
+    owl:sameAs ns1:Nidi .
+
+ns1:Niflheim a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:MythologicalEntity,
+        ns1:Place,
+        ns1:World,
+        owl:Thing ;
+    ns1:characteristics "связан с холодом и первозданным туманом; соотношение Нифльхейма с другими северными областями в источниках описывается неодинаково"@ru ;
+    ns1:cosmologicalRole "мир тумана и холода"@ru ;
+    ns1:description "Мир тумана, холода и мрака."@ru ;
+    ns1:name "Нифльхейм"@ru ;
+    owl:sameAs ns1:Niflheim .
+
+ns1:Nii a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "карлик"@ru ;
+    ns1:description "Карлик из «Прорицания вёльвы»."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:memberOf ns1:Dwarfs ;
+    ns1:name "Нии"@ru ;
+    owl:sameAs ns1:Nii .
+
+ns1:Nordri a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "карлик"@ru ;
+    ns1:description "Карлик из «Прорицания вёльвы»; имя означает «северный»."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:memberOf ns1:Dwarfs ;
+    ns1:name "Нордри"@ru ;
+    owl:sameAs ns1:Nordri .
+
+ns1:Nori a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "карлик"@ru ;
+    ns1:description "Карлик из «Прорицания вёльвы»."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:memberOf ns1:Dwarfs ;
+    ns1:name "Нори"@ru ;
+    owl:sameAs ns1:Nori .
+
+ns1:Nyrad a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "карлик"@ru ;
+    ns1:description "Карлик из «Прорицания вёльвы»."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:memberOf ns1:Dwarfs ;
+    ns1:name "Нюрад"@ru ;
+    owl:sameAs ns1:Nyrad .
+
+ns1:Ori a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "карлик"@ru ;
+    ns1:description "Карлик из «войска Двалина»."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:memberOf ns1:Dvalin_troop ;
+    ns1:name "Ори"@ru ;
+    owl:sameAs ns1:Ori .
+
+ns1:Radsvinn a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "карлик"@ru ;
+    ns1:description "Карлик из «Прорицания вёльвы»."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:memberOf ns1:Dwarfs ;
+    ns1:name "Радсвинн"@ru ;
+    owl:sameAs ns1:Radsvinn .
+
+ns1:Regin a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "карлик"@ru ;
+    ns1:description "Карлик из «Прорицания вёльвы»."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:memberOf ns1:Dwarfs ;
+    ns1:name "Регин"@ru ;
+    owl:sameAs ns1:Regin .
+
+ns1:Sigurd a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Hero,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Sigurd_and_Fafnir ;
+    ns1:description "Легендарный герой германо-скандинавского эпического предания, известный победой над драконом Фафниром."@ru ;
+    ns1:epithet "Убийца Фафнира"@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:name "Сигурд"@ru ;
+    ns1:notableDeeds "Победил дракона Фафнира и завладел его сокровищем."@ru ;
+    ns1:origin "германо-скандинавская героическая традиция"@ru ;
+    ns1:uses ns1:Gram ;
+    owl:sameAs ns1:Sigurd .
+
+ns1:Skafinn a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "карлик"@ru ;
+    ns1:description "Карлик из «войска Двалина»."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:memberOf ns1:Dvalin_troop ;
+    ns1:name "Скафинн"@ru ;
+    owl:sameAs ns1:Skafinn .
+
+ns1:Skirvir a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "карлик"@ru ;
+    ns1:description "Карлик из «войска Двалина»."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:memberOf ns1:Dvalin_troop ;
+    ns1:name "Скирвир"@ru ;
+    owl:sameAs ns1:Skirvir .
+
+ns1:Skogul a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "валькирия"@ru ;
+    ns1:description "Валькирия, дева Одина, вторая из перечисленных."@ru ;
+    ns1:gender "женский"@ru ;
+    ns1:memberOf ns1:Valkyries ;
+    ns1:name "Скёгуль"@ru ;
+    ns1:origin "дева Одина"@ru ;
+    owl:sameAs ns1:Skogul .
+
+ns1:Skuld a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "валькирия"@ru,
+        "норна"@ru ;
+    ns1:description "Валькирия, дева Одина, со щитом. Одна из перечисленных валькирий, которым любо скакать повсюду. (Также норна — id Skuld из фрагмента 3; при слиянии объединить.)"@ru,
+        "Третья из трёх норн, богинь судьбы. Буквально «долг». Одна из мудрых дев, возникших у ключа под древом высоким. Резала руны, судила судьбы, выбирала жизнь детям людей, готовила жребий."@ru ;
+    ns1:gender "женский"@ru ;
+    ns1:memberOf ns1:Norns,
+        ns1:Valkyries ;
+    ns1:name "Скульд"@ru ;
+    ns1:origin "возникла у ключа под древом высоким"@ru,
+        "дева Одина"@ru ;
+    ns1:participatesIn ns1:Event_Norns_Emerge ;
+    owl:sameAs ns1:Skuld .
+
+ns1:Sli%C3%B0 a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Location,
+        ns1:MythologicalEntity,
+        ns1:Place,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:description "Поток холодный, льётся с востока, несёт мечи. «Свирепый»."@ru ;
+    ns1:locatedIn ns1:Midgard ;
+    ns1:locationType "поток"@ru ;
+    ns1:name "Слид"@ru ;
+    owl:sameAs ns1:Sli%C3%B0 .
+
+ns1:Source_Edda_1975 a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Source,
+        owl:Thing ;
+    ns1:author "А. И. Корсун (перевод), М. И. Стеблин-Каменский (примечания)"@ru ;
+    ns1:describes ns1:Voluspa ;
+    ns1:description "Издание в серии «Библиотека всемирной литературы», т. 9. Перевод А. И. Корсуна, примечания М. И. Стеблин-Каменского."@ru ;
+    ns1:language "ru"^^xsd:language ;
+    ns1:name "Беовульф. Старшая Эдда. Песнь о Нибелунгах"@ru ;
+    ns1:publicationDate "1975"^^xsd:gYear ;
+    ns1:sourceType "книга"@ru ;
+    owl:sameAs ns1:Source_Edda_1975 .
+
+ns1:Sudri a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "карлик"@ru ;
+    ns1:description "Карлик из «Прорицания вёльвы»; имя означает «южный»."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:memberOf ns1:Dwarfs ;
+    ns1:name "Судри"@ru ;
+    owl:sameAs ns1:Sudri .
+
+ns1:Svartalfheim a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:MythologicalEntity,
+        ns1:Place,
+        ns1:World,
+        owl:Thing ;
+    ns1:characteristics "отождествление и границы этого мира в источниках трактуются неодинаково; не следует автоматически считать его тождественным Нидавеллиру"@ru ;
+    ns1:cosmologicalRole "мир тёмных альвов"@ru ;
+    ns1:description "Мир, название которого связывают с тёмными альвами."@ru ;
+    ns1:name "Свартальвхейм"@ru ;
+    owl:sameAs ns1:Svartalfheim .
+
+ns1:Svior a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "карлик"@ru ;
+    ns1:description "Карлик из «Прорицания вёльвы»."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:memberOf ns1:Dwarfs ;
+    ns1:name "Свиор"@ru ;
+    owl:sameAs ns1:Svior .
+
+ns1:Thekk a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "карлик"@ru ;
+    ns1:description "Карлик из «Прорицания вёльвы»."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:memberOf ns1:Dwarfs ;
+    ns1:name "Текк"@ru ;
+    owl:sameAs ns1:Thekk .
+
+ns1:Thorin a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "карлик"@ru ;
+    ns1:description "Карлик из «Прорицания вёльвы»."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:memberOf ns1:Dwarfs ;
+    ns1:name "Торин"@ru ;
+    owl:sameAs ns1:Thorin .
+
+ns1:Thrain a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "карлик"@ru ;
+    ns1:description "Карлик из «Прорицания вёльвы»."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:memberOf ns1:Dwarfs ;
+    ns1:name "Траин"@ru ;
+    owl:sameAs ns1:Thrain .
+
+ns1:Thror a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "карлик"@ru ;
+    ns1:description "Карлик из «Прорицания вёльвы»."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:memberOf ns1:Dwarfs ;
+    ns1:name "Трор"@ru ;
+    owl:sameAs ns1:Thror .
+
+ns1:Urd a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "норна"@ru ;
+    ns1:description "Одна из норн. Буквально «судьба». У источника Урд вечно зеленеет Иггдрасиль."@ru,
+        "Первая из трёх норн, богинь судьбы. Буквально «судьба»/«становление». Одна из мудрых дев, возникших у ключа под древом высоким. Резала руны, судила судьбы, выбирала жизнь детям людей, готовила жребий."@ru ;
+    ns1:gender "женский"@ru ;
+    ns1:memberOf ns1:Norns ;
+    ns1:name "Урд"@ru ;
+    ns1:origin "возникла у ключа под древом высоким"@ru,
+        "норны"@ru ;
+    ns1:participatesIn ns1:Event_Norns_Emerge ;
+    owl:sameAs ns1:Urd .
+
+ns1:Urd_well a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Location,
+        ns1:MythologicalEntity,
+        ns1:Place,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:description "Ключ под древом высоким, у которого возникли норны."@ru ;
+    ns1:locatedIn ns1:Asgard ;
+    ns1:locationType "источник"@ru ;
+    ns1:name "Источник Урд"@ru ;
+    owl:sameAs ns1:Urd_well .
+
+ns1:Vanaheim a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:MythologicalEntity,
+        ns1:Place,
+        ns1:World,
+        owl:Thing ;
+    ns1:characteristics "связан с ванами; в мифологической традиции упоминается как отдельный мир"@ru ;
+    ns1:cosmologicalRole "мир богов-ванов"@ru ;
+    ns1:description "Мир ванов — группы божеств, связанных, в частности, с плодородием и благополучием."@ru ;
+    ns1:name "Ванахейм"@ru ;
+    owl:sameAs ns1:Vanaheim .
+
+ns1:Veig a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "карлик"@ru ;
+    ns1:description "Карлик из «Прорицания вёльвы»."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:memberOf ns1:Dwarfs ;
+    ns1:name "Вейг"@ru ;
+    owl:sameAs ns1:Veig .
+
+ns1:Verdandi a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "норна"@ru ;
+    ns1:description "Вторая из трёх норн, богинь судьбы. Буквально «становление». Одна из мудрых дев, возникших у ключа под древом высоким. Резала руны, судила судьбы, выбирала жизнь детям людей, готовила жребий."@ru ;
+    ns1:gender "женский"@ru ;
+    ns1:memberOf ns1:Norns ;
+    ns1:name "Верданди"@ru ;
+    ns1:origin "возникла у ключа под древом высоким"@ru ;
+    ns1:participatesIn ns1:Event_Norns_Emerge ;
+    owl:sameAs ns1:Verdandi .
+
+ns1:Vestri a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "карлик"@ru ;
+    ns1:description "Карлик из «Прорицания вёльвы»; имя означает «западный»."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:memberOf ns1:Dwarfs ;
+    ns1:name "Вестри"@ru ;
+    owl:sameAs ns1:Vestri .
+
+ns1:Vili_dwarf a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "карлик"@ru ;
+    ns1:description "Карлик из «Прорицания вёльвы»."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:memberOf ns1:Dwarfs ;
+    ns1:name "Вили"@ru ;
+    owl:sameAs ns1:Vili_dwarf .
+
+ns1:Vindalf a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "карлик"@ru ;
+    ns1:description "Карлик из «Прорицания вёльвы»."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:memberOf ns1:Dwarfs ;
+    ns1:name "Виндальв"@ru ;
+    owl:sameAs ns1:Vindalf .
+
+ns1:Virvir a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "карлик"@ru ;
+    ns1:description "Карлик из «войска Двалина»."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:memberOf ns1:Dvalin_troop ;
+    ns1:name "Вирвир"@ru ;
+    owl:sameAs ns1:Virvir .
+
+ns1:Vit a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "карлик"@ru ;
+    ns1:description "Карлик из «Прорицания вёльвы»."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:memberOf ns1:Dwarfs ;
+    ns1:name "Вит"@ru ;
+    owl:sameAs ns1:Vit .
+
+ns1:World_Ruler a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Deity,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:description "Нисходит тогда мира владыка, правящий всем властелин могучий. В строфе 65 многие видят влияние христианства; точная идентификация неясна (возможно, Один или христианский Бог)."@ru ;
+    ns1:domain "власть над миром"@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:memberOf ns1:Ases ;
+    ns1:name "Владыка мира"@ru ;
+    ns1:participatesIn ns1:Event_New_World ;
+    owl:sameAs ns1:World_Ruler .
+
+ns1:Yggdrasil a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:MythologicalEntity,
+        ns1:Place,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:description "Мировое древо, ясень высокий. Трепещет, гудит древний ствол, когда турс вырывается."@ru,
+        "Мировое древо, ясень. Буквально — «конь Одина». Его ветви раскинуты над всем миром и кладут ему предел в пространстве. Один повесился на этом древе, чтобы приобрести тайные знания."@ru,
+        "Мировое древо, ясень. Древо высокое, до неба встающее. Под ним спрятан слух Хеймдалля."@ru,
+        "Мировое древо, ясень. Древо, омытое влагою мутной; росы с него на долы нисходят; над источником Урд зеленеет он вечно."@ru ;
+    ns1:name "Иггдрасиль"@ru ;
+    owl:sameAs ns1:Yggdrasil .
+
+rdf:HTML a rdfs:Datatype ;
+    owl:sameAs rdf:HTML .
+
+rdf:PlainLiteral a rdfs:Datatype ;
+    owl:sameAs rdf:PlainLiteral .
+
+rdf:XMLLiteral a rdfs:Datatype ;
+    owl:sameAs rdf:XMLLiteral .
+
+rdf:first owl:sameAs rdf:first .
+
+rdf:rest owl:sameAs rdf:rest .
+
+rdf:type owl:sameAs rdf:type .
+
+rdfs:Literal a rdfs:Datatype ;
+    owl:sameAs rdfs:Literal .
+
+rdfs:comment a owl:AnnotationProperty ;
+    owl:sameAs rdfs:comment .
+
+rdfs:domain owl:sameAs rdfs:domain .
+
+rdfs:isDefinedBy a owl:AnnotationProperty ;
+    owl:sameAs rdfs:isDefinedBy .
+
+rdfs:label a owl:AnnotationProperty ;
+    owl:sameAs rdfs:label .
+
+rdfs:range owl:sameAs rdfs:range .
+
+rdfs:seeAlso a owl:AnnotationProperty ;
+    owl:sameAs rdfs:seeAlso .
+
+rdfs:subClassOf owl:sameAs rdfs:subClassOf .
+
+rdfs:subPropertyOf owl:sameAs rdfs:subPropertyOf .
+
+xsd:NCName a rdfs:Datatype ;
+    owl:sameAs xsd:NCName .
+
+xsd:NMTOKEN a rdfs:Datatype ;
+    owl:sameAs xsd:NMTOKEN .
+
+xsd:Name a rdfs:Datatype ;
+    owl:sameAs xsd:Name .
+
+xsd:anyURI a rdfs:Datatype ;
+    owl:sameAs xsd:anyURI .
+
+xsd:base64Binary a rdfs:Datatype ;
+    owl:sameAs xsd:base64Binary .
+
+xsd:boolean a rdfs:Datatype ;
+    owl:sameAs xsd:boolean .
+
+xsd:byte a rdfs:Datatype ;
+    owl:sameAs xsd:byte .
+
+xsd:date a rdfs:Datatype ;
+    owl:sameAs xsd:date .
+
+xsd:dateTime a rdfs:Datatype ;
+    owl:sameAs xsd:dateTime .
+
+xsd:dateTimeStamp a rdfs:Datatype ;
+    owl:sameAs xsd:dateTimeStamp .
+
+xsd:decimal a rdfs:Datatype ;
+    owl:sameAs xsd:decimal .
+
+xsd:double a rdfs:Datatype ;
+    owl:sameAs xsd:double .
+
+xsd:float a rdfs:Datatype ;
+    owl:sameAs xsd:float .
+
+xsd:hexBinary a rdfs:Datatype ;
+    owl:sameAs xsd:hexBinary .
+
+xsd:int a rdfs:Datatype ;
+    owl:sameAs xsd:int .
+
+xsd:integer a rdfs:Datatype ;
+    owl:sameAs xsd:integer .
+
+xsd:long a rdfs:Datatype ;
+    owl:sameAs xsd:long .
+
+xsd:negativeInteger a rdfs:Datatype ;
+    owl:sameAs xsd:negativeInteger .
+
+xsd:nonNegativeInteger a rdfs:Datatype ;
+    owl:sameAs xsd:nonNegativeInteger .
+
+xsd:nonPositiveInteger a rdfs:Datatype ;
+    owl:sameAs xsd:nonPositiveInteger .
+
+xsd:normalizedString a rdfs:Datatype ;
+    owl:sameAs xsd:normalizedString .
+
+xsd:positiveInteger a rdfs:Datatype ;
+    owl:sameAs xsd:positiveInteger .
+
+xsd:short a rdfs:Datatype ;
+    owl:sameAs xsd:short .
+
+xsd:string a rdfs:Datatype ;
+    owl:sameAs xsd:string .
+
+xsd:time a rdfs:Datatype ;
+    owl:sameAs xsd:time .
+
+xsd:token a rdfs:Datatype ;
+    owl:sameAs xsd:token .
+
+xsd:unsignedByte a rdfs:Datatype ;
+    owl:sameAs xsd:unsignedByte .
+
+xsd:unsignedInt a rdfs:Datatype ;
+    owl:sameAs xsd:unsignedInt .
+
+xsd:unsignedLong a rdfs:Datatype ;
+    owl:sameAs xsd:unsignedLong .
+
+xsd:unsignedShort a rdfs:Datatype ;
+    owl:sameAs xsd:unsignedShort .
+
+owl:backwardCompatibleWith a owl:AnnotationProperty ;
+    owl:sameAs owl:backwardCompatibleWith .
+
+owl:deprecated a owl:AnnotationProperty ;
+    owl:sameAs owl:deprecated .
+
+owl:equivalentClass owl:sameAs owl:equivalentClass .
+
+owl:equivalentProperty owl:sameAs owl:equivalentProperty .
+
+owl:incompatibleWith a owl:AnnotationProperty ;
+    owl:sameAs owl:incompatibleWith .
+
+owl:inverseOf owl:sameAs owl:inverseOf .
+
+owl:priorVersion a owl:AnnotationProperty ;
+    owl:sameAs owl:priorVersion .
+
+owl:sameAs owl:sameAs owl:sameAs .
+
+owl:unionOf owl:sameAs owl:unionOf .
+
+owl:versionInfo a owl:AnnotationProperty ;
+    owl:sameAs owl:versionInfo .
+
+ns1:Beli a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "великан"@ru ;
+    ns1:description "Великан, которого убил Фрейр."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:memberOf ns1:Giants ;
+    ns1:name "Бели"@ru ;
+    ns1:opposes ns1:Frey ;
+    ns1:origin "великан"@ru ;
+    owl:sameAs ns1:Beli .
+
+ns1:Brimir_hall a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Location,
+        ns1:MythologicalEntity,
+        ns1:Place,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:description "Чертог великанов на Окольнир."@ru ;
+    ns1:locatedIn ns1:Jotunheim ;
+    ns1:locationType "чертог"@ru ;
+    ns1:name "Бримир (чертог)"@ru ;
+    ns1:relatedTo ns1:Giants ;
+    owl:sameAs ns1:Brimir_hall .
+
+ns1:Byleist a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "ётун"@ru ;
+    ns1:description "Брат Локи."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:memberOf ns1:Giants ;
+    ns1:name "Бюлейст"@ru ;
+    ns1:origin "ётун"@ru ;
+    ns1:participatesIn ns1:Event_Ragnarok_Battle ;
+    ns1:relatedTo ns1:Loki ;
+    owl:sameAs ns1:Byleist .
+
+ns1:Dark_Peaks a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Location,
+        ns1:MythologicalEntity,
+        ns1:Place,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:description "Место, откуда прилетает Нидхёгг — чёрный дракон, сверкающий змей."@ru ;
+    ns1:geographicalDescription "тёмные горные вершины"@ru ;
+    ns1:locatedIn ns1:Helheim ;
+    ns1:locationType "горы"@ru ;
+    ns1:name "Тёмные Вершины"@ru ;
+    owl:sameAs ns1:Dark_Peaks .
+
+ns1:Dvalin a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "карлик"@ru ;
+    ns1:description "Карлик из «Прорицания вёльвы». Упомянуто «войско Двалина» — род карликов."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:memberOf ns1:Dwarfs ;
+    ns1:name "Двалин"@ru ;
+    ns1:relatedTo ns1:Dvalin_troop ;
+    owl:sameAs ns1:Dvalin .
+
+ns1:Event_Gods_Council_War a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Event,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:causes ns1:Event_First_War ;
+    ns1:description "Тогда сели боги на троны могущества и совещаться стали священные: стерпят ли асы обиду без выкупа иль боги в отмщенье выкуп возьмут."@ru ;
+    ns1:eventType "совещание богов"@ru ;
+    ns1:name "Совещание богов о выкупе"@ru ;
+    ns1:significance "попытка урегулировать конфликт"@ru ;
+    ns1:timePeriod "дни первой войны"@ru ;
+    owl:sameAs ns1:Event_Gods_Council_War .
+
+ns1:Event_World_Rebirth a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Event,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:description "Вздымается снова из моря земля, зеленея, как прежде; падают воды, орёл пролетает, рыбу из волн хочет он выловить."@ru ;
+    ns1:eventType "космогоническое событие"@ru ;
+    ns1:name "Возрождение земли"@ru ;
+    ns1:significance "новое рождение мира"@ru ;
+    ns1:timePeriod "после Рагнарёка"@ru ;
+    owl:sameAs ns1:Event_World_Rebirth .
+
+ns1:Fensalir a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Location,
+        ns1:MythologicalEntity,
+        ns1:Place,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:description "Жилище Фригг."@ru ;
+    ns1:locatedIn ns1:Asgard ;
+    ns1:locationType "чертог"@ru ;
+    ns1:name "Фенсалир"@ru ;
+    owl:sameAs ns1:Fensalir .
+
+ns1:Fjorgyn a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Deity,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:aliases "Хлодюн"@ru ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:description "Мать Тора. Также известна как Хлодюн."@ru ;
+    ns1:gender "женский"@ru ;
+    ns1:name "Фьёргюн (Хлодюн)"@ru ;
+    ns1:origin "мать Тора"@ru ;
+    ns1:parentOf ns1:Thor ;
+    owl:sameAs ns1:Fjorgyn .
+
+ns1:Garm a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "пёс/волк"@ru ;
+    ns1:description "Чудовищный пёс, охраняющий преисподнюю (по одной версии), или волк Фенрир (по другой). Лает громко у Гнипахеллира; привязь не выдержит — вырвется Жадный."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:livesIn ns1:Gnipahellir ;
+    ns1:name "Гарм"@ru ;
+    ns1:origin "Гнипахеллир"@ru ;
+    ns1:participatesIn ns1:Event_Garm_Bark ;
+    ns1:relatedTo ns1:Fenrir ;
+    owl:sameAs ns1:Garm .
+
+ns1:Gjallarhorn a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Artifact,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:artifactType "рог"@ru ;
+    ns1:description "Рог Хеймдалля, в который он затрубит перед гибелью богов."@ru ;
+    ns1:material "не указан"@ru ;
+    ns1:name "Гьяллархорн"@ru ;
+    ns1:properties "звук рога возвещает начало Рагнарёка"@ru ;
+    owl:sameAs ns1:Gjallarhorn .
+
+ns1:Gram a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Artifact,
+        ns1:MythologicalEntity,
+        ns1:Weapon,
+        owl:Thing ;
+    ns1:appearsIn ns1:Sigurd_and_Fafnir ;
+    ns1:artifactType "меч"@ru ;
+    ns1:description "Знаменитый меч, связанный с героическим циклом о Сигурде."@ru ;
+    ns1:material "не уточняется в данном фрагменте"@ru ;
+    ns1:name "Грам"@ru ;
+    ns1:properties "Связан с подвигом Сигурда и победой над Фафниром."@ru ;
+    ns1:specialAbilities "В преданиях выступает как исключительное героическое оружие."@ru ;
+    ns1:weaponType "меч"@ru ;
+    owl:sameAs ns1:Gram .
+
+ns1:Gullveig a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:aliases "Хейд"@ru ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:description "Женщина, воплощающая жадность к золоту; имя значит «сила золота». Послана ванами асам. Погибла, пронзённая копьями; её жгло пламя в чертоге Одина; трижды сожгли её, трижды рождённую, и всё же она доселе живёт."@ru ;
+    ns1:gender "женский"@ru ;
+    ns1:name "Гулльвейг"@ru ;
+    ns1:origin "послана ванами асам"@ru ;
+    ns1:participatesIn ns1:Event_First_War ;
+    ns1:relatedTo ns1:Heid ;
+    owl:sameAs ns1:Gullveig .
+
+ns1:Gungnir a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Artifact,
+        ns1:MythologicalEntity,
+        ns1:Weapon,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:artifactType "копьё"@ru ;
+    ns1:description "Копьё Одина."@ru ;
+    ns1:material "не указан"@ru ;
+    ns1:name "Гунгнир"@ru ;
+    ns1:properties "символ власти Одина"@ru ;
+    ns1:specialAbilities "не указаны в тексте"@ru ;
+    ns1:weaponType "копьё"@ru ;
+    owl:sameAs ns1:Gungnir .
+
+ns1:Heid a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:aliases "Гулльвейг"@ru ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:description "Имя Гулльвейг, под которым её называли, встречая в домах. Вещая колдунья, творила волшбу жезлом колдовским; умы покорялись её чародейству злым женам на радость. Обычное имя колдуний."@ru ;
+    ns1:gender "женский"@ru ;
+    ns1:name "Хейд"@ru ;
+    ns1:origin "ипостась Гулльвейг"@ru ;
+    ns1:participatesIn ns1:Event_First_War ;
+    ns1:relatedTo ns1:Gullveig ;
+    owl:sameAs ns1:Heid .
+
+ns1:Hel_hall a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Location,
+        ns1:MythologicalEntity,
+        ns1:Place,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:description "Чертог Хель, под землёй. Там чёрно-красный петух вторит Гуллинкамби."@ru ;
+    ns1:geographicalDescription "подземный чертог"@ru ;
+    ns1:locatedIn ns1:Helheim ;
+    ns1:locationType "чертог"@ru ;
+    ns1:name "Чертог Хель"@ru ;
+    owl:sameAs ns1:Hel_hall .
+
+ns1:Lovar a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "карлик"@ru ;
+    ns1:description "Карлик, чьими предками названы карлики из «войска Двалина»."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:name "Ловар"@ru ;
+    ns1:relatedTo ns1:Dvalin_troop ;
+    owl:sameAs ns1:Lovar .
+
+ns1:Mimirs_children a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Group,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:description "Великаны или реки и ручьи (?). Завели игру, возвестив конец."@ru ;
+    ns1:groupType "великаны или реки/ручьи (неясно)"@ru ;
+    ns1:name "Дети Мимира"@ru ;
+    ns1:participatesIn ns1:Event_Heimdall_Trumpet ;
+    ns1:purpose "возвещение конца"@ru ;
+    ns1:relatedTo ns1:Mimir ;
+    owl:sameAs ns1:Mimirs_children .
+
+ns1:Naglfar a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Artifact,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:artifactType "корабль"@ru ;
+    ns1:description "Корабль, который будет построен из ногтей мертвецов. Плывёт в час гибели богов. В Исландии до сих пор распространено поверье, что у мёртвых надо обрезать ногти, дабы их не использовали злые силы."@ru ;
+    ns1:material "ногти мертвецов"@ru ;
+    ns1:name "Нагльфар"@ru ;
+    ns1:properties "плывёт при гибели богов"@ru ;
+    ns1:relatedTo ns1:Event_Ragnarok_Battle ;
+    owl:sameAs ns1:Naglfar .
+
+ns1:Nastrond a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Location,
+        ns1:MythologicalEntity,
+        ns1:Place,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:description "Место, далёкое от солнца. Дом, дверью на север; из змей живых сплетен. Нидхёгг глодал там трупы."@ru ;
+    ns1:locatedIn ns1:Helheim ;
+    ns1:locationType "берег/область мёртвых"@ru ;
+    ns1:name "Берег Мертвых"@ru ;
+    owl:sameAs ns1:Nastrond .
+
+ns1:Nidavellir a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:MythologicalEntity,
+        ns1:Place,
+        ns1:World,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:characteristics "связан с карликами и их чертогом; в A-Box фрагменте 04 уже присутствует как Place и при объединении должен быть переклассифицирован в World"@ru ;
+    ns1:cosmologicalRole "мир карликов (цвергов)"@ru ;
+    ns1:description "Мир карликов (цвергов); в «Прорицании вёльвы» упоминается как место, где находится золотой чертог карликов."@ru ;
+    ns1:name "Нидавеллир"@ru ;
+    ns1:relatedTo ns1:Dwarfs ;
+    owl:sameAs ns1:Nidavellir .
+
+ns1:Okolnir a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Location,
+        ns1:MythologicalEntity,
+        ns1:Place,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:description "«Неохлаждающийся». Там стоял дом — чертог великанов, зовётся Бримир."@ru ;
+    ns1:locatedIn ns1:Jotunheim ;
+    ns1:locationType "область"@ru ;
+    ns1:name "Окольнир"@ru ;
+    ns1:relatedTo ns1:Giants ;
+    owl:sameAs ns1:Okolnir .
+
+ns1:Old_woman a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "ведьма/великанша"@ru ;
+    ns1:description "Сидела в Железном Лесу и породила там Фенрира род. Вероятно, великанша/ведьма."@ru ;
+    ns1:gender "женский"@ru ;
+    ns1:livesIn ns1:Ironwood ;
+    ns1:name "Старуха из Железного Леса"@ru ;
+    ns1:origin "Железный Лес"@ru ;
+    ns1:participatesIn ns1:Event_Fenrir_Birth ;
+    ns1:relatedTo ns1:Fenrir ;
+    owl:sameAs ns1:Old_woman .
+
+ns1:People a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Group,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:description "Люди, называемые детьми Хеймдалля."@ru ;
+    ns1:groupType "народ"@ru ;
+    ns1:name "Люди (дети Хеймдалля)"@ru ;
+    ns1:purpose "население Мидгарда"@ru ;
+    ns1:relatedTo ns1:Heimdall ;
+    owl:sameAs ns1:People .
+
+ns1:Sigyn a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Deity,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:description "Жена Локи. Сидит под Хвералундом, о муже своём горько печалясь."@ru ;
+    ns1:gender "женский"@ru ;
+    ns1:livesIn ns1:Hveralund ;
+    ns1:name "Сигюн"@ru ;
+    ns1:origin "жена Локи"@ru ;
+    ns1:participatesIn ns1:Event_Loki_Punishment ;
+    ns1:spouseOf ns1:Loki ;
+    owl:sameAs ns1:Sigyn .
+
+ns1:Skofnung a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Artifact,
+        ns1:MythologicalEntity,
+        ns1:Weapon,
+        owl:Thing ;
+    ns1:appearsIn ns1:Hrolf_Kraki_Saga ;
+    ns1:artifactType "меч"@ru ;
+    ns1:description "Знаменитый меч, связанный с Хрольвом Краки и его дружиной."@ru ;
+    ns1:material "не уточняется в данном фрагменте"@ru ;
+    ns1:name "Скофнунг"@ru ;
+    ns1:properties "Считается одним из прославленных мечей скандинавской героической традиции."@ru ;
+    ns1:specialAbilities "В преданиях ему приписываются особые боевые свойства."@ru ;
+    ns1:weaponType "меч"@ru ;
+    owl:sameAs ns1:Skofnung .
+
+ns1:Surtr a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:abilities "правит огнём; губит ветви (огонь)"@ru ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "огненный великан"@ru ;
+    ns1:description "Подземный великан, правящий огнём; буквально «чёрный». Предполагают, что он — отражение исландских вулканов. Едет с юга с губящим ветви (огнём); солнце блестит на мечах богов; рушатся горы, мрут великанши; в Хель идут люди, расколото небо."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:livesIn ns1:Muspelheim ;
+    ns1:memberOf ns1:Giants ;
+    ns1:name "Сурт"@ru ;
+    ns1:opposes ns1:Frey ;
+    ns1:origin "подземный мир"@ru ;
+    ns1:participatesIn ns1:Event_Ragnarok_Battle,
+        ns1:Event_World_Burning ;
+    owl:sameAs ns1:Surtr .
+
+ns1:Troll_SunStealer a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "тролль"@ru ;
+    ns1:description "Из рода Фенрира. Станет похитителем солнца; будет грызть трупы людей, кровью зальёт жилище богов; солнце померкнет в летнюю пору, бури взъярятся."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:name "Мерзостный тролль (похититель солнца)"@ru ;
+    ns1:origin "род Фенрира"@ru ;
+    ns1:participatesIn ns1:Event_Fenrir_Birth ;
+    ns1:relatedTo ns1:Fenrir ;
+    owl:sameAs ns1:Troll_SunStealer .
+
+ns1:Valhalla a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Location,
+        ns1:MythologicalEntity,
+        ns1:Place,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:description "Жилище Одина, чертог павших воинов."@ru ;
+    ns1:locatedIn ns1:Asgard ;
+    ns1:locationType "чертог"@ru ;
+    ns1:name "Вальгалла"@ru ;
+    owl:sameAs ns1:Valhalla .
+
+ns1:Ve a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Deity,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:childOf ns1:Bor ;
+    ns1:description "Брат Одина, сын Бора. Участвовал вместе с Одином и Вили в создании Мидгарда."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:memberOf ns1:Ases ;
+    ns1:name "Ве"@ru ;
+    ns1:origin "сын Бора"@ru ;
+    ns1:participatesIn ns1:Event_Creation_Midgard ;
+    owl:sameAs ns1:Ve .
+
+ns1:Vili a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Deity,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:childOf ns1:Bor ;
+    ns1:description "Брат Одина, сын Бора. Участвовал вместе с Одином и Ве в создании Мидгарда."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:memberOf ns1:Ases ;
+    ns1:name "Вили"@ru ;
+    ns1:origin "сын Бора"@ru ;
+    ns1:participatesIn ns1:Event_Creation_Midgard ;
+    owl:sameAs ns1:Vili .
+
+ns1:Volva a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:aliases "прорицательница, колдунья"@ru ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:description "Прорицательница, колдунья. Завершает прорицание: «пора ей исчезнуть» — ей, вёльве, которая говорит прорицание."@ru,
+        "Прорицательница, колдунья. Колдовала тайно однажды, когда князь асов в глаза посмотрел ей. Один дал ей ожерелья и кольца взамен получил с волшбой прорицанья; сквозь все миры взор её проникал."@ru,
+        "Прорицательница, колдунья. От её лица ведётся повествование в «Прорицании вёльвы». Она вещает, выполняя просьбу Одина."@ru ;
+    ns1:gender "женский"@ru ;
+    ns1:name "Вёльва"@ru ;
+    ns1:origin "великанского рода"@ru,
+        "великанского рода (породили её великаны)"@ru ;
+    ns1:participatesIn ns1:Event_Nidhogg_Flight,
+        ns1:Event_Volva_Divination ;
+    ns1:relatedTo ns1:Odin ;
+    owl:sameAs ns1:Volva .
+
+ns1:Wind_House a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Location,
+        ns1:MythologicalEntity,
+        ns1:Place,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:description "Небо. Там живут сыновья братьев обоих (Бальдра и Хёда?) после гибели мира."@ru ;
+    ns1:geographicalDescription "небесная область"@ru ;
+    ns1:locatedIn ns1:Asgard ;
+    ns1:locationType "небо"@ru ;
+    ns1:name "Дом ветров"@ru ;
+    owl:sameAs ns1:Wind_House .
+
+ns1:Ymir a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:abilities "его тело послужило материалом для создания мира"@ru ;
+    ns1:aliases "Бримир, Блаин"@ru ;
+    ns1:appearance "огромный великан"@ru ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:creatureType "великан, первосущество"@ru ;
+    ns1:description "Древнейший из великанов, первосущество. Из его тела был создан мир. Отождествляется с Бримиром и, возможно, Блаином."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:name "Имир"@ru ;
+    ns1:origin "рождён до века"@ru ;
+    ns1:relatedTo ns1:Odin ;
+    owl:sameAs ns1:Ymir .
+
+xsd:gYear owl:sameAs xsd:gYear .
+
+xsd:language a rdfs:Datatype ;
+    owl:sameAs xsd:language .
+
+owl:FunctionalProperty owl:sameAs owl:FunctionalProperty .
+
+owl:Ontology owl:sameAs owl:Ontology .
+
+ns1:Baldr_Hod_sons a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Group,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:description "Братьев обоих (Бальдра и Хёда?) сыновья живут в доме ветров (небе) после гибели мира."@ru ;
+    ns1:groupType "потомство богов"@ru ;
+    ns1:livesIn ns1:Wind_House ;
+    ns1:name "Сыновья Бальдра и Хёда"@ru ;
+    ns1:participatesIn ns1:Event_New_World ;
+    ns1:purpose "жизнь в новом мире"@ru ;
+    ns1:relatedTo ns1:Baldr,
+        ns1:Hod ;
+    owl:sameAs ns1:Baldr_Hod_sons .
+
+ns1:Event_Ases_Reunion a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Event,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:causes ns1:Event_Baldr_Return ;
+    ns1:description "Встречаются асы на Идавёлль-поле, о поясе мира могучем беседуют и вспоминают о славных событьях и рунах древних великого бога. Снова найтись должны на лугу в высокой траве тавлеи золотые, что им для игры служили когда-то."@ru ;
+    ns1:eventType "событие после гибели мира"@ru ;
+    ns1:name "Встреча асов на Идавёлль-поле"@ru ;
+    ns1:significance "возрождение мира и памяти богов"@ru ;
+    ns1:timePeriod "после Рагнарёка"@ru ;
+    owl:sameAs ns1:Event_Ases_Reunion .
+
+ns1:Event_DwarfsCreation a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Event,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:description "Боги совещались, кто должен создать племя карликов из крови Бримира и кости Блаина."@ru ;
+    ns1:eventType "космогоническое событие"@ru ;
+    ns1:name "Создание племени карликов"@ru ;
+    ns1:significance "создание племени карликов"@ru ;
+    ns1:timePeriod "начало времён"@ru ;
+    owl:sameAs ns1:Event_DwarfsCreation .
+
+ns1:Event_Gods_Council_Fortress a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Event,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:causes ns1:Event_Thor_Battle ;
+    ns1:description "Тогда сели боги на троны могущества и совещаться священные стали: кто небосвод сгубить покусился и Ода жену отдать великанам?"@ru ;
+    ns1:eventType "совещание богов"@ru ;
+    ns1:name "Совещание богов о небосводе и Фрейе"@ru ;
+    ns1:significance "выявление нарушителя клятв"@ru ;
+    ns1:timePeriod "после первой войны"@ru ;
+    owl:sameAs ns1:Event_Gods_Council_Fortress .
+
+ns1:Event_Thor_Battle a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Event,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:description "Разгневанный Тор один начал битву — не усидит он, узнав о подобном! Крепкие были попраны клятвы, тот договор, что досель соблюдался."@ru ;
+    ns1:eventType "битва"@ru ;
+    ns1:name "Битва Тора"@ru ;
+    ns1:significance "наказание за нарушение клятв"@ru ;
+    ns1:timePeriod "после совещания богов"@ru ;
+    owl:sameAs ns1:Event_Thor_Battle .
+
+ns1:Event_Volva_Divination a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Event,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:description "Один дал вёльве ожерелья и кольца, взамен получил с волшбой прорицанья; сквозь все миры взор её проникал. Она колдовала тайно однажды, когда князь асов в глаза посмотрел ей."@ru ;
+    ns1:eventType "прорицание"@ru ;
+    ns1:name "Прорицание вёльвы"@ru ;
+    ns1:significance "получение Одином прорицания"@ru ;
+    ns1:timePeriod "до начала повествования"@ru ;
+    owl:sameAs ns1:Event_Volva_Divination .
+
+ns1:Event_Yggdrasil_Tremble a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Event,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:description "Трепещет Иггдрасиль, ясень высокий, гудит древний ствол, турс вырывается."@ru ;
+    ns1:eventType "эсхатологическое событие"@ru ;
+    ns1:name "Трепет Иггдрасиля"@ru ;
+    ns1:significance "освобождение Фенрира/турса"@ru ;
+    ns1:timePeriod "начало гибели богов"@ru ;
+    owl:sameAs ns1:Event_Yggdrasil_Tremble .
+
+ns1:Frey a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Deity,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:description "Убийца Бели. Суртом схватился. Бели — великан, которого убил Фрейр."@ru ;
+    ns1:domain "плодородие, мир"@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:memberOf ns1:Vanes ;
+    ns1:name "Фрейр"@ru ;
+    ns1:opposes ns1:Beli,
+        ns1:Surtr ;
+    ns1:origin "ван"@ru ;
+    owl:sameAs ns1:Frey .
+
+ns1:Frigg a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Deity,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:aliases "Хлин"@ru ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:description "Жена Одина, мать Бальдра. Взяла клятву со всех вещей, что они не будут вредить Бальдру (кроме побега омелы). Оплакала Бальдра, в Фенсалир сидя, — Вальгаллы скорбь."@ru,
+        "Жена Одина, мать Бальдра. Хлин — одно из её имён. Новое горе Хлин — смерть Одина, старое горе — смерть Бальдра. Радость Фригг — Один."@ru ;
+    ns1:domain "брак, материнство"@ru ;
+    ns1:gender "женский"@ru ;
+    ns1:livesIn ns1:Fensalir ;
+    ns1:memberOf ns1:Ases ;
+    ns1:name "Фригг"@ru ;
+    ns1:origin "жена Одина"@ru ;
+    ns1:parentOf ns1:Baldr ;
+    ns1:participatesIn ns1:Event_Baldr_Death ;
+    ns1:spouseOf ns1:Odin ;
+    owl:sameAs ns1:Frigg .
+
+ns1:Gimle a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Location,
+        ns1:MythologicalEntity,
+        ns1:Place,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:description "Место, где стоит чертог, солнца чудесней, сияя золотом. Там будут жить дружины верные, вечное счастье там суждено им."@ru ;
+    ns1:geographicalDescription "место нового мира, сияющее золотом"@ru ;
+    ns1:locatedIn ns1:Asgard ;
+    ns1:locationType "чертог"@ru ;
+    ns1:name "Гимле"@ru ;
+    owl:sameAs ns1:Gimle .
+
+ns1:Gnipahellir a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Location,
+        ns1:MythologicalEntity,
+        ns1:Place,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:description "Место, у которого лает Гарм."@ru,
+        "Место, у которого лает Гарм. Привязь не выдержит — вырвется Жадный."@ru ;
+    ns1:geographicalDescription "пещера/скала, место обитания Гарма"@ru ;
+    ns1:locatedIn ns1:Helheim ;
+    ns1:locationType "пещера"@ru ;
+    ns1:name "Гнипахеллир"@ru ;
+    owl:sameAs ns1:Gnipahellir .
+
+ns1:Heimdall a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Deity,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:description "Страж богов, «светлейший из асов». Родился от девяти матерей. Перед гибелью богов затрубит в свой рог."@ru,
+        "Страж богов. Его слух спрятан под древом, до неба встающим. Возможно, речь идёт о роге, в который он затрубит перед началом гибели богов; по другой версии, он заложил свой слух, как Один — свой глаз."@ru,
+        "Страж богов. Трубит в рог Гьяллархорн, возвещая конец."@ru ;
+    ns1:domain "стража, бдение"@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:memberOf ns1:Ases ;
+    ns1:name "Хеймдалль"@ru ;
+    ns1:origin "рождён от девяти матерей"@ru ;
+    ns1:owns ns1:Gjallarhorn ;
+    ns1:participatesIn ns1:Event_Heimdall_Trumpet ;
+    ns1:powers "необычайно острые зрение и слух, не нуждается во сне"@ru ;
+    ns1:relatedTo ns1:Odin,
+        ns1:People ;
+    ns1:symbols "рог Гьяллархорн"@ru ;
+    owl:sameAs ns1:Heimdall .
+
+ns1:Hrolf_Kraki_Saga a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Myth,
+        owl:Thing ;
+    ns1:narrative "Героическое сказание о Хрольве Краки, легендарном датском конунге, и его окружении. В нём представлены подвиги правителя и его воинов."@ru ;
+    ns1:theme "героизм; воинская доблесть; королевская власть"@ru ;
+    owl:sameAs ns1:Hrolf_Kraki_Saga .
+
+ns1:Hveralund a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Location,
+        ns1:MythologicalEntity,
+        ns1:Place,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:description "«Роща горячих источников». Место наказания Локи."@ru ;
+    ns1:locatedIn ns1:Midgard ;
+    ns1:locationType "роща"@ru ;
+    ns1:name "Хвералунд"@ru ;
+    owl:sameAs ns1:Hveralund .
+
+ns1:Mimir a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Deity,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:description "Мудрец, брат Бестлы, матери Одина. В его источнике сокрыт глаз Одина (залог Владыки). Каждое утро Мимир пьёт мёд с залога Владыки."@ru,
+        "Мудрец. В «Саге об Инглингах» асы послали Мимира заложником к ванам, те отрубили ему голову и послали назад асам, а Один сохранил её при помощи колдовства; она открывала ему тайны. «Дети Мимира» — великаны или реки и ручьи (?)."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:name "Мимир"@ru ;
+    ns1:origin "брат Бестлы"@ru ;
+    ns1:participatesIn ns1:Event_Heimdall_Trumpet ;
+    ns1:relatedTo ns1:Mimirs_children,
+        ns1:Odin ;
+    owl:sameAs ns1:Mimir .
+
+ns1:Muspelheim a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:MythologicalEntity,
+        ns1:Place,
+        ns1:World,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:characteristics "откуда плывёт ладья Муспелля"@ru,
+        "связан с огнём и силами Муспеля; в космогонических и эсхатологических сюжетах играет важную роль"@ru ;
+    ns1:cosmologicalRole "мир огня"@ru ;
+    ns1:description "Огненный мир, связанный с Муспелем и огненными силами."@ru,
+        "Огненный мир, связанный с Муспеллем и огненными силами."@ru ;
+    ns1:name "Муспельхейм"@ru ;
+    owl:sameAs ns1:Muspelheim .
+
+ns1:Sigurd_and_Fafnir a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Myth,
+        owl:Thing ;
+    ns1:narrative "Сказание о Сигурде, который вступает в противостояние с драконом Фафниром и побеждает его. Этот эпизод относится к героическому циклу о Сигурде."@ru ;
+    ns1:theme "героизм; победа над чудовищем; получение сокровища"@ru ;
+    owl:sameAs ns1:Sigurd_and_Fafnir .
+
+ns1:Vali a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Deity,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:childOf ns1:Odin ;
+    ns1:description "Брат Бальдра, сын Одина и Ринд. Народился вскоре после смерти Бальдра; ночь проживя, начал сражаться. Ладоней не мыл, волос не чесал, пока не убил Бальдра убийцу. Сплёл страшные узы, крепкие узы связал из кишок."@ru ;
+    ns1:domain "мщение"@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:memberOf ns1:Ases ;
+    ns1:name "Вали"@ru ;
+    ns1:origin "сын Одина и Ринд"@ru ;
+    ns1:participatesIn ns1:Event_Loki_Punishment,
+        ns1:Event_Vali_Revenge ;
+    ns1:relatedTo ns1:Baldr ;
+    owl:sameAs ns1:Vali .
+
+ns1:Vanes a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Group,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:description "Группа богов плодородия (Ньёрд, Фрейр, Фрейя). Послали асам Гулльвейг. В битве врагов побеждали."@ru ;
+    ns1:groupType "божественная группа"@ru ;
+    ns1:name "Ваны"@ru ;
+    ns1:opposes ns1:Ases ;
+    ns1:purpose "плодородие"@ru ;
+    owl:sameAs ns1:Vanes .
+
+ns1:Vidar a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Deity,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:childOf ns1:Odin ;
+    ns1:description "Сын Отца Побед (Одина). Приходит для боя со зверем трупным (Фенриром); меч вонзает, мстя за отца, — в сердце разит он Хведрунга сына (Фенрира)."@ru ;
+    ns1:domain "мщение"@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:memberOf ns1:Ases ;
+    ns1:name "Видар"@ru ;
+    ns1:opposes ns1:Fenrir ;
+    ns1:origin "сын Одина"@ru ;
+    ns1:participatesIn ns1:Event_Odin_Death ;
+    owl:sameAs ns1:Vidar .
+
+ns1:abilities a owl:DatatypeProperty ;
+    rdfs:label "способности существа"@ru ;
+    rdfs:domain _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    rdfs:range rdf:langString ;
+    rdfs:subPropertyOf ns1:abilities ;
+    owl:equivalentProperty ns1:abilities ;
+    owl:sameAs ns1:abilities .
+
+ns1:aliases a owl:DatatypeProperty ;
+    rdfs:label "альтернативное имя"@ru ;
+    rdfs:domain _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    rdfs:range rdf:langString ;
+    rdfs:subPropertyOf ns1:aliases ;
+    owl:equivalentProperty ns1:aliases ;
+    owl:sameAs ns1:aliases .
+
+ns1:appearance a owl:DatatypeProperty ;
+    rdfs:label "внешний вид"@ru ;
+    rdfs:domain _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    rdfs:range rdf:langString ;
+    rdfs:subPropertyOf ns1:appearance ;
+    owl:equivalentProperty ns1:appearance ;
+    owl:sameAs ns1:appearance .
+
+ns1:appearsIn a owl:ObjectProperty ;
+    rdfs:label "появляется в мифе"@ru ;
+    rdfs:domain _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    rdfs:range _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Myth,
+        owl:Thing ;
+    rdfs:subPropertyOf ns1:appearsIn ;
+    owl:equivalentProperty ns1:appearsIn ;
+    owl:sameAs ns1:appearsIn .
+
+ns1:artifactType a owl:DatatypeProperty ;
+    rdfs:label "тип артефакта"@ru ;
+    rdfs:domain _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Artifact,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    rdfs:range rdf:langString ;
+    rdfs:subPropertyOf ns1:artifactType ;
+    owl:equivalentProperty ns1:artifactType ;
+    owl:sameAs ns1:artifactType .
+
+ns1:author a owl:DatatypeProperty ;
+    rdfs:label "автор источника"@ru ;
+    rdfs:domain _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Source,
+        owl:Thing ;
+    rdfs:range rdf:langString ;
+    rdfs:subPropertyOf ns1:author ;
+    owl:equivalentProperty ns1:author ;
+    owl:sameAs ns1:author .
+
+ns1:causes a owl:AsymmetricProperty,
+        owl:IrreflexiveProperty,
+        owl:ObjectProperty ;
+    rdfs:label "вызывает"@ru ;
+    rdfs:domain _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Event,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    rdfs:range _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Event,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    rdfs:subPropertyOf ns1:causes ;
+    owl:equivalentProperty ns1:causes ;
+    owl:sameAs ns1:causes .
+
+ns1:characteristics a owl:DatatypeProperty ;
+    rdfs:label "характеристики мира"@ru ;
+    rdfs:domain _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:MythologicalEntity,
+        ns1:Place,
+        ns1:World,
+        owl:Thing ;
+    rdfs:range rdf:langString ;
+    rdfs:subPropertyOf ns1:characteristics ;
+    owl:equivalentProperty ns1:characteristics ;
+    owl:sameAs ns1:characteristics .
+
+ns1:childOf a owl:ObjectProperty ;
+    rdfs:label "является ребёнком"@ru ;
+    rdfs:domain _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    rdfs:range _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    rdfs:subPropertyOf ns1:childOf ;
+    owl:equivalentProperty ns1:childOf ;
+    owl:inverseOf ns1:parentOf ;
+    owl:sameAs ns1:childOf .
+
+ns1:cosmologicalRole a owl:DatatypeProperty ;
+    rdfs:label "космологическая роль"@ru ;
+    rdfs:domain _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:MythologicalEntity,
+        ns1:Place,
+        ns1:World,
+        owl:Thing ;
+    rdfs:range rdf:langString ;
+    rdfs:subPropertyOf ns1:cosmologicalRole ;
+    owl:equivalentProperty ns1:cosmologicalRole ;
+    owl:sameAs ns1:cosmologicalRole .
+
+ns1:creatureType a owl:DatatypeProperty ;
+    rdfs:label "тип существа"@ru ;
+    rdfs:domain _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    rdfs:range rdf:langString ;
+    rdfs:subPropertyOf ns1:creatureType ;
+    owl:equivalentProperty ns1:creatureType ;
+    owl:sameAs ns1:creatureType .
+
+ns1:describes a owl:ObjectProperty ;
+    rdfs:label "описывает"@ru ;
+    rdfs:domain _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Source,
+        owl:Thing ;
+    rdfs:range _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Myth,
+        owl:Thing ;
+    rdfs:subPropertyOf ns1:describes ;
+    owl:equivalentProperty ns1:describes ;
+    owl:sameAs ns1:describes .
+
+ns1:description a owl:DatatypeProperty ;
+    rdfs:label "описание"@ru ;
+    rdfs:domain _:n6c8554745d454b1e888020a972491eb6b5,
+        owl:Thing ;
+    rdfs:range rdf:langString ;
+    rdfs:subPropertyOf ns1:description ;
+    owl:equivalentProperty ns1:description ;
+    owl:sameAs ns1:description .
+
+ns1:domain a owl:DatatypeProperty ;
+    rdfs:label "область влияния"@ru ;
+    rdfs:domain _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Deity,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    rdfs:range rdf:langString ;
+    rdfs:subPropertyOf ns1:domain ;
+    owl:equivalentProperty ns1:domain ;
+    owl:sameAs ns1:domain .
+
+ns1:epithet a owl:DatatypeProperty ;
+    rdfs:label "эпитет героя"@ru ;
+    rdfs:domain _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Hero,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    rdfs:range rdf:langString ;
+    rdfs:subPropertyOf ns1:epithet ;
+    owl:equivalentProperty ns1:epithet ;
+    owl:sameAs ns1:epithet .
+
+ns1:eventType a owl:DatatypeProperty ;
+    rdfs:label "тип события"@ru ;
+    rdfs:domain _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Event,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    rdfs:range rdf:langString ;
+    rdfs:subPropertyOf ns1:eventType ;
+    owl:equivalentProperty ns1:eventType ;
+    owl:sameAs ns1:eventType .
+
+ns1:gender a owl:DatatypeProperty ;
+    rdfs:label "пол персонажа"@ru ;
+    rdfs:domain _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    rdfs:range rdf:langString ;
+    rdfs:subPropertyOf ns1:gender ;
+    owl:equivalentProperty ns1:gender ;
+    owl:sameAs ns1:gender .
+
+ns1:geographicalDescription a owl:DatatypeProperty ;
+    rdfs:label "географическое описание"@ru ;
+    rdfs:domain _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Location,
+        ns1:MythologicalEntity,
+        ns1:Place,
+        owl:Thing ;
+    rdfs:range rdf:langString ;
+    rdfs:subPropertyOf ns1:geographicalDescription ;
+    owl:equivalentProperty ns1:geographicalDescription ;
+    owl:sameAs ns1:geographicalDescription .
+
+ns1:groupType a owl:DatatypeProperty ;
+    rdfs:label "тип группы"@ru ;
+    rdfs:domain _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Group,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    rdfs:range rdf:langString ;
+    rdfs:subPropertyOf ns1:groupType ;
+    owl:equivalentProperty ns1:groupType ;
+    owl:sameAs ns1:groupType .
+
+ns1:language a owl:DatatypeProperty ;
+    rdfs:label "язык источника"@ru ;
+    rdfs:domain _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Source,
+        owl:Thing ;
+    rdfs:range xsd:language ;
+    rdfs:subPropertyOf ns1:language ;
+    owl:equivalentProperty ns1:language ;
+    owl:sameAs ns1:language .
+
+ns1:livesIn a owl:ObjectProperty ;
+    rdfs:label "проживает в"@ru ;
+    rdfs:domain _:n6c8554745d454b1e888020a972491eb6b9,
+        owl:Thing ;
+    rdfs:range _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:MythologicalEntity,
+        ns1:Place,
+        owl:Thing ;
+    rdfs:subPropertyOf ns1:livesIn ;
+    owl:equivalentProperty ns1:livesIn ;
+    owl:sameAs ns1:livesIn .
+
+ns1:locatedIn a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "расположена в мире"@ru ;
+    rdfs:domain _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Location,
+        ns1:MythologicalEntity,
+        ns1:Place,
+        owl:Thing ;
+    rdfs:range _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:MythologicalEntity,
+        ns1:Place,
+        ns1:World,
+        owl:Thing ;
+    rdfs:subPropertyOf ns1:locatedIn ;
+    owl:equivalentProperty ns1:locatedIn ;
+    owl:sameAs ns1:locatedIn .
+
+ns1:locationType a owl:DatatypeProperty ;
+    rdfs:label "тип локации"@ru ;
+    rdfs:domain _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Location,
+        ns1:MythologicalEntity,
+        ns1:Place,
+        owl:Thing ;
+    rdfs:range rdf:langString ;
+    rdfs:subPropertyOf ns1:locationType ;
+    owl:equivalentProperty ns1:locationType ;
+    owl:sameAs ns1:locationType .
+
+ns1:material a owl:DatatypeProperty ;
+    rdfs:label "материал артефакта"@ru ;
+    rdfs:domain _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Artifact,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    rdfs:range rdf:langString ;
+    rdfs:subPropertyOf ns1:material ;
+    owl:equivalentProperty ns1:material ;
+    owl:sameAs ns1:material .
+
+ns1:memberOf a owl:ObjectProperty ;
+    rdfs:label "входит в группу"@ru ;
+    rdfs:domain _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    rdfs:range _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Group,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    rdfs:subPropertyOf ns1:memberOf ;
+    owl:equivalentProperty ns1:memberOf ;
+    owl:sameAs ns1:memberOf .
+
+ns1:name a owl:DatatypeProperty ;
+    rdfs:label "имя или название"@ru ;
+    rdfs:domain _:n6c8554745d454b1e888020a972491eb6b1,
+        owl:Thing ;
+    rdfs:range rdf:langString ;
+    rdfs:subPropertyOf ns1:name ;
+    owl:equivalentProperty ns1:name ;
+    owl:sameAs ns1:name .
+
+ns1:narrative a owl:DatatypeProperty ;
+    rdfs:label "повествование мифа"@ru ;
+    rdfs:domain _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Myth,
+        owl:Thing ;
+    rdfs:range rdf:langString ;
+    rdfs:subPropertyOf ns1:narrative ;
+    owl:equivalentProperty ns1:narrative ;
+    owl:sameAs ns1:narrative .
+
+ns1:notableDeeds a owl:DatatypeProperty ;
+    rdfs:label "известные деяния"@ru ;
+    rdfs:domain _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Hero,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    rdfs:range rdf:langString ;
+    rdfs:subPropertyOf ns1:notableDeeds ;
+    owl:equivalentProperty ns1:notableDeeds ;
+    owl:sameAs ns1:notableDeeds .
+
+ns1:opposes a owl:IrreflexiveProperty,
+        owl:ObjectProperty,
+        owl:SymmetricProperty ;
+    rdfs:label "противостоит"@ru ;
+    rdfs:domain _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    rdfs:range _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    rdfs:subPropertyOf ns1:opposes ;
+    owl:equivalentProperty ns1:opposes ;
+    owl:sameAs ns1:opposes .
+
+ns1:origin a owl:DatatypeProperty ;
+    rdfs:label "происхождение персонажа"@ru ;
+    rdfs:domain _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    rdfs:range rdf:langString ;
+    rdfs:subPropertyOf ns1:origin ;
+    owl:equivalentProperty ns1:origin ;
+    owl:sameAs ns1:origin .
+
+ns1:owns a owl:ObjectProperty ;
+    rdfs:label "владеет"@ru ;
+    rdfs:domain _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    rdfs:range _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Artifact,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    rdfs:subPropertyOf ns1:owns ;
+    owl:equivalentProperty ns1:owns ;
+    owl:sameAs ns1:owns .
+
+ns1:participatesIn a owl:ObjectProperty ;
+    rdfs:label "участвует в событии"@ru ;
+    rdfs:domain _:n6c8554745d454b1e888020a972491eb6b12,
+        owl:Thing ;
+    rdfs:range _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Event,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    rdfs:subPropertyOf ns1:participatesIn ;
+    owl:equivalentProperty ns1:participatesIn ;
+    owl:sameAs ns1:participatesIn .
+
+ns1:powers a owl:DatatypeProperty ;
+    rdfs:label "способность или сила"@ru ;
+    rdfs:domain _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Deity,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    rdfs:range rdf:langString ;
+    rdfs:subPropertyOf ns1:powers ;
+    owl:equivalentProperty ns1:powers ;
+    owl:sameAs ns1:powers .
+
+ns1:properties a owl:DatatypeProperty ;
+    rdfs:label "свойства артефакта"@ru ;
+    rdfs:domain _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Artifact,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    rdfs:range rdf:langString ;
+    rdfs:subPropertyOf ns1:properties ;
+    owl:equivalentProperty ns1:properties ;
+    owl:sameAs ns1:properties .
+
+ns1:publicationDate a owl:DatatypeProperty ;
+    rdfs:label "год публикации"@ru ;
+    rdfs:domain _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Source,
+        owl:Thing ;
+    rdfs:range xsd:gYear ;
+    rdfs:subPropertyOf ns1:publicationDate ;
+    owl:equivalentProperty ns1:publicationDate ;
+    owl:sameAs ns1:publicationDate .
+
+ns1:purpose a owl:DatatypeProperty ;
+    rdfs:label "назначение группы"@ru ;
+    rdfs:domain _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Group,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    rdfs:range rdf:langString ;
+    rdfs:subPropertyOf ns1:purpose ;
+    owl:equivalentProperty ns1:purpose ;
+    owl:sameAs ns1:purpose .
+
+ns1:relatedTo a owl:IrreflexiveProperty,
+        owl:ObjectProperty,
+        owl:SymmetricProperty ;
+    rdfs:label "связан с"@ru ;
+    rdfs:domain _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    rdfs:range _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    rdfs:subPropertyOf ns1:relatedTo ;
+    owl:equivalentProperty ns1:relatedTo ;
+    owl:sameAs ns1:relatedTo .
+
+ns1:rulesOver a owl:ObjectProperty ;
+    rdfs:label "управляет местом"@ru ;
+    rdfs:domain _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    rdfs:range _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:MythologicalEntity,
+        ns1:Place,
+        owl:Thing ;
+    rdfs:subPropertyOf ns1:rulesOver ;
+    owl:equivalentProperty ns1:rulesOver ;
+    owl:sameAs ns1:rulesOver .
+
+ns1:significance a owl:DatatypeProperty ;
+    rdfs:label "значимость события"@ru ;
+    rdfs:domain _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Event,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    rdfs:range rdf:langString ;
+    rdfs:subPropertyOf ns1:significance ;
+    owl:equivalentProperty ns1:significance ;
+    owl:sameAs ns1:significance .
+
+ns1:sourceType a owl:DatatypeProperty ;
+    rdfs:label "тип источника"@ru ;
+    rdfs:domain _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Source,
+        owl:Thing ;
+    rdfs:range rdf:langString ;
+    rdfs:subPropertyOf ns1:sourceType ;
+    owl:equivalentProperty ns1:sourceType ;
+    owl:sameAs ns1:sourceType .
+
+ns1:specialAbilities a owl:DatatypeProperty ;
+    rdfs:label "особые способности оружия"@ru ;
+    rdfs:domain _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Artifact,
+        ns1:MythologicalEntity,
+        ns1:Weapon,
+        owl:Thing ;
+    rdfs:range rdf:langString ;
+    rdfs:subPropertyOf ns1:specialAbilities ;
+    owl:equivalentProperty ns1:specialAbilities ;
+    owl:sameAs ns1:specialAbilities .
+
+ns1:spouseOf a owl:IrreflexiveProperty,
+        owl:ObjectProperty,
+        owl:SymmetricProperty ;
+    rdfs:label "супруг или супруга"@ru ;
+    rdfs:domain _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    rdfs:range _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    rdfs:subPropertyOf ns1:spouseOf ;
+    owl:equivalentProperty ns1:spouseOf ;
+    owl:sameAs ns1:spouseOf .
+
+ns1:symbols a owl:DatatypeProperty ;
+    rdfs:label "символ"@ru ;
+    rdfs:domain _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Deity,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    rdfs:range rdf:langString ;
+    rdfs:subPropertyOf ns1:symbols ;
+    owl:equivalentProperty ns1:symbols ;
+    owl:sameAs ns1:symbols .
+
+ns1:theme a owl:DatatypeProperty ;
+    rdfs:label "тема мифа"@ru ;
+    rdfs:domain _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Myth,
+        owl:Thing ;
+    rdfs:range rdf:langString ;
+    rdfs:subPropertyOf ns1:theme ;
+    owl:equivalentProperty ns1:theme ;
+    owl:sameAs ns1:theme .
+
+ns1:timePeriod a owl:DatatypeProperty ;
+    rdfs:label "временной период"@ru ;
+    rdfs:domain _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Event,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    rdfs:range rdf:langString ;
+    rdfs:subPropertyOf ns1:timePeriod ;
+    owl:equivalentProperty ns1:timePeriod ;
+    owl:sameAs ns1:timePeriod .
+
+ns1:uses a owl:ObjectProperty ;
+    rdfs:label "использует"@ru ;
+    rdfs:domain _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    rdfs:range _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Artifact,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    rdfs:subPropertyOf ns1:uses ;
+    owl:equivalentProperty ns1:uses ;
+    owl:sameAs ns1:uses .
+
+ns1:weaponType a owl:DatatypeProperty ;
+    rdfs:label "тип оружия"@ru ;
+    rdfs:domain _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Artifact,
+        ns1:MythologicalEntity,
+        ns1:Weapon,
+        owl:Thing ;
+    rdfs:range rdf:langString ;
+    rdfs:subPropertyOf ns1:weaponType ;
+    owl:equivalentProperty ns1:weaponType ;
+    owl:sameAs ns1:weaponType .
+
+owl:AsymmetricProperty owl:sameAs owl:AsymmetricProperty .
+
+owl:Nothing a owl:Class ;
+    rdfs:subClassOf _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Artifact,
+        ns1:Character,
+        ns1:Creature,
+        ns1:Deity,
+        ns1:Event,
+        ns1:Group,
+        ns1:Hero,
+        ns1:Location,
+        ns1:Myth,
+        ns1:MythologicalEntity,
+        ns1:Place,
+        ns1:Source,
+        ns1:Weapon,
+        ns1:World,
+        owl:Nothing,
+        owl:Thing ;
+    owl:equivalentClass owl:Nothing ;
+    owl:sameAs owl:Nothing .
+
+ns1:Bor a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Deity,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:description "Отец Одина, Вили и Ве. Один из первых богов."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:memberOf ns1:Ases ;
+    ns1:name "Бор"@ru ;
+    ns1:parentOf ns1:Odin,
+        ns1:Ve,
+        ns1:Vili ;
+    owl:sameAs ns1:Bor .
+
+ns1:Event_Creation_Midgard a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Event,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:description "Сыны Бора (Один, Вили, Ве) создали великолепный Мидгард, подняли землю, после чего солнце с юга осветило камни и на земле выросли зелёные травы."@ru ;
+    ns1:eventType "космогоническое событие"@ru ;
+    ns1:name "Создание Мидгарда"@ru ;
+    ns1:significance "создание обитаемого мира людей"@ru ;
+    ns1:timePeriod "начало времён"@ru ;
+    owl:sameAs ns1:Event_Creation_Midgard .
+
+ns1:Event_Fenrir_Birth a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Event,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:causes ns1:Event_Garm_Bark ;
+    ns1:description "Сидела старуха в Железном Лесу и породила там Фенрира род. Из этого рода станет один мерзостный тролль — похититель солнца."@ru ;
+    ns1:eventType "космогоническое/эсхатологическое событие"@ru ;
+    ns1:name "Порождение рода Фенрира"@ru ;
+    ns1:significance "появление чудовищ, ведущих к гибели богов"@ru ;
+    ns1:timePeriod "до гибели богов"@ru ;
+    owl:sameAs ns1:Event_Fenrir_Birth .
+
+ns1:Event_Garm_Bark a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Event,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:description "Гарм лает громко у Гнипахеллира; привязь не выдержит — вырвется Жадный."@ru ;
+    ns1:eventType "предзнаменование"@ru ;
+    ns1:name "Лай Гарма"@ru ;
+    ns1:significance "освобождение Фенрира"@ru ;
+    ns1:timePeriod "перед гибелью богов"@ru ;
+    owl:sameAs ns1:Event_Garm_Bark .
+
+ns1:Event_Gullinkambi_Crow a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Event,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:causes ns1:Event_Heimdall_Trumpet ;
+    ns1:description "Запел над асами Гуллинкамби, будит героев Отца Дружин; другой под землёй первым вторит петух чёрно-красный у Хель чертога."@ru ;
+    ns1:eventType "предзнаменование"@ru ;
+    ns1:name "Пение петухов"@ru ;
+    ns1:significance "сигнал начала Рагнарёка"@ru ;
+    ns1:timePeriod "перед гибелью богов"@ru ;
+    owl:sameAs ns1:Event_Gullinkambi_Crow .
+
+ns1:Event_Nidhogg_Flight a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Event,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:description "Прилетает чёрный дракон, сверкающий змей с Тёмных Вершин; Нидхёгг несёт, над полем летя, под крыльями трупы. Пора вёльве исчезнуть."@ru ;
+    ns1:eventType "финальное событие"@ru ;
+    ns1:name "Полёт Нидхёгга"@ru ;
+    ns1:significance "завершение прорицания, исчезновение вёльвы"@ru ;
+    ns1:timePeriod "конец прорицания"@ru ;
+    owl:sameAs ns1:Event_Nidhogg_Flight .
+
+ns1:Event_Norns_Emerge a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Event,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:description "Мудрые девы возникли оттуда — три из ключа под древом высоким. Урд — имя первой, вторая — Верданди, Скульд — имя третьей. Резали руны, судили судьбы, выбирали жизнь детям людей, жребий готовят."@ru ;
+    ns1:eventType "космогоническое событие"@ru ;
+    ns1:name "Появление норн"@ru ;
+    ns1:significance "установление судеб"@ru ;
+    ns1:timePeriod "начало времён"@ru ;
+    owl:sameAs ns1:Event_Norns_Emerge .
+
+ns1:Event_Thor_Death a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Event,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:causes ns1:Event_World_Burning ;
+    ns1:description "Хлодюн потомок (Тор) со змеем идёт биться; в гневе разит Мидгарда страж; все люди должны с жизнью расстаться. На девять шагов отступает сын Фьёргюн, змеем сражённый, — достоин он славы."@ru ;
+    ns1:eventType "смерть бога"@ru ;
+    ns1:name "Гибель Тора"@ru ;
+    ns1:significance "гибель Тора и Ёрмунганда"@ru ;
+    ns1:timePeriod "Рагнарёк"@ru ;
+    owl:sameAs ns1:Event_Thor_Death .
+
+ns1:Event_Vali_Revenge a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Event,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:description "У Бальдра вскоре брат народился — Вали, сын Одина и Ринд. Ночь проживя, он начал сражаться. Ладоней не мыл, волос не чесал, пока не убил Бальдра убийцу. Сплёл страшные узы, крепкие узы связал из кишок."@ru ;
+    ns1:eventType "месть"@ru ;
+    ns1:name "Месть Вали"@ru ;
+    ns1:significance "отмщение за Бальдра"@ru ;
+    ns1:timePeriod "вскоре после смерти Бальдра"@ru ;
+    owl:sameAs ns1:Event_Vali_Revenge .
+
+ns1:Event_World_Burning a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Event,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:causes ns1:Event_World_Rebirth ;
+    ns1:description "Солнце померкло, земля тонет в море, срываются с неба светлые звёзды, пламя бушует питателя жизни (огня), жар нестерпимый до неба доходит."@ru ;
+    ns1:eventType "эсхатологическое событие"@ru ;
+    ns1:name "Сожжение мира"@ru ;
+    ns1:significance "уничтожение мира огнём"@ru ;
+    ns1:timePeriod "Рагнарёк"@ru ;
+    owl:sameAs ns1:Event_World_Burning .
+
+ns1:Hod a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Deity,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:childOf ns1:Odin ;
+    ns1:description "Слепой бог, брат Бальдра. Бросил омелу — оружие губительное — в Бальдра по наущению Локи; Локи направил руку Хёда. Убийца Бальдра."@ru,
+        "Слепой бог, брат Бальдра. После гибели мира Бальдр будет жить с Хёдом у Хрофта в чертогах."@ru ;
+    ns1:domain "слепота, мрак"@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:livesIn ns1:Gimle ;
+    ns1:memberOf ns1:Ases ;
+    ns1:name "Хёд"@ru ;
+    ns1:origin "сын Одина"@ru ;
+    ns1:participatesIn ns1:Event_Baldr_Death,
+        ns1:Event_Baldr_Return,
+        ns1:Event_Vali_Revenge ;
+    ns1:relatedTo ns1:Baldr,
+        ns1:Baldr_Hod_sons ;
+    owl:sameAs ns1:Hod .
+
+ns1:Ironwood a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Location,
+        ns1:MythologicalEntity,
+        ns1:Place,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:description "Жилище ведьм. Там сидела старуха и породила Фенрира род."@ru ;
+    ns1:geographicalDescription "лес, жилище ведьм"@ru ;
+    ns1:locatedIn ns1:Jotunheim ;
+    ns1:locationType "лес"@ru ;
+    ns1:name "Железный Лес"@ru ;
+    owl:sameAs ns1:Ironwood .
+
+ns1:Jormungandr a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:childOf ns1:Loki ;
+    ns1:creatureType "мировой змей"@ru ;
+    ns1:description "Мировой змей. «Пояс мира могучий», о котором беседуют асы на Идавёлль-поле."@ru,
+        "Мировой змей. Гневно поворотился; бьёт о волны. Сражён Тором; сам поражает Тора."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:name "Ёрмунганд"@ru ;
+    ns1:opposes ns1:Thor ;
+    ns1:origin "порождение Локи"@ru ;
+    ns1:participatesIn ns1:Event_Ragnarok_Battle,
+        ns1:Event_Thor_Death ;
+    ns1:relatedTo ns1:Ases ;
+    owl:sameAs ns1:Jormungandr .
+
+ns1:Jotunheim a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:MythologicalEntity,
+        ns1:Place,
+        ns1:World,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:characteristics "гудит при начале Рагнарёка"@ru,
+        "находится за пределами Мидгарда"@ru ;
+    ns1:cosmologicalRole "мир великанов"@ru ;
+    ns1:description "Жилище или страна великанов (ётунов)."@ru,
+        "Жилище или страна великанов. Гудит при гибели богов."@ru ;
+    ns1:name "Ётунхейм"@ru ;
+    owl:sameAs ns1:Jotunheim .
+
+ns1:Midgard a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:MythologicalEntity,
+        ns1:Place,
+        ns1:World,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:characteristics "создан сынами Бора"@ru,
+        "создан сынами Бора; ограждён от внешних сил"@ru ;
+    ns1:cosmologicalRole "срединный мир, обитель людей"@ru ;
+    ns1:description "Мир, обитаемый людьми."@ru,
+        "Мир, обитаемый людьми. Буквально — «средняя ограда, среднее огороженное пространство»."@ru ;
+    ns1:name "Мидгард"@ru ;
+    owl:sameAs ns1:Midgard .
+
+ns1:Norns a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Group,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:description "Три мудрые девы, богини судьбы: Урд, Верданди, Скульд. Возникли у ключа под древом высоким. Резали руны, судили судьбы, выбирали жизнь детям людей, готовили жребий."@ru ;
+    ns1:groupType "богини судьбы"@ru ;
+    ns1:name "Норны"@ru ;
+    ns1:purpose "определение судеб"@ru ;
+    owl:sameAs ns1:Norns .
+
+ns1:Thor a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Deity,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:childOf ns1:Fjorgyn,
+        ns1:Odin ;
+    ns1:description "Бог грома. Разгневанный, один начал битву, узнав о том, что небосвод покусились сгубить и Ода жену хотели отдать великанам. Крепкие были попраны клятвы."@ru,
+        "Сын Одина, сын Фьёргюн (Хлодюн), Страж Мидгарда, Хлодюн потомок. Со змеем (Ёрмунгандом) идёт биться; в гневе разит; все люди должны с жизнью расстаться. На девять шагов отступает, змеем сражённый, — достоин он славы."@ru ;
+    ns1:domain "гром, битва, защита"@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:memberOf ns1:Ases ;
+    ns1:name "Тор"@ru ;
+    ns1:opposes ns1:Jormungandr ;
+    ns1:origin "сын Одина"@ru,
+        "сын Одина и Фьёргюн (Хлодюн)"@ru ;
+    ns1:participatesIn ns1:Event_Thor_Battle,
+        ns1:Event_Thor_Death ;
+    ns1:rulesOver ns1:Midgard ;
+    owl:sameAs ns1:Thor .
+
+ns1:parentOf a owl:AsymmetricProperty,
+        owl:IrreflexiveProperty,
+        owl:ObjectProperty ;
+    rdfs:label "является родителем"@ru ;
+    rdfs:domain _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    rdfs:range _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    rdfs:subPropertyOf ns1:parentOf ;
+    owl:equivalentProperty ns1:parentOf ;
+    owl:sameAs ns1:parentOf .
+
+owl:SymmetricProperty owl:sameAs owl:SymmetricProperty .
+
+ns1:Event_Baldr_Death a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Event,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:causes ns1:Event_Loki_Punishment,
+        ns1:Event_Vali_Revenge ;
+    ns1:description "Бальдр, бог окровавленный, сын Одина, смерть свою принял. Стройный над полем стоял, возвышаясь, тонкий, прекрасный омелы побег. Стал тот побег оружием губительным, Хёд его бросил (по наущению Локи, который направил руку Хёда). Все боги оплакивали Бальдра; Фригг оплакала, в Фенсалир сидя."@ru ;
+    ns1:eventType "смерть бога"@ru ;
+    ns1:name "Смерть Бальдра"@ru ;
+    ns1:significance "гибель светлого бога, первая вестница Рагнарёка"@ru ;
+    ns1:timePeriod "до гибели богов"@ru ;
+    owl:sameAs ns1:Event_Baldr_Death .
+
+ns1:Event_Baldr_Return a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Event,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:causes ns1:Event_New_World ;
+    ns1:description "Заколосятся хлеба без посева, зло станет благом, Бальдр вернётся, жить будет с Хёдом у Хрофта в чертогах, в жилище богов."@ru ;
+    ns1:eventType "событие после гибели мира"@ru ;
+    ns1:name "Возвращение Бальдра"@ru ;
+    ns1:significance "возвращение светлого бога, торжество мира и справедливости"@ru ;
+    ns1:timePeriod "после Рагнарёка"@ru ;
+    owl:sameAs ns1:Event_Baldr_Return .
+
+ns1:Event_First_War a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Event,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:causes ns1:Event_Gods_Council_Fortress ;
+    ns1:description "Первая война в мире: Гулльвейг погибла, пронзённая копьями; жгло её пламя в чертоге Одина; трижды сожгли её, трижды рождённую, и всё же она доселе живёт. Один метнул копьё в войско — это тоже свершилось в дни первой войны. Рухнули стены крепости асов, ваны в битве врагов побеждали."@ru ;
+    ns1:eventType "война"@ru ;
+    ns1:name "Первая война в мире"@ru ;
+    ns1:significance "первая война в мире, между асами и ванами"@ru ;
+    ns1:timePeriod "дни первой войны"@ru ;
+    owl:sameAs ns1:Event_First_War .
+
+ns1:Event_Loki_Punishment a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Event,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:description "Пленник под Хвералундом, обликом схожий с Локи зловещим. Там Сигюн сидит, о муже своём горько печалясь. Вали сплёл страшные узы, крепкие узы связал из кишок."@ru ;
+    ns1:eventType "наказание"@ru ;
+    ns1:name "Наказание Локи"@ru ;
+    ns1:significance "наказание виновника гибели Бальдра"@ru ;
+    ns1:timePeriod "после смерти Бальдра"@ru ;
+    owl:sameAs ns1:Event_Loki_Punishment .
+
+ns1:Event_New_World a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Event,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:causes ns1:Event_Nidhogg_Flight ;
+    ns1:description "Заколосятся хлеба без посева, зло станет благом. Чертог солнца чудесней стоит на Гимле, сияя золотом; там будут жить дружины верные, вечное счастье там суждено им. Нисходит тогда мира владыка, правящий всем властелин могучий."@ru ;
+    ns1:eventType "космогоническое событие"@ru ;
+    ns1:name "Новый мир"@ru ;
+    ns1:significance "второе рождение мира, торжество мира и справедливости"@ru ;
+    ns1:timePeriod "после Рагнарёка"@ru ;
+    owl:sameAs ns1:Event_New_World .
+
+ns1:Event_Odin_Death a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Event,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:causes ns1:Event_World_Burning ;
+    ns1:description "Один вступил с Волком (Фенриром) в сражение. Настало для Хлин новое горе. Видар приходит для боя со зверем трупным, меч вонзает, мстя за отца, — в сердце разит он Хведрунга сына."@ru ;
+    ns1:eventType "смерть бога"@ru ;
+    ns1:name "Гибель Одина"@ru ;
+    ns1:significance "гибель верховного бога"@ru ;
+    ns1:timePeriod "Рагнарёк"@ru ;
+    owl:sameAs ns1:Event_Odin_Death .
+
+ns1:Giantesses a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Group,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:description "Могучие девы из Ётунхейма, явившиеся в золотой век. Неясно, кто они, но, видимо, это не три норны."@ru ;
+    ns1:groupType "группа великанш"@ru ;
+    ns1:name "Три великанши"@ru ;
+    ns1:opposes ns1:Ases ;
+    ns1:purpose "неизвестно (нарушение золотого века)"@ru ;
+    owl:sameAs ns1:Giantesses .
+
+ns1:Helheim a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:MythologicalEntity,
+        ns1:Place,
+        ns1:World,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:characteristics "связан с владычеством Хель"@ru,
+        "связан с владычеством Хель; термин и его соотношение с Хель в разных изложениях мифологии могут трактоваться по-разному"@ru ;
+    ns1:cosmologicalRole "мир или область умерших"@ru ;
+    ns1:description "Область, связанная с Хель и пребыванием умерших."@ru,
+        "Область, связанная с Хель и пребыванием умерших. В Хель идут люди при гибели богов."@ru ;
+    ns1:name "Хельхейм"@ru ;
+    owl:sameAs ns1:Helheim .
+
+ns1:Loki a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Deity,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:aliases "Хведрунг"@ru ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:description "Зловещий бог, обликом схожий с пленником под Хвералундом. Срезал побег омелы, подговорив слепого Хёда бросить его в Бальдра, и направил руку Хёда. Подвергнут наказанию: пленник под Хвералундом, связанный узами из кишок."@ru,
+        "Правит ладьёй Муспелля. Брат Бюлейста. Хведрунг — одно из его имён. Его сын — Фенрир (Трупный зверь)."@ru ;
+    ns1:domain "хитрость, обман"@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:livesIn ns1:Hveralund ;
+    ns1:memberOf ns1:Ases,
+        ns1:Giants ;
+    ns1:name "Локи"@ru ;
+    ns1:origin "ётун по происхождению"@ru ;
+    ns1:parentOf ns1:Fenrir,
+        ns1:Jormungandr ;
+    ns1:participatesIn ns1:Event_Baldr_Death,
+        ns1:Event_Loki_Punishment,
+        ns1:Event_Ragnarok_Battle ;
+    ns1:relatedTo ns1:Byleist ;
+    ns1:spouseOf ns1:Sigyn ;
+    owl:sameAs ns1:Loki .
+
+() owl:sameAs () .
+
+ns1:Baldr a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Deity,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:childOf ns1:Frigg,
+        ns1:Odin ;
+    ns1:description "Светлый бог, сын Одина и Фригг, брат Тора. Стройный, прекрасный; стоял над полем, возвышаясь. Принял смерть от омелы — оружия, брошенного Хёдом по наущению Локи. Все боги оплакивали его."@ru,
+        "Светлый бог, сын Одина и Фригг. Вернётся после гибели мира; жить будет с Хёдом у Хрофта в чертогах, в жилище богов."@ru ;
+    ns1:domain "свет, красота"@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:livesIn ns1:Gimle ;
+    ns1:memberOf ns1:Ases ;
+    ns1:name "Бальдр"@ru ;
+    ns1:origin "сын Одина и Фригг"@ru ;
+    ns1:participatesIn ns1:Event_Baldr_Death,
+        ns1:Event_Baldr_Return ;
+    ns1:relatedTo ns1:Baldr_Hod_sons,
+        ns1:Hod,
+        ns1:Vali ;
+    owl:sameAs ns1:Baldr .
+
+ns1:Event_GoldenAge a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Event,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:causes ns1:Event_DwarfsCreation ;
+    ns1:description "Асы встретились на Идавёлль-поле, строили капища, ковали сокровища, создали клещи и орудия. На лугу веселились, играли в тавлеи, всё у них было только из золота — пока не явились три великанши из Ётунхейма."@ru ;
+    ns1:eventType "эпоха/событие"@ru ;
+    ns1:name "Золотой век"@ru ;
+    ns1:significance "эпоха изобилия и невинности богов, закончившаяся с приходом великанш"@ru ;
+    ns1:timePeriod "после создания Мидгарда, до появления великанш"@ru ;
+    owl:sameAs ns1:Event_GoldenAge .
+
+ns1:Event_Heimdall_Trumpet a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Event,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:causes ns1:Event_Yggdrasil_Tremble ;
+    ns1:description "Игру завели Мимира дети, конец возвещён рогом Гьяллархорн; Хеймдалль трубит, поднял он рог, с черепом Мимира Один беседует."@ru ;
+    ns1:eventType "эсхатологическое событие"@ru ;
+    ns1:name "Хеймдалль трубит в Гьяллархорн"@ru ;
+    ns1:significance "возвещение конца"@ru ;
+    ns1:timePeriod "начало гибели богов"@ru ;
+    owl:sameAs ns1:Event_Heimdall_Trumpet .
+
+owl:IrreflexiveProperty owl:sameAs owl:IrreflexiveProperty .
+
+ns1:Event_First_Humans a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Event,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:description "Трое асов пришли к морю и увидели бессильных Аска и Эмблу, судьбы не имевших. Они не дышали, в них не было духа, румянца на лицах, тепла и голоса. Один дал дыханье, Хёнир — дух, Лодур — тепло и лицам румянец."@ru ;
+    ns1:eventType "космогоническое событие"@ru ;
+    ns1:name "Создание Аска и Эмблы"@ru ;
+    ns1:significance "создание первых людей"@ru ;
+    ns1:timePeriod "начало времён"@ru ;
+    owl:sameAs ns1:Event_First_Humans .
+
+ns1:Fenrir a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:abilities "проглотит солнце; вырвется из привязи перед гибелью богов"@ru ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:childOf ns1:Loki ;
+    ns1:creatureType "волк"@ru ;
+    ns1:description "Чудовищный волк, порождение Локи. «Жадный», «Трупный зверь». Привязь не выдержит — вырвется. Сын Хведрунга (Локи). Вступает в сражение с Одином; Видар мстит за отца, вонзая меч в сердце Фенрира."@ru,
+        "Чудовищный волк, порождение Локи. Проглотит солнце. Его когда-то связали боги; когда он вырвется, начнётся гибель богов. «Жадный», привязь не выдержит."@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:livesIn ns1:Gnipahellir ;
+    ns1:name "Фенрир"@ru ;
+    ns1:opposes ns1:Odin,
+        ns1:Vidar ;
+    ns1:origin "порождение Локи (Хведрунга)"@ru,
+        "порождение Локи, род Фенрира"@ru ;
+    ns1:participatesIn ns1:Event_Fenrir_Birth,
+        ns1:Event_Garm_Bark,
+        ns1:Event_Odin_Death,
+        ns1:Event_Ragnarok_Battle,
+        ns1:Event_Yggdrasil_Tremble ;
+    ns1:relatedTo ns1:Garm,
+        ns1:Old_woman,
+        ns1:Troll_SunStealer ;
+    owl:sameAs ns1:Fenrir .
+
+ns1:Valkyries a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Group,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:description "Девы Одина: Скульд, Скёгуль, Гунн, Хильд, Гёндуль, Гейрскёгуль и другие. Готовы спешить к племени готов; любо скакать им повсюду."@ru ;
+    ns1:groupType "девы Одина"@ru ;
+    ns1:name "Валькирии"@ru ;
+    ns1:purpose "служение Одину, выбор павших воинов"@ru ;
+    owl:sameAs ns1:Valkyries .
+
+ns1:Hero a owl:Class ;
+    rdfs:label "Герой"@ru ;
+    rdfs:subClassOf _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Hero,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    owl:equivalentClass ns1:Hero ;
+    owl:sameAs ns1:Hero .
+
+ns1:Asgard a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:MythologicalEntity,
+        ns1:Place,
+        ns1:World,
+        owl:Thing ;
+    ns1:characteristics "связан с Одином и другими асами; в мифологической традиции выступает местом пребывания богов"@ru ;
+    ns1:cosmologicalRole "мир богов-асов"@ru ;
+    ns1:description "Мир и обитель асов, богов небесного пантеона."@ru ;
+    ns1:name "Асгард"@ru ;
+    owl:sameAs ns1:Asgard .
+
+ns1:Giants a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Group,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:description "Великаны. На Окольнир стоял их дом — чертог, зовущийся Бримир."@ru,
+        "Великаны. Сыны великанов едут с Волком (Фенриром) в ладье Муспелля."@ru ;
+    ns1:groupType "великаны"@ru ;
+    ns1:name "Великаны"@ru ;
+    ns1:participatesIn ns1:Event_Ragnarok_Battle ;
+    ns1:purpose "противостояние богам"@ru ;
+    ns1:relatedTo ns1:Brimir_hall,
+        ns1:Okolnir ;
+    owl:sameAs ns1:Giants .
+
+ns1:Weapon a owl:Class ;
+    rdfs:label "Оружие"@ru ;
+    rdfs:subClassOf _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Artifact,
+        ns1:MythologicalEntity,
+        ns1:Weapon,
+        owl:Thing ;
+    owl:equivalentClass ns1:Weapon ;
+    owl:sameAs ns1:Weapon .
+
+ns1:Event_Ragnarok_Battle a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Event,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:causes ns1:Event_Odin_Death,
+        ns1:Event_Thor_Death ;
+    ns1:description "Хрюм едет с востока, щитом заслонясь; Ёрмунганд гневно поворотился; змей бьёт о волны; Нагльфар плывёт. С востока в ладье Муспелля люди плывут, Локи правит; едут с Волком сыны великанов, в ладье с ними брат Бюлейста едет. Сурт едет с юга с губящим ветви; солнце блестит на мечах богов; рушатся горы, мрут великанши; в Хель идут люди, расколото небо."@ru ;
+    ns1:eventType "эсхатологическая битва"@ru ;
+    ns1:name "Битва при Рагнарёке"@ru ;
+    ns1:relatedTo ns1:Naglfar ;
+    ns1:significance "финальная битва, гибель мира"@ru ;
+    ns1:timePeriod "гибель богов"@ru ;
+    owl:sameAs ns1:Event_Ragnarok_Battle .
+
+owl:AnnotationProperty owl:sameAs owl:AnnotationProperty .
+
+ns1:Source a owl:Class ;
+    rdfs:label "Источник"@ru ;
+    rdfs:subClassOf _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Source,
+        owl:Thing ;
+    owl:equivalentClass ns1:Source ;
+    owl:sameAs ns1:Source .
+
+ns1:Myth a owl:Class ;
+    rdfs:label "Миф"@ru ;
+    rdfs:subClassOf _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Myth,
+        owl:Thing ;
+    owl:equivalentClass ns1:Myth ;
+    owl:sameAs ns1:Myth .
+
+ns1:Odin a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Deity,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:aliases "Всеотец"@ru,
+        "Хрофт"@ru ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:childOf ns1:Bor ;
+    ns1:description "Верховный бог скандинавского пантеона, сын Бора, брат Вили и Ве. Бог мудрости, войны, поэзии и смерти."@ru,
+        "Верховный бог скандинавского пантеона. Отец Бальдра. Владелец Вальгаллы — жилища павших воинов. Девы Одина — валькирии."@ru,
+        "Верховный бог, Отец Дружин. Беседует с черепом Мимира."@ru,
+        "Верховный бог, Отец Побед, Радость Фригг. Вступил с Волком (Фенриром) в сражение; погибает. Его смерть — новое горе Хлин (Фригг)."@ru,
+        "Верховный бог. «Великий бог», чьи руны древние вспоминают асы. Хрофт — одно из его имён. Бальдр живёт у Хрофта в чертогах, в жилище богов."@ru,
+        "Князь асов. Метнул копьё в войско ванов, начав первую войну. Пытался уничтожить Гулльвейг. Заложил свой глаз в источнике Мимира. Заплатил вёльве за прорицание богатыми подарками — ожерельями и кольцами."@ru ;
+    ns1:domain "мудрость, война, поэзия, смерть"@ru ;
+    ns1:gender "мужской"@ru ;
+    ns1:memberOf ns1:Ases ;
+    ns1:name "Один"@ru ;
+    ns1:opposes ns1:Fenrir ;
+    ns1:origin "сын Бора"@ru ;
+    ns1:owns ns1:Gungnir ;
+    ns1:parentOf ns1:Baldr,
+        ns1:Hod,
+        ns1:Thor,
+        ns1:Vali,
+        ns1:Vidar ;
+    ns1:participatesIn ns1:Event_Ases_Reunion,
+        ns1:Event_Baldr_Return,
+        ns1:Event_Creation_Midgard,
+        ns1:Event_DwarfsCreation,
+        ns1:Event_First_Humans,
+        ns1:Event_First_War,
+        ns1:Event_GoldenAge,
+        ns1:Event_Heimdall_Trumpet,
+        ns1:Event_Odin_Death,
+        ns1:Event_Volva_Divination ;
+    ns1:powers "всеведение, способность к перевоплощению, власть над валькириями"@ru ;
+    ns1:relatedTo ns1:Heimdall,
+        ns1:Mimir,
+        ns1:Volva,
+        ns1:Ymir ;
+    ns1:rulesOver ns1:Valhalla ;
+    ns1:spouseOf ns1:Frigg ;
+    ns1:symbols "копьё Гунгнир, вороны Хугин и Мунин, волки Гери и Фреки"@ru ;
+    owl:sameAs ns1:Odin .
+
+owl:ObjectProperty owl:sameAs owl:ObjectProperty .
+
+ns1:Artifact a owl:Class ;
+    rdfs:label "Артефакт"@ru ;
+    rdfs:subClassOf _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Artifact,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    owl:equivalentClass ns1:Artifact ;
+    owl:sameAs ns1:Artifact .
+
+ns1:World a owl:Class ;
+    rdfs:label "Мифологический мир"@ru ;
+    rdfs:subClassOf _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:MythologicalEntity,
+        ns1:Place,
+        ns1:World,
+        owl:Thing ;
+    owl:equivalentClass ns1:World ;
+    owl:sameAs ns1:World .
+
+ns1:Ases a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Group,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:description "Группа богов скандинавского пантеона, к которой принадлежат Один, Хеймдалль, Бор, Вили, Ве и др."@ru,
+        "Группа богов скандинавского пантеона."@ru,
+        "Группа богов скандинавского пантеона. Встречаются на Идавёлль-поле, о поясе мира могучем беседуют и вспоминают о славных событьях и рунах древних великого бога."@ru,
+        "Группа богов скандинавского пантеона. На тинге, когда гудит Ётунхейм."@ru,
+        "Группа богов скандинавского пантеона. Участвовали в первой войне против ванов. Сели на троны могущества и совещались, стерпят ли обиду без выкупа или возьмут выкуп."@ru ;
+    ns1:groupType "божественная группа"@ru ;
+    ns1:name "Асы"@ru ;
+    ns1:opposes ns1:Giantesses,
+        ns1:Vanes ;
+    ns1:participatesIn ns1:Event_Ases_Reunion,
+        ns1:Event_Gods_Council_Fortress,
+        ns1:Event_Gods_Council_War ;
+    ns1:purpose "управление миром и его устройство"@ru ;
+    ns1:relatedTo ns1:Jormungandr ;
+    owl:sameAs ns1:Ases .
+
+owl:Class owl:sameAs owl:Class .
+
+ns1:Group a owl:Class ;
+    rdfs:label "Группа"@ru ;
+    rdfs:subClassOf _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Group,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    owl:equivalentClass ns1:Group ;
+    owl:sameAs ns1:Group .
+
+ns1:Location a owl:Class ;
+    rdfs:label "Локация"@ru ;
+    rdfs:subClassOf _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Location,
+        ns1:MythologicalEntity,
+        ns1:Place,
+        owl:Thing ;
+    owl:equivalentClass ns1:Location ;
+    owl:sameAs ns1:Location .
+
+ns1:Dvalin_troop a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Group,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:description "Род карликов, потомки Двалина. Они появились из камня земли, пришли через топь на поле песчаное."@ru ;
+    ns1:groupType "войско"@ru ;
+    ns1:name "Войско Двалина"@ru ;
+    ns1:purpose "происхождение карликов"@ru ;
+    ns1:relatedTo ns1:Dvalin,
+        ns1:Dwarfs,
+        ns1:Lovar ;
+    owl:sameAs ns1:Dvalin_troop .
+
+ns1:Deity a owl:Class ;
+    rdfs:label "Божество"@ru ;
+    rdfs:subClassOf _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Deity,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    owl:equivalentClass ns1:Deity ;
+    owl:sameAs ns1:Deity .
+
+rdf:langString a rdfs:Datatype ;
+    owl:sameAs rdf:langString .
+
+owl:DatatypeProperty owl:sameAs owl:DatatypeProperty .
+
+rdfs:Datatype owl:sameAs rdfs:Datatype .
+
+ns1:Event a owl:Class ;
+    rdfs:label "Событие"@ru ;
+    rdfs:subClassOf _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Event,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    owl:equivalentClass ns1:Event ;
+    owl:sameAs ns1:Event .
+
+ns1:Place a owl:Class ;
+    rdfs:label "Место"@ru ;
+    rdfs:subClassOf _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:MythologicalEntity,
+        ns1:Place,
+        owl:Thing ;
+    owl:equivalentClass ns1:Place ;
+    owl:sameAs ns1:Place .
+
+ns1:Dwarfs a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Group,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    ns1:appearsIn ns1:Voluspa ;
+    ns1:description "Племя карликов, перечисленных в туле «Прорицания вёльвы»."@ru,
+        "Племя карликов, созданное богами из крови Бримира и кости Блаина."@ru,
+        "Племя карликов. В Нидавеллир стоял их чертог золотой."@ru,
+        "Племя карликов. Стонут пред каменным входом в скалах родных."@ru ;
+    ns1:groupType "мифологический народ"@ru ;
+    ns1:name "Карлики (цверги)"@ru ;
+    ns1:purpose "создание и владение сокровищами"@ru ;
+    ns1:relatedTo ns1:Dvalin_troop,
+        ns1:Nidavellir ;
+    owl:sameAs ns1:Dwarfs .
+
+ns1:Creature a owl:Class ;
+    rdfs:label "Мифологическое существо"@ru ;
+    rdfs:subClassOf _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:Creature,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    owl:equivalentClass ns1:Creature ;
+    owl:sameAs ns1:Creature .
+
+ns1:Character a owl:Class ;
+    rdfs:label "Персонаж"@ru ;
+    rdfs:subClassOf _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b12,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        _:n6c8554745d454b1e888020a972491eb6b9,
+        ns1:Character,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    owl:equivalentClass ns1:Character ;
+    owl:sameAs ns1:Character .
+
+ns1:Voluspa a _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:Myth,
+        owl:Thing ;
+    ns1:description "Самая знаменитая песнь «Старшей Эдды», содержащая картину истории мира от сотворения до гибели богов и второго рождения."@ru ;
+    ns1:name "Прорицание вёльвы"@ru ;
+    ns1:narrative "Песнь вложена в уста вёльвы, которая вещает по просьбе Одина. Она рассказывает о прошлом (сотворение мира, золотой век) и о будущем (гибель богов и возрождение мира)."@ru,
+        "Строфы 10–19: перечисление имён карликов; создание первых людей Аска и Эмблы; описание Иггдрасиля и источника Урд."@ru,
+        "Строфы 20–29: появление норн у ключа; первая война асов и ванов; Гулльвейг/Хейд; совещание богов; метание копья Одином; нарушение клятв; слух Хеймдалля и залог Владыки (глаз Одина у Мимира); плата вёльве за прорицание."@ru,
+        "Строфы 30–39: перечисление валькирий; смерть Бальдра от омелы, брошенной Хёдом по наущению Локи; месть Вали; наказание Локи под Хвералундом; поток Слид; чертоги в Нидавеллир и на Окольнир; дом на Береге Мертвых; Нидхёгг."@ru,
+        "Строфы 40–49: старуха в Железном Лесу породила род Фенрира; похититель солнца; пастух Эггдер и петухи Фьялар, Гуллинкамби, чёрно-красный петух у Хель; Гарм у Гнипахеллира; моральное разложение перед гибелью богов; Хеймдалль трубит в Гьяллархорн; Один беседует с черепом Мимира; Иггдрасиль трепещет, турс вырывается."@ru,
+        "Строфы 50–59: Хрюм едет с востока; Ёрмунганд; Нагльфар плывёт; ладья Муспелля с Локи и сынами великанов; Сурт едет с юга с огнём; гибель Одина в битве с Фенриром; месть Видара; Тор сражает Ёрмунганда и сам гибнет; солнце померкло, земля тонет в море; новое рождение земли."@ru,
+        "Строфы 60–66: асы встречаются на Идавёлль-поле после гибели мира; находят золотые тавлеи; Бальдр возвращается; Хёнир берёт прут жеребьевый; чертог на Гимле; нисходит владыка мира; Нидхёгг прилетает с Тёмных Вершин; вёльве пора исчезнуть."@ru ;
+    ns1:theme "космогония"@ru,
+        "космогония и эсхатология"@ru,
+        "космогония, война асов и ванов"@ru,
+        "смерть Бальдра, наказание Локи, эсхатология"@ru,
+        "эсхатология, Рагнарёк"@ru,
+        "эсхатология, возрождение мира"@ru,
+        "эсхатология, начало Рагнарёка"@ru ;
+    owl:sameAs ns1:Voluspa .
+
+ns1:MythologicalEntity a owl:Class ;
+    rdfs:label "Мифологическая сущность"@ru ;
+    rdfs:comment "Общая категория мифологических сущностей; имеет имя и описание."@ru ;
+    rdfs:subClassOf _:n6c8554745d454b1e888020a972491eb6b1,
+        _:n6c8554745d454b1e888020a972491eb6b5,
+        ns1:MythologicalEntity,
+        owl:Thing ;
+    owl:equivalentClass ns1:MythologicalEntity ;
+    owl:sameAs ns1:MythologicalEntity .
+
+owl:Thing a owl:Class ;
+    rdfs:subClassOf owl:Thing ;
+    owl:equivalentClass owl:Thing ;
+    owl:sameAs owl:Thing .
+
+_:n6c8554745d454b1e888020a972491eb6b10 rdf:first ns1:Character ;
+    rdf:rest _:n6c8554745d454b1e888020a972491eb6b11 ;
+    owl:sameAs _:n6c8554745d454b1e888020a972491eb6b10 .
+
+_:n6c8554745d454b1e888020a972491eb6b11 rdf:first ns1:Group ;
+    rdf:rest () ;
+    owl:sameAs _:n6c8554745d454b1e888020a972491eb6b11 .
+
+_:n6c8554745d454b1e888020a972491eb6b13 rdf:first ns1:Character ;
+    rdf:rest _:n6c8554745d454b1e888020a972491eb6b14 ;
+    owl:sameAs _:n6c8554745d454b1e888020a972491eb6b13 .
+
+_:n6c8554745d454b1e888020a972491eb6b14 rdf:first ns1:Group ;
+    rdf:rest () ;
+    owl:sameAs _:n6c8554745d454b1e888020a972491eb6b14 .
+
+_:n6c8554745d454b1e888020a972491eb6b2 rdf:first ns1:MythologicalEntity ;
+    rdf:rest _:n6c8554745d454b1e888020a972491eb6b3 ;
+    owl:sameAs _:n6c8554745d454b1e888020a972491eb6b2 .
+
+_:n6c8554745d454b1e888020a972491eb6b3 rdf:first ns1:Source ;
+    rdf:rest _:n6c8554745d454b1e888020a972491eb6b4 ;
+    owl:sameAs _:n6c8554745d454b1e888020a972491eb6b3 .
+
+_:n6c8554745d454b1e888020a972491eb6b4 rdf:first ns1:Myth ;
+    rdf:rest () ;
+    owl:sameAs _:n6c8554745d454b1e888020a972491eb6b4 .
+
+_:n6c8554745d454b1e888020a972491eb6b6 rdf:first ns1:MythologicalEntity ;
+    rdf:rest _:n6c8554745d454b1e888020a972491eb6b7 ;
+    owl:sameAs _:n6c8554745d454b1e888020a972491eb6b6 .
+
+_:n6c8554745d454b1e888020a972491eb6b7 rdf:first ns1:Source ;
+    rdf:rest _:n6c8554745d454b1e888020a972491eb6b8 ;
+    owl:sameAs _:n6c8554745d454b1e888020a972491eb6b7 .
+
+_:n6c8554745d454b1e888020a972491eb6b8 rdf:first ns1:Myth ;
+    rdf:rest () ;
+    owl:sameAs _:n6c8554745d454b1e888020a972491eb6b8 .
+
+_:n6c8554745d454b1e888020a972491eb6b12 a owl:Class ;
+    rdfs:subClassOf _:n6c8554745d454b1e888020a972491eb6b12,
+        owl:Thing ;
+    owl:equivalentClass _:n6c8554745d454b1e888020a972491eb6b12 ;
+    owl:sameAs _:n6c8554745d454b1e888020a972491eb6b12 ;
+    owl:unionOf _:n6c8554745d454b1e888020a972491eb6b13 .
+
+_:n6c8554745d454b1e888020a972491eb6b9 a owl:Class ;
+    rdfs:subClassOf _:n6c8554745d454b1e888020a972491eb6b9,
+        owl:Thing ;
+    owl:equivalentClass _:n6c8554745d454b1e888020a972491eb6b9 ;
+    owl:sameAs _:n6c8554745d454b1e888020a972491eb6b9 ;
+    owl:unionOf _:n6c8554745d454b1e888020a972491eb6b10 .
+
+_:n6c8554745d454b1e888020a972491eb6b1 a owl:Class ;
+    rdfs:subClassOf _:n6c8554745d454b1e888020a972491eb6b1,
+        owl:Thing ;
+    owl:equivalentClass _:n6c8554745d454b1e888020a972491eb6b1 ;
+    owl:sameAs _:n6c8554745d454b1e888020a972491eb6b1 ;
+    owl:unionOf _:n6c8554745d454b1e888020a972491eb6b2 .
+
+_:n6c8554745d454b1e888020a972491eb6b5 a owl:Class ;
+    rdfs:subClassOf _:n6c8554745d454b1e888020a972491eb6b5,
+        owl:Thing ;
+    owl:equivalentClass _:n6c8554745d454b1e888020a972491eb6b5 ;
+    owl:sameAs _:n6c8554745d454b1e888020a972491eb6b5 ;
+    owl:unionOf _:n6c8554745d454b1e888020a972491eb6b6 .
+

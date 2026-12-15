@@ -1,0 +1,337 @@
+@prefix : <http://example.org/norse-mythology#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://example.org/norse-mythology> a owl:Ontology ;
+    rdfs:label "Онтология скандинавской мифологии"@ru ;
+    rdfs:comment "T-Box: классы, атрибуты, отношения и логические характеристики."@ru .
+
+# Classes
+
+:MythologicalEntity a owl:Class ;
+    rdfs:label "Мифологическая сущность"@ru ;
+    rdfs:comment "Общая категория мифологических сущностей; имеет имя и описание."@ru .
+
+:Character a owl:Class ;
+    rdfs:subClassOf :MythologicalEntity ;
+    rdfs:label "Персонаж"@ru .
+
+:Deity a owl:Class ;
+    rdfs:subClassOf :Character ;
+    rdfs:label "Божество"@ru .
+
+:Creature a owl:Class ;
+    rdfs:subClassOf :Character ;
+    rdfs:label "Мифологическое существо"@ru .
+
+:Hero a owl:Class ;
+    rdfs:subClassOf :Character ;
+    rdfs:label "Герой"@ru .
+
+:Group a owl:Class ;
+    rdfs:subClassOf :MythologicalEntity ;
+    rdfs:label "Группа"@ru .
+
+:Place a owl:Class ;
+    rdfs:subClassOf :MythologicalEntity ;
+    rdfs:label "Место"@ru .
+
+:Location a owl:Class ;
+    rdfs:subClassOf :Place ;
+    rdfs:label "Локация"@ru .
+
+:World a owl:Class ;
+    rdfs:subClassOf :Place ;
+    rdfs:label "Мифологический мир"@ru .
+
+:Artifact a owl:Class ;
+    rdfs:subClassOf :MythologicalEntity ;
+    rdfs:label "Артефакт"@ru .
+
+:Weapon a owl:Class ;
+    rdfs:subClassOf :Artifact ;
+    rdfs:label "Оружие"@ru .
+
+:Event a owl:Class ;
+    rdfs:subClassOf :MythologicalEntity ;
+    rdfs:label "Событие"@ru .
+
+:Myth a owl:Class ;
+    rdfs:label "Миф"@ru .
+
+:Source a owl:Class ;
+    rdfs:label "Источник"@ru .
+
+
+# Datatype properties: common entity attributes
+
+:name a owl:DatatypeProperty ;
+    rdfs:domain [
+        a owl:Class ;
+        owl:unionOf ( :MythologicalEntity :Source :Myth)
+    ] ;
+    rdfs:range rdf:langString ;
+    rdfs:label "имя или название"@ru .
+
+:description a owl:DatatypeProperty ;
+    rdfs:domain [
+        a owl:Class ;
+        owl:unionOf ( :MythologicalEntity :Source :Myth)
+    ] ;
+    rdfs:range rdf:langString ;
+    rdfs:label "описание"@ru .
+
+# Myth attributes
+:narrative a owl:DatatypeProperty ;
+    rdfs:domain :Myth ;
+    rdfs:range rdf:langString ;
+    rdfs:label "повествование мифа"@ru .
+
+:theme a owl:DatatypeProperty ;
+    rdfs:domain :Myth ;
+    rdfs:range rdf:langString ;
+    rdfs:label "тема мифа"@ru .
+
+# Source attributes
+:author a owl:DatatypeProperty ;
+    rdfs:domain :Source ;
+    rdfs:range rdf:langString ;
+    rdfs:label "автор источника"@ru .
+
+:sourceType a owl:DatatypeProperty ;
+    rdfs:domain :Source ;
+    rdfs:range rdf:langString ;
+    rdfs:label "тип источника"@ru .
+
+:language a owl:DatatypeProperty ;
+    rdfs:domain :Source ;
+    rdfs:range xsd:language ;
+    rdfs:label "язык источника"@ru .
+
+:publicationDate a owl:DatatypeProperty ;
+    rdfs:domain :Source ;
+    rdfs:range xsd:gYear ;
+    rdfs:label "год публикации"@ru .
+
+# Character attributes
+:gender a owl:DatatypeProperty ;
+    rdfs:domain :Character ;
+    rdfs:range rdf:langString ;
+    rdfs:label "пол персонажа"@ru .
+
+:origin a owl:DatatypeProperty ;
+    rdfs:domain :Character ;
+    rdfs:range rdf:langString ;
+    rdfs:label "происхождение персонажа"@ru .
+
+:aliases a owl:DatatypeProperty ;
+    rdfs:domain :Character ;
+    rdfs:range rdf:langString ;
+    rdfs:label "альтернативное имя"@ru .
+
+# Deity attributes
+:domain a owl:DatatypeProperty ;
+    rdfs:domain :Deity ;
+    rdfs:range rdf:langString ;
+    rdfs:label "область влияния"@ru .
+
+:symbols a owl:DatatypeProperty ;
+    rdfs:domain :Deity ;
+    rdfs:range rdf:langString ;
+    rdfs:label "символ"@ru .
+
+:powers a owl:DatatypeProperty ;
+    rdfs:domain :Deity ;
+    rdfs:range rdf:langString ;
+    rdfs:label "способность или сила"@ru .
+
+# Creature attributes
+:creatureType a owl:DatatypeProperty ;
+    rdfs:domain :Creature ;
+    rdfs:range rdf:langString ;
+    rdfs:label "тип существа"@ru .
+
+:appearance a owl:DatatypeProperty ;
+    rdfs:domain :Creature ;
+    rdfs:range rdf:langString ;
+    rdfs:label "внешний вид"@ru .
+
+:abilities a owl:DatatypeProperty ;
+    rdfs:domain :Creature ;
+    rdfs:range rdf:langString ;
+    rdfs:label "способности существа"@ru .
+
+# Hero attributes
+:epithet a owl:DatatypeProperty ;
+    rdfs:domain :Hero ;
+    rdfs:range rdf:langString ;
+    rdfs:label "эпитет героя"@ru .
+
+:notableDeeds a owl:DatatypeProperty ;
+    rdfs:domain :Hero ;
+    rdfs:range rdf:langString ;
+    rdfs:label "известные деяния"@ru .
+
+# Group attributes
+:groupType a owl:DatatypeProperty ;
+    rdfs:domain :Group ;
+    rdfs:range rdf:langString ;
+    rdfs:label "тип группы"@ru .
+
+:purpose a owl:DatatypeProperty ;
+    rdfs:domain :Group ;
+    rdfs:range rdf:langString ;
+    rdfs:label "назначение группы"@ru .
+
+# Location attributes
+:locationType a owl:DatatypeProperty ;
+    rdfs:domain :Location ;
+    rdfs:range rdf:langString ;
+    rdfs:label "тип локации"@ru .
+
+:geographicalDescription a owl:DatatypeProperty ;
+    rdfs:domain :Location ;
+    rdfs:range rdf:langString ;
+    rdfs:label "географическое описание"@ru .
+
+# World attributes
+:cosmologicalRole a owl:DatatypeProperty ;
+    rdfs:domain :World ;
+    rdfs:range rdf:langString ;
+    rdfs:label "космологическая роль"@ru .
+
+:characteristics a owl:DatatypeProperty ;
+    rdfs:domain :World ;
+    rdfs:range rdf:langString ;
+    rdfs:label "характеристики мира"@ru .
+
+# Artifact attributes
+:artifactType a owl:DatatypeProperty ;
+    rdfs:domain :Artifact ;
+    rdfs:range rdf:langString ;
+    rdfs:label "тип артефакта"@ru .
+
+:material a owl:DatatypeProperty ;
+    rdfs:domain :Artifact ;
+    rdfs:range rdf:langString ;
+    rdfs:label "материал артефакта"@ru .
+
+:properties a owl:DatatypeProperty ;
+    rdfs:domain :Artifact ;
+    rdfs:range rdf:langString ;
+    rdfs:label "свойства артефакта"@ru .
+
+# Weapon attributes
+:weaponType a owl:DatatypeProperty ;
+    rdfs:domain :Weapon ;
+    rdfs:range rdf:langString ;
+    rdfs:label "тип оружия"@ru .
+
+:specialAbilities a owl:DatatypeProperty ;
+    rdfs:domain :Weapon ;
+    rdfs:range rdf:langString ;
+    rdfs:label "особые способности оружия"@ru .
+
+# Event attributes
+:eventType a owl:DatatypeProperty ;
+    rdfs:domain :Event ;
+    rdfs:range rdf:langString ;
+    rdfs:label "тип события"@ru .
+
+:timePeriod a owl:DatatypeProperty ;
+    rdfs:domain :Event ;
+    rdfs:range rdf:langString ;
+    rdfs:label "временной период"@ru .
+
+:significance a owl:DatatypeProperty ;
+    rdfs:domain :Event ;
+    rdfs:range rdf:langString ;
+    rdfs:label "значимость события"@ru .
+
+
+# Object properties: relations between entities
+
+:describes a owl:ObjectProperty ;
+    rdfs:domain :Source ;
+    rdfs:range :Myth ;
+    rdfs:label "описывает"@ru .
+
+:appearsIn a owl:ObjectProperty ;
+    rdfs:domain :MythologicalEntity ;
+    rdfs:range :Myth ;
+    rdfs:label "появляется в мифе"@ru .
+
+:parentOf a owl:ObjectProperty, owl:AsymmetricProperty, owl:IrreflexiveProperty ;
+    rdfs:domain :Character ;
+    rdfs:range :Character ;
+    rdfs:label "является родителем"@ru .
+
+:childOf a owl:ObjectProperty ;
+    rdfs:domain :Character ;
+    rdfs:range :Character ;
+    owl:inverseOf :parentOf ;
+    rdfs:label "является ребёнком"@ru .
+
+:spouseOf a owl:ObjectProperty, owl:SymmetricProperty, owl:IrreflexiveProperty ;
+    rdfs:domain :Character ;
+    rdfs:range :Character ;
+    rdfs:label "супруг или супруга"@ru .
+
+:memberOf a owl:ObjectProperty ;
+    rdfs:domain :Character ;
+    rdfs:range :Group ;
+    rdfs:label "входит в группу"@ru .
+
+:livesIn a owl:ObjectProperty ;
+    rdfs:domain [
+        a owl:Class ;
+        owl:unionOf ( :Character :Group )
+    ] ;
+    rdfs:range :Place ;
+    rdfs:label "проживает в"@ru .
+
+:rulesOver a owl:ObjectProperty ;
+    rdfs:domain :Character ;
+    rdfs:range :Place ;
+    rdfs:label "управляет местом"@ru .
+
+:owns a owl:ObjectProperty ;
+    rdfs:domain :Character ;
+    rdfs:range :Artifact ;
+    rdfs:label "владеет"@ru .
+
+:uses a owl:ObjectProperty ;
+    rdfs:domain :Character ;
+    rdfs:range :Artifact ;
+    rdfs:label "использует"@ru .
+
+:participatesIn a owl:ObjectProperty ;
+    rdfs:domain [
+        a owl:Class ;
+        owl:unionOf ( :Character :Group )
+    ] ;
+    rdfs:range :Event ;
+    rdfs:label "участвует в событии"@ru .
+
+:opposes a owl:ObjectProperty, owl:SymmetricProperty, owl:IrreflexiveProperty ;
+    rdfs:domain :MythologicalEntity ;
+    rdfs:range :MythologicalEntity ;
+    rdfs:label "противостоит"@ru .
+
+:causes a owl:ObjectProperty, owl:AsymmetricProperty, owl:IrreflexiveProperty ;
+    rdfs:domain :Event ;
+    rdfs:range :Event ;
+    rdfs:label "вызывает"@ru .
+
+:relatedTo a owl:ObjectProperty, owl:SymmetricProperty, owl:IrreflexiveProperty ;
+    rdfs:domain :MythologicalEntity ;
+    rdfs:range :MythologicalEntity ;
+    rdfs:label "связан с"@ru .
+
+:locatedIn a owl:ObjectProperty, owl:FunctionalProperty ;
+    rdfs:domain :Location ;
+    rdfs:range :World ;
+    rdfs:label "расположена в мире"@ru .
+

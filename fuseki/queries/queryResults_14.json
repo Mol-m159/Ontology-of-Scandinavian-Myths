@@ -1,0 +1,1058 @@
+{
+  "head": {
+    "vars": [
+      "entity1",
+      "entity1Type",
+      "entity2",
+      "entity2Type"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "entity1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Byleist"
+        },
+        "entity1Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        },
+        "entity2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Loki"
+        },
+        "entity2Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        }
+      },
+      {
+        "entity1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Fenrir"
+        },
+        "entity1Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        },
+        "entity2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Garm"
+        },
+        "entity2Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        }
+      },
+      {
+        "entity1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Gullveig"
+        },
+        "entity1Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        },
+        "entity2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Heid"
+        },
+        "entity2Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        }
+      },
+      {
+        "entity1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Fenrir"
+        },
+        "entity1Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        },
+        "entity2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Old_woman"
+        },
+        "entity2Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        }
+      },
+      {
+        "entity1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Fenrir"
+        },
+        "entity1Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        },
+        "entity2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Troll_SunStealer"
+        },
+        "entity2Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        }
+      },
+      {
+        "entity1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "entity1Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        },
+        "entity2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Volva"
+        },
+        "entity2Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        }
+      },
+      {
+        "entity1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Mimir"
+        },
+        "entity1Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        },
+        "entity2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "entity2Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        }
+      },
+      {
+        "entity1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Heimdall"
+        },
+        "entity1Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        },
+        "entity2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "entity2Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        }
+      },
+      {
+        "entity1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "entity1Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        },
+        "entity2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ymir"
+        },
+        "entity2Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        }
+      },
+      {
+        "entity1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Baldr"
+        },
+        "entity1Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        },
+        "entity2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hod"
+        },
+        "entity2Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        }
+      },
+      {
+        "entity1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Baldr"
+        },
+        "entity1Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        },
+        "entity2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vali"
+        },
+        "entity2Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        }
+      },
+      {
+        "entity1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Byleist"
+        },
+        "entity1Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        },
+        "entity2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Loki"
+        },
+        "entity2Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Deity"
+        }
+      },
+      {
+        "entity1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Mimir"
+        },
+        "entity1Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        },
+        "entity2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "entity2Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Deity"
+        }
+      },
+      {
+        "entity1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Heimdall"
+        },
+        "entity1Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        },
+        "entity2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "entity2Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Deity"
+        }
+      },
+      {
+        "entity1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Baldr"
+        },
+        "entity1Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        },
+        "entity2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hod"
+        },
+        "entity2Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Deity"
+        }
+      },
+      {
+        "entity1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Baldr"
+        },
+        "entity1Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        },
+        "entity2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vali"
+        },
+        "entity2Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Deity"
+        }
+      },
+      {
+        "entity1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Fenrir"
+        },
+        "entity1Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        },
+        "entity2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Garm"
+        },
+        "entity2Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Creature"
+        }
+      },
+      {
+        "entity1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Fenrir"
+        },
+        "entity1Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        },
+        "entity2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Old_woman"
+        },
+        "entity2Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Creature"
+        }
+      },
+      {
+        "entity1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Fenrir"
+        },
+        "entity1Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        },
+        "entity2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Troll_SunStealer"
+        },
+        "entity2Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Creature"
+        }
+      },
+      {
+        "entity1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "entity1Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        },
+        "entity2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ymir"
+        },
+        "entity2Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Creature"
+        }
+      },
+      {
+        "entity1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dvalin"
+        },
+        "entity1Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        },
+        "entity2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dvalin_troop"
+        },
+        "entity2Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Group"
+        }
+      },
+      {
+        "entity1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Mimir"
+        },
+        "entity1Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        },
+        "entity2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Mimirs_children"
+        },
+        "entity2Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Group"
+        }
+      },
+      {
+        "entity1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Heimdall"
+        },
+        "entity1Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        },
+        "entity2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#People"
+        },
+        "entity2Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Group"
+        }
+      },
+      {
+        "entity1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Baldr"
+        },
+        "entity1Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        },
+        "entity2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Baldr_Hod_sons"
+        },
+        "entity2Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Group"
+        }
+      },
+      {
+        "entity1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "entity1Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Deity"
+        },
+        "entity2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Volva"
+        },
+        "entity2Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        }
+      },
+      {
+        "entity1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Mimir"
+        },
+        "entity1Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Deity"
+        },
+        "entity2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "entity2Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        }
+      },
+      {
+        "entity1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Heimdall"
+        },
+        "entity1Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Deity"
+        },
+        "entity2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "entity2Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        }
+      },
+      {
+        "entity1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "entity1Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Deity"
+        },
+        "entity2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ymir"
+        },
+        "entity2Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        }
+      },
+      {
+        "entity1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Baldr"
+        },
+        "entity1Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Deity"
+        },
+        "entity2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hod"
+        },
+        "entity2Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        }
+      },
+      {
+        "entity1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Baldr"
+        },
+        "entity1Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Deity"
+        },
+        "entity2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vali"
+        },
+        "entity2Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        }
+      },
+      {
+        "entity1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Mimir"
+        },
+        "entity1Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Deity"
+        },
+        "entity2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "entity2Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Deity"
+        }
+      },
+      {
+        "entity1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Heimdall"
+        },
+        "entity1Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Deity"
+        },
+        "entity2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "entity2Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Deity"
+        }
+      },
+      {
+        "entity1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Baldr"
+        },
+        "entity1Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Deity"
+        },
+        "entity2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hod"
+        },
+        "entity2Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Deity"
+        }
+      },
+      {
+        "entity1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Baldr"
+        },
+        "entity1Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Deity"
+        },
+        "entity2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vali"
+        },
+        "entity2Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Deity"
+        }
+      },
+      {
+        "entity1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "entity1Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Deity"
+        },
+        "entity2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ymir"
+        },
+        "entity2Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Creature"
+        }
+      },
+      {
+        "entity1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Mimir"
+        },
+        "entity1Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Deity"
+        },
+        "entity2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Mimirs_children"
+        },
+        "entity2Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Group"
+        }
+      },
+      {
+        "entity1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Heimdall"
+        },
+        "entity1Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Deity"
+        },
+        "entity2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#People"
+        },
+        "entity2Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Group"
+        }
+      },
+      {
+        "entity1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Baldr"
+        },
+        "entity1Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Deity"
+        },
+        "entity2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Baldr_Hod_sons"
+        },
+        "entity2Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Group"
+        }
+      },
+      {
+        "entity1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Byleist"
+        },
+        "entity1Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Creature"
+        },
+        "entity2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Loki"
+        },
+        "entity2Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        }
+      },
+      {
+        "entity1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Fenrir"
+        },
+        "entity1Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Creature"
+        },
+        "entity2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Garm"
+        },
+        "entity2Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        }
+      },
+      {
+        "entity1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Fenrir"
+        },
+        "entity1Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Creature"
+        },
+        "entity2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Old_woman"
+        },
+        "entity2Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        }
+      },
+      {
+        "entity1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Fenrir"
+        },
+        "entity1Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Creature"
+        },
+        "entity2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Troll_SunStealer"
+        },
+        "entity2Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        }
+      },
+      {
+        "entity1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Byleist"
+        },
+        "entity1Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Creature"
+        },
+        "entity2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Loki"
+        },
+        "entity2Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Deity"
+        }
+      },
+      {
+        "entity1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Fenrir"
+        },
+        "entity1Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Creature"
+        },
+        "entity2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Garm"
+        },
+        "entity2Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Creature"
+        }
+      },
+      {
+        "entity1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Fenrir"
+        },
+        "entity1Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Creature"
+        },
+        "entity2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Old_woman"
+        },
+        "entity2Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Creature"
+        }
+      },
+      {
+        "entity1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Fenrir"
+        },
+        "entity1Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Creature"
+        },
+        "entity2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Troll_SunStealer"
+        },
+        "entity2Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Creature"
+        }
+      },
+      {
+        "entity1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dvalin"
+        },
+        "entity1Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Creature"
+        },
+        "entity2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dvalin_troop"
+        },
+        "entity2Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Group"
+        }
+      },
+      {
+        "entity1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dvalin_troop"
+        },
+        "entity1Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Group"
+        },
+        "entity2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Lovar"
+        },
+        "entity2Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        }
+      },
+      {
+        "entity1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Baldr_Hod_sons"
+        },
+        "entity1Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Group"
+        },
+        "entity2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hod"
+        },
+        "entity2Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        }
+      },
+      {
+        "entity1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "entity1Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Group"
+        },
+        "entity2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Jormungandr"
+        },
+        "entity2Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        }
+      },
+      {
+        "entity1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Baldr_Hod_sons"
+        },
+        "entity1Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Group"
+        },
+        "entity2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hod"
+        },
+        "entity2Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Deity"
+        }
+      },
+      {
+        "entity1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dvalin_troop"
+        },
+        "entity1Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Group"
+        },
+        "entity2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Lovar"
+        },
+        "entity2Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Creature"
+        }
+      },
+      {
+        "entity1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "entity1Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Group"
+        },
+        "entity2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Jormungandr"
+        },
+        "entity2Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Creature"
+        }
+      },
+      {
+        "entity1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dvalin_troop"
+        },
+        "entity1Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Group"
+        },
+        "entity2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dwarfs"
+        },
+        "entity2Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Group"
+        }
+      },
+      {
+        "entity1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dwarfs"
+        },
+        "entity1Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Group"
+        },
+        "entity2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Nidavellir"
+        },
+        "entity2Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Place"
+        }
+      },
+      {
+        "entity1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giants"
+        },
+        "entity1Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Group"
+        },
+        "entity2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Okolnir"
+        },
+        "entity2Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Place"
+        }
+      },
+      {
+        "entity1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Brimir_hall"
+        },
+        "entity1Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Place"
+        },
+        "entity2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giants"
+        },
+        "entity2Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Group"
+        }
+      },
+      {
+        "entity1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Ragnarok_Battle"
+        },
+        "entity1Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event"
+        },
+        "entity2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Naglfar"
+        },
+        "entity2Type": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Artifact"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,336 @@
+{
+  "entities": [
+    {
+      "id": "Skuld",
+      "type": "Creature",
+      "name": "Скульд",
+      "description": "Валькирия, дева Одина, со щитом. Одна из перечисленных валькирий, которым любо скакать повсюду. (Также норна — id Skuld из фрагмента 3; при слиянии объединить.)",
+      "gender": "женский",
+      "creatureType": "валькирия",
+      "origin": "дева Одина"
+    },
+    {
+      "id": "Skogul",
+      "type": "Creature",
+      "name": "Скёгуль",
+      "description": "Валькирия, дева Одина, вторая из перечисленных.",
+      "gender": "женский",
+      "creatureType": "валькирия",
+      "origin": "дева Одина"
+    },
+    {
+      "id": "Gunn",
+      "type": "Creature",
+      "name": "Гунн",
+      "description": "Валькирия, дева Одина.",
+      "gender": "женский",
+      "creatureType": "валькирия",
+      "origin": "дева Одина"
+    },
+    {
+      "id": "Hild",
+      "type": "Creature",
+      "name": "Хильд",
+      "description": "Валькирия, дева Одина.",
+      "gender": "женский",
+      "creatureType": "валькирия",
+      "origin": "дева Одина"
+    },
+    {
+      "id": "Gondul",
+      "type": "Creature",
+      "name": "Гёндуль",
+      "description": "Валькирия, дева Одина.",
+      "gender": "женский",
+      "creatureType": "валькирия",
+      "origin": "дева Одина"
+    },
+    {
+      "id": "Geirskogul",
+      "type": "Creature",
+      "name": "Гейрскёгуль",
+      "description": "Валькирия, дева Одина.",
+      "gender": "женский",
+      "creatureType": "валькирия",
+      "origin": "дева Одина"
+    },
+    {
+      "id": "Baldr",
+      "type": "Deity",
+      "name": "Бальдр",
+      "description": "Светлый бог, сын Одина и Фригг, брат Тора. Стройный, прекрасный; стоял над полем, возвышаясь. Принял смерть от омелы — оружия, брошенного Хёдом по наущению Локи. Все боги оплакивали его.",
+      "gender": "мужской",
+      "origin": "сын Одина и Фригг",
+      "domain": "свет, красота"
+    },
+    {
+      "id": "Hod",
+      "type": "Deity",
+      "name": "Хёд",
+      "description": "Слепой бог, брат Бальдра. Бросил омелу — оружие губительное — в Бальдра по наущению Локи; Локи направил руку Хёда. Убийца Бальдра.",
+      "gender": "мужской",
+      "origin": "сын Одина",
+      "domain": "слепота, мрак"
+    },
+    {
+      "id": "Vali",
+      "type": "Deity",
+      "name": "Вали",
+      "description": "Брат Бальдра, сын Одина и Ринд. Народился вскоре после смерти Бальдра; ночь проживя, начал сражаться. Ладоней не мыл, волос не чесал, пока не убил Бальдра убийцу. Сплёл страшные узы, крепкие узы связал из кишок.",
+      "gender": "мужской",
+      "origin": "сын Одина и Ринд",
+      "domain": "мщение"
+    },
+    {
+      "id": "Frigg",
+      "type": "Deity",
+      "name": "Фригг",
+      "description": "Жена Одина, мать Бальдра. Взяла клятву со всех вещей, что они не будут вредить Бальдру (кроме побега омелы). Оплакала Бальдра, в Фенсалир сидя, — Вальгаллы скорбь.",
+      "gender": "женский",
+      "origin": "жена Одина",
+      "domain": "брак, материнство"
+    },
+    {
+      "id": "Loki",
+      "type": "Deity",
+      "name": "Локи",
+      "description": "Зловещий бог, обликом схожий с пленником под Хвералундом. Срезал побег омелы, подговорив слепого Хёда бросить его в Бальдра, и направил руку Хёда. Подвергнут наказанию: пленник под Хвералундом, связанный узами из кишок.",
+      "gender": "мужской",
+      "origin": "ётун по происхождению",
+      "domain": "хитрость, обман"
+    },
+    {
+      "id": "Sigyn",
+      "type": "Deity",
+      "name": "Сигюн",
+      "description": "Жена Локи. Сидит под Хвералундом, о муже своём горько печалясь.",
+      "gender": "женский",
+      "origin": "жена Локи"
+    },
+    {
+      "id": "Odin",
+      "type": "Deity",
+      "name": "Один",
+      "description": "Верховный бог скандинавского пантеона. Отец Бальдра. Владелец Вальгаллы — жилища павших воинов. Девы Одина — валькирии.",
+      "gender": "мужской",
+      "origin": "сын Бора",
+      "domain": "мудрость, война, поэзия, смерть"
+    },
+    {
+      "id": "Nidhogg",
+      "type": "Creature",
+      "name": "Нидхёгг",
+      "description": "Чёрный дракон. Глодал трупы умерших, терзал мужей на Береге Мертвых.",
+      "gender": "мужской",
+      "creatureType": "дракон",
+      "origin": "Берег Мертвых"
+    },
+    {
+      "id": "Valkyries",
+      "type": "Group",
+      "name": "Валькирии",
+      "description": "Девы Одина: Скульд, Скёгуль, Гунн, Хильд, Гёндуль, Гейрскёгуль и другие. Готовы спешить к племени готов; любо скакать им повсюду.",
+      "groupType": "девы Одина",
+      "purpose": "служение Одину, выбор павших воинов"
+    },
+    {
+      "id": "Ases",
+      "type": "Group",
+      "name": "Асы",
+      "description": "Группа богов скандинавского пантеона.",
+      "groupType": "божественная группа",
+      "purpose": "управление миром и его устройство"
+    },
+    {
+      "id": "Gotar",
+      "type": "Group",
+      "name": "Готы",
+      "description": "Племя, знаменитое своей воинственностью; название стало нарицательным для воинов. К племени готов готовы спешить валькирии.",
+      "groupType": "племя воинов",
+      "purpose": "война"
+    },
+    {
+      "id": "Dwarfs",
+      "type": "Group",
+      "name": "Карлики (цверги)",
+      "description": "Племя карликов. В Нидавеллир стоял их чертог золотой.",
+      "groupType": "мифологический народ",
+      "purpose": "создание и владение сокровищами"
+    },
+    {
+      "id": "Giants",
+      "type": "Group",
+      "name": "Великаны",
+      "description": "Великаны. На Окольнир стоял их дом — чертог, зовущийся Бримир.",
+      "groupType": "великаны",
+      "purpose": "противостояние богам"
+    },
+    {
+      "id": "Fensalir",
+      "type": "Location",
+      "name": "Фенсалир",
+      "description": "Жилище Фригг.",
+      "locationType": "чертог"
+    },
+    {
+      "id": "Valhalla", 
+      "type": "Location", 
+      "name": "Вальгалла",
+      "description": "Жилище Одина, чертог павших воинов.", 
+      "locationType": "чертог"
+    },
+    { 
+        "id": "Hveralund", 
+        "type": "Location", 
+        "name": "Хвералунд",
+        "description": "«Роща горячих источников». Место наказания Локи.",
+        "locationType": "роща" 
+    },
+    { 
+        "id": "Slið", 
+        "type": "Location", 
+        "name": "Слид",
+        "description": "Поток холодный, льётся с востока, несёт мечи. «Свирепый».",
+        "locationType": "поток" 
+    },
+    { 
+        "id": "Okolnir", "type": "Location", "name": "Окольнир",
+        "description": "«Неохлаждающийся». Там стоял дом — чертог великанов, зовётся Бримир.",
+        "locationType": "область" 
+    },
+    { 
+        "id": "Brimir_hall", "type": "Location", "name": "Бримир (чертог)",
+        "description": "Чертог великанов на Окольнир.", "locationType": "чертог" 
+    },
+    { 
+        "id": "Nastrond", "type": "Location", "name": "Берег Мертвых",
+        "description": "Место, далёкое от солнца. Дом, дверью на север; из змей живых сплетен. Нидхёгг глодал там трупы.",
+        "locationType": "берег/область мёртвых" 
+    },
+    {
+      "id": "Voluspa",
+      "type": "Myth",
+      "name": "Прорицание вёльвы",
+      "narrative": "Строфы 30–39: перечисление валькирий; смерть Бальдра от омелы, брошенной Хёдом по наущению Локи; месть Вали; наказание Локи под Хвералундом; поток Слид; чертоги в Нидавеллир и на Окольнир; дом на Береге Мертвых; Нидхёгг.",
+      "theme": "смерть Бальдра, наказание Локи, эсхатология"
+    },
+    {
+      "id": "Event_Baldr_Death",
+      "type": "Event",
+      "name": "Смерть Бальдра",
+      "description": "Бальдр, бог окровавленный, сын Одина, смерть свою принял. Стройный над полем стоял, возвышаясь, тонкий, прекрасный омелы побег. Стал тот побег оружием губительным, Хёд его бросил (по наущению Локи, который направил руку Хёда). Все боги оплакивали Бальдра; Фригг оплакала, в Фенсалир сидя.",
+      "eventType": "смерть бога",
+      "timePeriod": "до гибели богов",
+      "significance": "гибель светлого бога, первая вестница Рагнарёка"
+    },
+    {
+      "id": "Event_Vali_Revenge",
+      "type": "Event",
+      "name": "Месть Вали",
+      "description": "У Бальдра вскоре брат народился — Вали, сын Одина и Ринд. Ночь проживя, он начал сражаться. Ладоней не мыл, волос не чесал, пока не убил Бальдра убийцу. Сплёл страшные узы, крепкие узы связал из кишок.",
+      "eventType": "месть",
+      "timePeriod": "вскоре после смерти Бальдра",
+      "significance": "отмщение за Бальдра"
+    },
+    {
+      "id": "Event_Loki_Punishment",
+      "type": "Event",
+      "name": "Наказание Локи",
+      "description": "Пленник под Хвералундом, обликом схожий с Локи зловещим. Там Сигюн сидит, о муже своём горько печалясь. Вали сплёл страшные узы, крепкие узы связал из кишок.",
+      "eventType": "наказание",
+      "timePeriod": "после смерти Бальдра",
+      "significance": "наказание виновника гибели Бальдра"
+    }
+  ],
+  "relations": [
+    { "subject": "Skuld", "predicate": "memberOf", "object": "Valkyries" },
+    { "subject": "Skogul", "predicate": "memberOf", "object": "Valkyries" },
+    { "subject": "Gunn", "predicate": "memberOf", "object": "Valkyries" },
+    { "subject": "Hild", "predicate": "memberOf", "object": "Valkyries" },
+    { "subject": "Gondul", "predicate": "memberOf", "object": "Valkyries" },
+    { "subject": "Geirskogul", "predicate": "memberOf", "object": "Valkyries" },
+
+    { "subject": "Odin", "predicate": "memberOf", "object": "Ases" },
+    { "subject": "Baldr", "predicate": "memberOf", "object": "Ases" },
+    { "subject": "Hod", "predicate": "memberOf", "object": "Ases" },
+    { "subject": "Vali", "predicate": "memberOf", "object": "Ases" },
+    { "subject": "Frigg", "predicate": "memberOf", "object": "Ases" },
+    { "subject": "Loki", "predicate": "memberOf", "object": "Ases" },
+
+    { "subject": "Odin", "predicate": "parentOf", "object": "Baldr" },
+    { "subject": "Frigg", "predicate": "parentOf", "object": "Baldr" },
+    { "subject": "Odin", "predicate": "parentOf", "object": "Hod" },
+    { "subject": "Odin", "predicate": "parentOf", "object": "Vali" },
+    { "subject": "Baldr", "predicate": "childOf", "object": "Odin" },
+    { "subject": "Baldr", "predicate": "childOf", "object": "Frigg" },
+    { "subject": "Hod", "predicate": "childOf", "object": "Odin" },
+    { "subject": "Vali", "predicate": "childOf", "object": "Odin" },
+    { "subject": "Baldr", "predicate": "relatedTo", "object": "Hod" },
+    { "subject": "Baldr", "predicate": "relatedTo", "object": "Vali" },
+    { "subject": "Odin", "predicate": "spouseOf", "object": "Frigg" },
+    { "subject": "Frigg", "predicate": "spouseOf", "object": "Odin" },
+    { "subject": "Loki", "predicate": "spouseOf", "object": "Sigyn" },
+    { "subject": "Sigyn", "predicate": "spouseOf", "object": "Loki" },
+
+    { "subject": "Odin", "predicate": "rulesOver", "object": "Valhalla" },
+    { "subject": "Frigg", "predicate": "livesIn", "object": "Fensalir" },
+    { "subject": "Loki", "predicate": "livesIn", "object": "Hveralund" },
+    { "subject": "Sigyn", "predicate": "livesIn", "object": "Hveralund" },
+    { "subject": "Nidhogg", "predicate": "livesIn", "object": "Nastrond" },
+    { "subject": "Dwarfs", "predicate": "relatedTo", "object": "Nidavellir" },
+    { "subject": "Giants", "predicate": "relatedTo", "object": "Okolnir" },
+    { "subject": "Giants", "predicate": "relatedTo", "object": "Brimir_hall" },
+
+    { "subject": "Hod", "predicate": "participatesIn", "object": "Event_Baldr_Death" },
+    { "subject": "Baldr", "predicate": "participatesIn", "object": "Event_Baldr_Death" },
+    { "subject": "Loki", "predicate": "participatesIn", "object": "Event_Baldr_Death" },
+    { "subject": "Frigg", "predicate": "participatesIn", "object": "Event_Baldr_Death" },
+    { "subject": "Vali", "predicate": "participatesIn", "object": "Event_Vali_Revenge" },
+    { "subject": "Hod", "predicate": "participatesIn", "object": "Event_Vali_Revenge" },
+    { "subject": "Loki", "predicate": "participatesIn", "object": "Event_Loki_Punishment" },
+    { "subject": "Sigyn", "predicate": "participatesIn", "object": "Event_Loki_Punishment" },
+    { "subject": "Vali", "predicate": "participatesIn", "object": "Event_Loki_Punishment" },
+
+    { "subject": "Event_Baldr_Death", "predicate": "causes", "object": "Event_Vali_Revenge" },
+    { "subject": "Event_Baldr_Death", "predicate": "causes", "object": "Event_Loki_Punishment" },
+
+    { "subject": "Skuld", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Skogul", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Gunn", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Hild", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Gondul", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Geirskogul", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Baldr", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Hod", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Vali", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Frigg", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Loki", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Sigyn", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Odin", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Nidhogg", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Valkyries", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Ases", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Gotar", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Dwarfs", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Giants", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Fensalir", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Valhalla", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Hveralund", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Slið", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Nidavellir", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Okolnir", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Brimir_hall", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Nastrond", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Event_Baldr_Death", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Event_Vali_Revenge", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Event_Loki_Punishment", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Fensalir",       "predicate": "locatedIn", "object": "Asgard" },
+    { "subject": "Valhalla",       "predicate": "locatedIn", "object": "Asgard" },
+    { "subject": "Okolnir",        "predicate": "locatedIn", "object": "Jotunheim" },
+    { "subject": "Brimir_hall",    "predicate": "locatedIn", "object": "Jotunheim" },
+    { "subject": "Nastrond",       "predicate": "locatedIn", "object": "Helheim" },
+    { "subject": "Hveralund",      "predicate": "locatedIn", "object": "Midgard" },
+    { "subject": "Slið",           "predicate": "locatedIn", "object": "Midgard" }
+
+  ]
+}

@@ -1,0 +1,237 @@
+{
+  "head": {
+    "vars": [
+      "group",
+      "groupType",
+      "purpose"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dvalin_troop"
+        },
+        "groupType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "войско"
+        },
+        "purpose": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "происхождение карликов"
+        }
+      },
+      {
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dwarfs"
+        },
+        "groupType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "мифологический народ"
+        },
+        "purpose": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "создание и владение сокровищами"
+        }
+      },
+      {
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Alfs"
+        },
+        "groupType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "альвы"
+        },
+        "purpose": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "неясно"
+        }
+      },
+      {
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Einherjar"
+        },
+        "groupType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "дружина Одина"
+        },
+        "purpose": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "служение Одину, битва при Рагнарёке"
+        }
+      },
+      {
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Valkyries"
+        },
+        "groupType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "девы Одина"
+        },
+        "purpose": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "служение Одину, выбор павших воинов"
+        }
+      },
+      {
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "groupType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "группа великанш"
+        },
+        "purpose": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "неизвестно (нарушение золотого века)"
+        }
+      },
+      {
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Gotar"
+        },
+        "groupType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "племя воинов"
+        },
+        "purpose": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "война"
+        }
+      },
+      {
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "groupType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "божественная группа"
+        },
+        "purpose": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "управление миром и его устройство"
+        }
+      },
+      {
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giants"
+        },
+        "groupType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "великаны"
+        },
+        "purpose": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "противостояние богам"
+        }
+      },
+      {
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Norns"
+        },
+        "groupType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "богини судьбы"
+        },
+        "purpose": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "определение судеб"
+        }
+      },
+      {
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Mimirs_children"
+        },
+        "groupType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "великаны или реки/ручьи (неясно)"
+        },
+        "purpose": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "возвещение конца"
+        }
+      },
+      {
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#People"
+        },
+        "groupType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "народ"
+        },
+        "purpose": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "население Мидгарда"
+        }
+      },
+      {
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Baldr_Hod_sons"
+        },
+        "groupType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "потомство богов"
+        },
+        "purpose": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "жизнь в новом мире"
+        }
+      },
+      {
+        "group": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vanes"
+        },
+        "groupType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "божественная группа"
+        },
+        "purpose": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "плодородие"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "head": {
+    "vars": [
+      "deity",
+      "domain",
+      "symbols",
+      "powers"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "deity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Honir"
+        },
+        "domain": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "неясна"
+        }
+      },
+      {
+        "deity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Lodur"
+        },
+        "domain": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "неясна"
+        }
+      },
+      {
+        "deity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#World_Ruler"
+        },
+        "domain": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "власть над миром"
+        }
+      },
+      {
+        "deity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Frey"
+        },
+        "domain": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "плодородие, мир"
+        }
+      },
+      {
+        "deity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Loki"
+        },
+        "domain": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "хитрость, обман"
+        }
+      },
+      {
+        "deity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Fjorgyn"
+        }
+      },
+      {
+        "deity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Thor"
+        },
+        "domain": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "гром, битва, защита"
+        }
+      },
+      {
+        "deity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Mimir"
+        }
+      },
+      {
+        "deity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Heimdall"
+        },
+        "domain": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "стража, бдение"
+        },
+        "symbols": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "рог Гьяллархорн"
+        },
+        "powers": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "необычайно острые зрение и слух, не нуждается во сне"
+        }
+      },
+      {
+        "deity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Sigyn"
+        }
+      },
+      {
+        "deity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ve"
+        }
+      },
+      {
+        "deity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Bor"
+        }
+      },
+      {
+        "deity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vili"
+        }
+      },
+      {
+        "deity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "domain": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "мудрость, война, поэзия, смерть"
+        },
+        "symbols": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "копьё Гунгнир, вороны Хугин и Мунин, волки Гери и Фреки"
+        },
+        "powers": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "всеведение, способность к перевоплощению, власть над валькириями"
+        }
+      },
+      {
+        "deity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Baldr"
+        },
+        "domain": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "свет, красота"
+        }
+      },
+      {
+        "deity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hod"
+        },
+        "domain": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "слепота, мрак"
+        }
+      },
+      {
+        "deity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Frigg"
+        },
+        "domain": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "брак, материнство"
+        }
+      },
+      {
+        "deity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vali"
+        },
+        "domain": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "мщение"
+        }
+      },
+      {
+        "deity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vidar"
+        },
+        "domain": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "мщение"
+        }
+      }
+    ]
+  }
+}

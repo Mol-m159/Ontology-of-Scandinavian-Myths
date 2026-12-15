@@ -1,0 +1,1238 @@
+{
+  "head": {
+    "vars": [
+      "location",
+      "locationType",
+      "world",
+      "worldType"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "location": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases_dwelling"
+        },
+        "locationType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Location"
+        },
+        "world": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Asgard"
+        },
+        "worldType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#World"
+        }
+      },
+      {
+        "location": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases_fortress"
+        },
+        "locationType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Location"
+        },
+        "world": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Asgard"
+        },
+        "worldType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#World"
+        }
+      },
+      {
+        "location": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ironwood"
+        },
+        "locationType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Location"
+        },
+        "world": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Jotunheim"
+        },
+        "worldType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#World"
+        }
+      },
+      {
+        "location": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hel_hall"
+        },
+        "locationType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Location"
+        },
+        "world": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Helheim"
+        },
+        "worldType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#World"
+        }
+      },
+      {
+        "location": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Idavoll"
+        },
+        "locationType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Location"
+        },
+        "world": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Asgard"
+        },
+        "worldType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#World"
+        }
+      },
+      {
+        "location": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dark_Peaks"
+        },
+        "locationType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Location"
+        },
+        "world": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Helheim"
+        },
+        "worldType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#World"
+        }
+      },
+      {
+        "location": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Nastrond"
+        },
+        "locationType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Location"
+        },
+        "world": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Helheim"
+        },
+        "worldType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#World"
+        }
+      },
+      {
+        "location": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Sli%C3%B0"
+        },
+        "locationType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Location"
+        },
+        "world": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Midgard"
+        },
+        "worldType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#World"
+        }
+      },
+      {
+        "location": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Urd_well"
+        },
+        "locationType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Location"
+        },
+        "world": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Asgard"
+        },
+        "worldType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#World"
+        }
+      },
+      {
+        "location": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Brimir_hall"
+        },
+        "locationType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Location"
+        },
+        "world": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Jotunheim"
+        },
+        "worldType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#World"
+        }
+      },
+      {
+        "location": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Fensalir"
+        },
+        "locationType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Location"
+        },
+        "world": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Asgard"
+        },
+        "worldType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#World"
+        }
+      },
+      {
+        "location": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Gnipahellir"
+        },
+        "locationType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Location"
+        },
+        "world": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Helheim"
+        },
+        "worldType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#World"
+        }
+      },
+      {
+        "location": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Okolnir"
+        },
+        "locationType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Location"
+        },
+        "world": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Jotunheim"
+        },
+        "worldType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#World"
+        }
+      },
+      {
+        "location": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hveralund"
+        },
+        "locationType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Location"
+        },
+        "world": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Midgard"
+        },
+        "worldType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#World"
+        }
+      },
+      {
+        "location": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Valhalla"
+        },
+        "locationType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Location"
+        },
+        "world": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Asgard"
+        },
+        "worldType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#World"
+        }
+      },
+      {
+        "location": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Wind_House"
+        },
+        "locationType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Location"
+        },
+        "world": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Asgard"
+        },
+        "worldType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#World"
+        }
+      },
+      {
+        "location": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Gimle"
+        },
+        "locationType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Location"
+        },
+        "world": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Asgard"
+        },
+        "worldType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#World"
+        }
+      },
+      {
+        "location": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases_dwelling"
+        },
+        "locationType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Location"
+        },
+        "world": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Asgard"
+        },
+        "worldType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Place"
+        }
+      },
+      {
+        "location": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases_fortress"
+        },
+        "locationType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Location"
+        },
+        "world": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Asgard"
+        },
+        "worldType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Place"
+        }
+      },
+      {
+        "location": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ironwood"
+        },
+        "locationType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Location"
+        },
+        "world": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Jotunheim"
+        },
+        "worldType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Place"
+        }
+      },
+      {
+        "location": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hel_hall"
+        },
+        "locationType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Location"
+        },
+        "world": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Helheim"
+        },
+        "worldType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Place"
+        }
+      },
+      {
+        "location": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Idavoll"
+        },
+        "locationType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Location"
+        },
+        "world": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Asgard"
+        },
+        "worldType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Place"
+        }
+      },
+      {
+        "location": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dark_Peaks"
+        },
+        "locationType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Location"
+        },
+        "world": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Helheim"
+        },
+        "worldType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Place"
+        }
+      },
+      {
+        "location": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Nastrond"
+        },
+        "locationType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Location"
+        },
+        "world": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Helheim"
+        },
+        "worldType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Place"
+        }
+      },
+      {
+        "location": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Sli%C3%B0"
+        },
+        "locationType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Location"
+        },
+        "world": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Midgard"
+        },
+        "worldType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Place"
+        }
+      },
+      {
+        "location": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Urd_well"
+        },
+        "locationType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Location"
+        },
+        "world": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Asgard"
+        },
+        "worldType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Place"
+        }
+      },
+      {
+        "location": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Brimir_hall"
+        },
+        "locationType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Location"
+        },
+        "world": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Jotunheim"
+        },
+        "worldType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Place"
+        }
+      },
+      {
+        "location": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Fensalir"
+        },
+        "locationType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Location"
+        },
+        "world": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Asgard"
+        },
+        "worldType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Place"
+        }
+      },
+      {
+        "location": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Gnipahellir"
+        },
+        "locationType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Location"
+        },
+        "world": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Helheim"
+        },
+        "worldType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Place"
+        }
+      },
+      {
+        "location": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Okolnir"
+        },
+        "locationType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Location"
+        },
+        "world": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Jotunheim"
+        },
+        "worldType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Place"
+        }
+      },
+      {
+        "location": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hveralund"
+        },
+        "locationType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Location"
+        },
+        "world": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Midgard"
+        },
+        "worldType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Place"
+        }
+      },
+      {
+        "location": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Valhalla"
+        },
+        "locationType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Location"
+        },
+        "world": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Asgard"
+        },
+        "worldType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Place"
+        }
+      },
+      {
+        "location": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Wind_House"
+        },
+        "locationType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Location"
+        },
+        "world": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Asgard"
+        },
+        "worldType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Place"
+        }
+      },
+      {
+        "location": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Gimle"
+        },
+        "locationType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Location"
+        },
+        "world": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Asgard"
+        },
+        "worldType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Place"
+        }
+      },
+      {
+        "location": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases_dwelling"
+        },
+        "locationType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Place"
+        },
+        "world": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Asgard"
+        },
+        "worldType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#World"
+        }
+      },
+      {
+        "location": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases_fortress"
+        },
+        "locationType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Place"
+        },
+        "world": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Asgard"
+        },
+        "worldType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#World"
+        }
+      },
+      {
+        "location": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ironwood"
+        },
+        "locationType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Place"
+        },
+        "world": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Jotunheim"
+        },
+        "worldType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#World"
+        }
+      },
+      {
+        "location": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hel_hall"
+        },
+        "locationType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Place"
+        },
+        "world": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Helheim"
+        },
+        "worldType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#World"
+        }
+      },
+      {
+        "location": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Idavoll"
+        },
+        "locationType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Place"
+        },
+        "world": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Asgard"
+        },
+        "worldType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#World"
+        }
+      },
+      {
+        "location": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dark_Peaks"
+        },
+        "locationType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Place"
+        },
+        "world": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Helheim"
+        },
+        "worldType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#World"
+        }
+      },
+      {
+        "location": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Nastrond"
+        },
+        "locationType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Place"
+        },
+        "world": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Helheim"
+        },
+        "worldType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#World"
+        }
+      },
+      {
+        "location": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Sli%C3%B0"
+        },
+        "locationType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Place"
+        },
+        "world": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Midgard"
+        },
+        "worldType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#World"
+        }
+      },
+      {
+        "location": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Urd_well"
+        },
+        "locationType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Place"
+        },
+        "world": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Asgard"
+        },
+        "worldType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#World"
+        }
+      },
+      {
+        "location": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Brimir_hall"
+        },
+        "locationType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Place"
+        },
+        "world": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Jotunheim"
+        },
+        "worldType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#World"
+        }
+      },
+      {
+        "location": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Fensalir"
+        },
+        "locationType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Place"
+        },
+        "world": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Asgard"
+        },
+        "worldType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#World"
+        }
+      },
+      {
+        "location": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Gnipahellir"
+        },
+        "locationType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Place"
+        },
+        "world": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Helheim"
+        },
+        "worldType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#World"
+        }
+      },
+      {
+        "location": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Okolnir"
+        },
+        "locationType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Place"
+        },
+        "world": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Jotunheim"
+        },
+        "worldType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#World"
+        }
+      },
+      {
+        "location": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hveralund"
+        },
+        "locationType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Place"
+        },
+        "world": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Midgard"
+        },
+        "worldType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#World"
+        }
+      },
+      {
+        "location": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Valhalla"
+        },
+        "locationType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Place"
+        },
+        "world": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Asgard"
+        },
+        "worldType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#World"
+        }
+      },
+      {
+        "location": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Wind_House"
+        },
+        "locationType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Place"
+        },
+        "world": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Asgard"
+        },
+        "worldType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#World"
+        }
+      },
+      {
+        "location": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Gimle"
+        },
+        "locationType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Place"
+        },
+        "world": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Asgard"
+        },
+        "worldType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#World"
+        }
+      },
+      {
+        "location": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases_dwelling"
+        },
+        "locationType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Place"
+        },
+        "world": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Asgard"
+        },
+        "worldType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Place"
+        }
+      },
+      {
+        "location": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases_fortress"
+        },
+        "locationType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Place"
+        },
+        "world": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Asgard"
+        },
+        "worldType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Place"
+        }
+      },
+      {
+        "location": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ironwood"
+        },
+        "locationType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Place"
+        },
+        "world": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Jotunheim"
+        },
+        "worldType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Place"
+        }
+      },
+      {
+        "location": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hel_hall"
+        },
+        "locationType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Place"
+        },
+        "world": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Helheim"
+        },
+        "worldType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Place"
+        }
+      },
+      {
+        "location": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Idavoll"
+        },
+        "locationType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Place"
+        },
+        "world": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Asgard"
+        },
+        "worldType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Place"
+        }
+      },
+      {
+        "location": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dark_Peaks"
+        },
+        "locationType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Place"
+        },
+        "world": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Helheim"
+        },
+        "worldType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Place"
+        }
+      },
+      {
+        "location": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Nastrond"
+        },
+        "locationType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Place"
+        },
+        "world": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Helheim"
+        },
+        "worldType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Place"
+        }
+      },
+      {
+        "location": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Sli%C3%B0"
+        },
+        "locationType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Place"
+        },
+        "world": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Midgard"
+        },
+        "worldType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Place"
+        }
+      },
+      {
+        "location": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Urd_well"
+        },
+        "locationType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Place"
+        },
+        "world": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Asgard"
+        },
+        "worldType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Place"
+        }
+      },
+      {
+        "location": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Brimir_hall"
+        },
+        "locationType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Place"
+        },
+        "world": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Jotunheim"
+        },
+        "worldType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Place"
+        }
+      },
+      {
+        "location": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Fensalir"
+        },
+        "locationType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Place"
+        },
+        "world": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Asgard"
+        },
+        "worldType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Place"
+        }
+      },
+      {
+        "location": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Gnipahellir"
+        },
+        "locationType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Place"
+        },
+        "world": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Helheim"
+        },
+        "worldType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Place"
+        }
+      },
+      {
+        "location": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Okolnir"
+        },
+        "locationType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Place"
+        },
+        "world": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Jotunheim"
+        },
+        "worldType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Place"
+        }
+      },
+      {
+        "location": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hveralund"
+        },
+        "locationType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Place"
+        },
+        "world": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Midgard"
+        },
+        "worldType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Place"
+        }
+      },
+      {
+        "location": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Valhalla"
+        },
+        "locationType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Place"
+        },
+        "world": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Asgard"
+        },
+        "worldType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Place"
+        }
+      },
+      {
+        "location": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Wind_House"
+        },
+        "locationType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Place"
+        },
+        "world": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Asgard"
+        },
+        "worldType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Place"
+        }
+      },
+      {
+        "location": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Gimle"
+        },
+        "locationType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Place"
+        },
+        "world": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Asgard"
+        },
+        "worldType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Place"
+        }
+      }
+    ]
+  }
+}

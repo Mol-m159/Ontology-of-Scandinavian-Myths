@@ -1,0 +1,1068 @@
+{
+  "head": {
+    "vars": [
+      "creature",
+      "creatureType",
+      "appearance",
+      "abilities"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ai"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "карлик"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Altiov"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "карлик"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Alv"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "карлик"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#An"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "карлик"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Anar"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "карлик"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Andvari"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "карлик"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Aurvang"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "карлик"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Austri"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "карлик"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Bavor"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "карлик"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Bivor"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "карлик"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Bombur"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "карлик"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dolgthrasir"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "карлик"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dori"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "карлик"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Draupnir"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "карлик"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Durin"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "карлик"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Duv"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "карлик"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Eggder"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "великан/пастух"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Eikinskjaldi"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "карлик"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Fili"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "карлик"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Finn"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "карлик"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Fjalar"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "карлик"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Fjalar_rooster"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "петух"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Frar"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "карлик"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Freg"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "карлик"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Frosti"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "карлик"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Fundin"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "карлик"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Gandalf"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "карлик"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Geirskogul"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "валькирия"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_1"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "великанша"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_2"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "великанша"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_3"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "великанша"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ginnar"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "карлик"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Gloi"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "карлик"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Gondul"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "валькирия"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Gullinkambi"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "петух"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Gunn"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "валькирия"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hanar"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "карлик"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Har"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "карлик"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Haugspori"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "карлик"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hefti"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "карлик"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hel_rooster"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "петух"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hild"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "валькирия"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hlevang"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "карлик"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hornbori"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "карлик"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hrym"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "великан"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ingvi"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "карлик"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Jari"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "карлик"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Kili"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "карлик"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Lit"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "карлик"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Loni"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "карлик"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Mjodvitnir"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "карлик"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Motsognir"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "карлик"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Muspell"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "огненный великан"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Nali"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "карлик"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Nar"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "карлик"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Nidhogg"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "дракон"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Nidi"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "карлик"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Nii"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "карлик"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Nordri"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "карлик"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Nori"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "карлик"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Nyrad"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "карлик"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ori"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "карлик"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Radsvinn"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "карлик"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Regin"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "карлик"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Skafinn"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "карлик"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Skirvir"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "карлик"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Skogul"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "валькирия"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Skuld"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "валькирия"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Skuld"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "норна"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Sudri"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "карлик"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Svior"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "карлик"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Thekk"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "карлик"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Thorin"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "карлик"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Thrain"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "карлик"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Thror"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "карлик"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Urd"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "норна"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Veig"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "карлик"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Verdandi"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "норна"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vestri"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "карлик"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vili_dwarf"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "карлик"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vindalf"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "карлик"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Virvir"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "карлик"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vit"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "карлик"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Beli"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "великан"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Byleist"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "ётун"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dvalin"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "карлик"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Garm"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "пёс/волк"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Fenrir"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "волк"
+        },
+        "abilities": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "проглотит солнце; вырвется из привязи перед гибелью богов"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Lovar"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "карлик"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Old_woman"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "ведьма/великанша"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Surtr"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "огненный великан"
+        },
+        "abilities": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "правит огнём; губит ветви (огонь)"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Troll_SunStealer"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "тролль"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ymir"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "великан, первосущество"
+        },
+        "appearance": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "огромный великан"
+        },
+        "abilities": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "его тело послужило материалом для создания мира"
+        }
+      },
+      {
+        "creature": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Jormungandr"
+        },
+        "creatureType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "мировой змей"
+        }
+      }
+    ]
+  }
+}

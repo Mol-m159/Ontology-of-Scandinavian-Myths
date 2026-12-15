@@ -1,0 +1,2505 @@
+{
+  "head": {
+    "vars": [
+      "character1",
+      "character2",
+      "event"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ask"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Embla"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_First_Humans"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ask"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Honir"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_First_Humans"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ask"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Lodur"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_First_Humans"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ask"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_First_Humans"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Embla"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ask"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_First_Humans"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Embla"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Honir"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_First_Humans"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Embla"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Lodur"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_First_Humans"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Embla"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_First_Humans"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Honir"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ask"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_First_Humans"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Honir"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Embla"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_First_Humans"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Honir"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Lodur"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_First_Humans"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Honir"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_First_Humans"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Lodur"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ask"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_First_Humans"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Lodur"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Embla"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_First_Humans"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Lodur"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Honir"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_First_Humans"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Lodur"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_First_Humans"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ask"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_First_Humans"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Embla"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_First_Humans"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Honir"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_First_Humans"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Lodur"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_First_Humans"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Einherjar"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Gullinkambi"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Gullinkambi_Crow"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Einherjar"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hel_rooster"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Gullinkambi_Crow"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Gullinkambi"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Einherjar"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Gullinkambi_Crow"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Gullinkambi"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hel_rooster"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Gullinkambi_Crow"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hel_rooster"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Einherjar"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Gullinkambi_Crow"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hel_rooster"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Gullinkambi"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Gullinkambi_Crow"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_1"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_2"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_GoldenAge"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_1"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_3"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_GoldenAge"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_1"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_GoldenAge"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_2"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_1"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_GoldenAge"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_2"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_3"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_GoldenAge"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_2"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_GoldenAge"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_3"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_1"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_GoldenAge"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_3"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_2"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_GoldenAge"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_3"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_GoldenAge"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_1"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_GoldenAge"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_2"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_GoldenAge"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_3"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_GoldenAge"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Honir"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#World_Ruler"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_New_World"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Honir"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Baldr_Hod_sons"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_New_World"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#World_Ruler"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Honir"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_New_World"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#World_Ruler"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Baldr_Hod_sons"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_New_World"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Baldr_Hod_sons"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Honir"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_New_World"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Baldr_Hod_sons"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#World_Ruler"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_New_World"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hrym"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giants"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Ragnarok_Battle"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hrym"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Muspell"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Ragnarok_Battle"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hrym"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Byleist"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Ragnarok_Battle"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hrym"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Loki"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Ragnarok_Battle"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hrym"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Fenrir"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Ragnarok_Battle"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hrym"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Surtr"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Ragnarok_Battle"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hrym"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Jormungandr"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Ragnarok_Battle"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giants"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hrym"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Ragnarok_Battle"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giants"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Muspell"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Ragnarok_Battle"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giants"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Byleist"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Ragnarok_Battle"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giants"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Loki"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Ragnarok_Battle"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giants"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Fenrir"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Ragnarok_Battle"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giants"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Surtr"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Ragnarok_Battle"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giants"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Jormungandr"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Ragnarok_Battle"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Muspell"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hrym"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Ragnarok_Battle"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Muspell"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giants"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Ragnarok_Battle"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Muspell"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Byleist"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Ragnarok_Battle"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Muspell"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Loki"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Ragnarok_Battle"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Muspell"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Fenrir"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Ragnarok_Battle"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Muspell"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Surtr"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Ragnarok_Battle"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Muspell"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Jormungandr"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Ragnarok_Battle"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Byleist"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hrym"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Ragnarok_Battle"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Byleist"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giants"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Ragnarok_Battle"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Byleist"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Muspell"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Ragnarok_Battle"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Byleist"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Loki"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Ragnarok_Battle"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Byleist"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Fenrir"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Ragnarok_Battle"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Byleist"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Surtr"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Ragnarok_Battle"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Byleist"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Jormungandr"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Ragnarok_Battle"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Loki"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hrym"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Ragnarok_Battle"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Loki"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giants"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Ragnarok_Battle"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Loki"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Muspell"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Ragnarok_Battle"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Loki"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Byleist"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Ragnarok_Battle"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Loki"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Fenrir"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Ragnarok_Battle"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Loki"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Surtr"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Ragnarok_Battle"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Loki"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Jormungandr"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Ragnarok_Battle"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Fenrir"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hrym"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Ragnarok_Battle"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Fenrir"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giants"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Ragnarok_Battle"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Fenrir"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Muspell"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Ragnarok_Battle"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Fenrir"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Byleist"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Ragnarok_Battle"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Fenrir"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Loki"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Ragnarok_Battle"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Fenrir"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Surtr"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Ragnarok_Battle"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Fenrir"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Jormungandr"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Ragnarok_Battle"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Surtr"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hrym"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Ragnarok_Battle"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Surtr"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giants"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Ragnarok_Battle"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Surtr"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Muspell"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Ragnarok_Battle"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Surtr"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Byleist"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Ragnarok_Battle"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Surtr"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Loki"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Ragnarok_Battle"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Surtr"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Fenrir"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Ragnarok_Battle"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Surtr"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Jormungandr"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Ragnarok_Battle"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Jormungandr"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hrym"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Ragnarok_Battle"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Jormungandr"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giants"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Ragnarok_Battle"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Jormungandr"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Muspell"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Ragnarok_Battle"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Jormungandr"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Byleist"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Ragnarok_Battle"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Jormungandr"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Loki"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Ragnarok_Battle"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Jormungandr"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Fenrir"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Ragnarok_Battle"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Jormungandr"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Surtr"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Ragnarok_Battle"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Nidhogg"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Volva"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Nidhogg_Flight"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Volva"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Nidhogg"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Nidhogg_Flight"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Skuld"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Urd"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Norns_Emerge"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Skuld"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Verdandi"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Norns_Emerge"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Urd"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Skuld"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Norns_Emerge"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Urd"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Verdandi"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Norns_Emerge"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Verdandi"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Skuld"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Norns_Emerge"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Verdandi"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Urd"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Norns_Emerge"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Gullveig"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Heid"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_First_War"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Gullveig"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_First_War"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Heid"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Gullveig"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_First_War"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Heid"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_First_War"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Gullveig"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_First_War"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Heid"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_First_War"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Garm"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Fenrir"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Garm_Bark"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Fenrir"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Garm"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Garm_Bark"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Mimirs_children"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Mimir"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Heimdall_Trumpet"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Mimirs_children"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Heimdall"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Heimdall_Trumpet"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Mimirs_children"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Heimdall_Trumpet"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Mimir"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Mimirs_children"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Heimdall_Trumpet"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Mimir"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Heimdall"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Heimdall_Trumpet"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Mimir"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Heimdall_Trumpet"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Heimdall"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Mimirs_children"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Heimdall_Trumpet"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Heimdall"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Mimir"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Heimdall_Trumpet"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Heimdall"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Heimdall_Trumpet"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Mimirs_children"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Heimdall_Trumpet"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Mimir"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Heimdall_Trumpet"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Heimdall"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Heimdall_Trumpet"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Fenrir"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Old_woman"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Fenrir_Birth"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Fenrir"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Troll_SunStealer"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Fenrir_Birth"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Old_woman"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Fenrir"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Fenrir_Birth"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Old_woman"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Troll_SunStealer"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Fenrir_Birth"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Troll_SunStealer"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Fenrir"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Fenrir_Birth"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Troll_SunStealer"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Old_woman"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Fenrir_Birth"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Loki"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Sigyn"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Loki_Punishment"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Loki"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vali"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Loki_Punishment"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Sigyn"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Loki"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Loki_Punishment"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Sigyn"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vali"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Loki_Punishment"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vali"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Loki"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Loki_Punishment"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vali"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Sigyn"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Loki_Punishment"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ve"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vili"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Creation_Midgard"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ve"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Creation_Midgard"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vili"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ve"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Creation_Midgard"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vili"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Creation_Midgard"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ve"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Creation_Midgard"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vili"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Creation_Midgard"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Volva"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Volva_Divination"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Volva"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Volva_Divination"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Ases_Reunion"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Ases_Reunion"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Baldr"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Baldr_Return"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hod"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Baldr_Return"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Baldr"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Baldr_Return"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Baldr"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hod"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Baldr_Return"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hod"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Baldr_Return"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hod"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Baldr"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Baldr_Return"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Loki"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Baldr"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Baldr_Death"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Loki"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hod"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Baldr_Death"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Loki"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Frigg"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Baldr_Death"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Baldr"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Loki"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Baldr_Death"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Baldr"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hod"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Baldr_Death"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Baldr"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Frigg"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Baldr_Death"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hod"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Loki"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Baldr_Death"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hod"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Baldr"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Baldr_Death"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hod"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Frigg"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Baldr_Death"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Frigg"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Loki"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Baldr_Death"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Frigg"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Baldr"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Baldr_Death"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Frigg"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hod"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Baldr_Death"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hod"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vali"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Vali_Revenge"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vali"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hod"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Vali_Revenge"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Fenrir"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Odin_Death"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Fenrir"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vidar"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Odin_Death"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Fenrir"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Odin_Death"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vidar"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Odin_Death"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vidar"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Fenrir"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Odin_Death"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vidar"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Odin_Death"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Thor"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Jormungandr"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Thor_Death"
+        }
+      },
+      {
+        "character1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Jormungandr"
+        },
+        "character2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Thor"
+        },
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Thor_Death"
+        }
+      }
+    ]
+  }
+}

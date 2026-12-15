@@ -1,0 +1,665 @@
+{
+  "head": {
+    "vars": [
+      "event",
+      "eventType",
+      "timePeriod",
+      "significance"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_First_Humans"
+        },
+        "eventType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "космогоническое событие"
+        },
+        "timePeriod": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "начало времён"
+        },
+        "significance": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "создание первых людей"
+        }
+      },
+      {
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Gullinkambi_Crow"
+        },
+        "eventType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "предзнаменование"
+        },
+        "timePeriod": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "перед гибелью богов"
+        },
+        "significance": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "сигнал начала Рагнарёка"
+        }
+      },
+      {
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Dwarfs_Clay"
+        },
+        "eventType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "космогоническое событие"
+        },
+        "timePeriod": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "начало времён"
+        },
+        "significance": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "создание подобий людей"
+        }
+      },
+      {
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Dwarfs_Naming"
+        },
+        "eventType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "космогоническое событие"
+        },
+        "timePeriod": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "начало времён"
+        },
+        "significance": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "установление имён племени карликов"
+        }
+      },
+      {
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Moral_Decay"
+        },
+        "eventType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "эсхатологическое событие"
+        },
+        "timePeriod": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "перед гибелью богов"
+        },
+        "significance": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "описание морального разложения, предшествующего Рагнарёку (усматривают христианское влияние)"
+        }
+      },
+      {
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Time_Ordering"
+        },
+        "eventType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "космогоническое событие"
+        },
+        "timePeriod": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "начало времён"
+        },
+        "significance": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "установление счёта времени"
+        }
+      },
+      {
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_GoldenAge"
+        },
+        "eventType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "эпоха/событие"
+        },
+        "timePeriod": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "после создания Мидгарда, до появления великанш"
+        },
+        "significance": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "эпоха изобилия и невинности богов, закончившаяся с приходом великанш"
+        }
+      },
+      {
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_New_World"
+        },
+        "eventType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "космогоническое событие"
+        },
+        "timePeriod": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "после Рагнарёка"
+        },
+        "significance": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "второе рождение мира, торжество мира и справедливости"
+        }
+      },
+      {
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Ragnarok_Battle"
+        },
+        "eventType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "эсхатологическая битва"
+        },
+        "timePeriod": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "гибель богов"
+        },
+        "significance": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "финальная битва, гибель мира"
+        }
+      },
+      {
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Nidhogg_Flight"
+        },
+        "eventType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "финальное событие"
+        },
+        "timePeriod": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "конец прорицания"
+        },
+        "significance": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "завершение прорицания, исчезновение вёльвы"
+        }
+      },
+      {
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Norns_Emerge"
+        },
+        "eventType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "космогоническое событие"
+        },
+        "timePeriod": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "начало времён"
+        },
+        "significance": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "установление судеб"
+        }
+      },
+      {
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Gods_Council_War"
+        },
+        "eventType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "совещание богов"
+        },
+        "timePeriod": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "дни первой войны"
+        },
+        "significance": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "попытка урегулировать конфликт"
+        }
+      },
+      {
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_First_War"
+        },
+        "eventType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "война"
+        },
+        "timePeriod": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "дни первой войны"
+        },
+        "significance": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "первая война в мире, между асами и ванами"
+        }
+      },
+      {
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_World_Rebirth"
+        },
+        "eventType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "космогоническое событие"
+        },
+        "timePeriod": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "после Рагнарёка"
+        },
+        "significance": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "новое рождение мира"
+        }
+      },
+      {
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Garm_Bark"
+        },
+        "eventType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "предзнаменование"
+        },
+        "timePeriod": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "перед гибелью богов"
+        },
+        "significance": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "освобождение Фенрира"
+        }
+      },
+      {
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Heimdall_Trumpet"
+        },
+        "eventType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "эсхатологическое событие"
+        },
+        "timePeriod": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "начало гибели богов"
+        },
+        "significance": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "возвещение конца"
+        }
+      },
+      {
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Fenrir_Birth"
+        },
+        "eventType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "космогоническое/эсхатологическое событие"
+        },
+        "timePeriod": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "до гибели богов"
+        },
+        "significance": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "появление чудовищ, ведущих к гибели богов"
+        }
+      },
+      {
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Loki_Punishment"
+        },
+        "eventType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "наказание"
+        },
+        "timePeriod": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "после смерти Бальдра"
+        },
+        "significance": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "наказание виновника гибели Бальдра"
+        }
+      },
+      {
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_World_Burning"
+        },
+        "eventType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "эсхатологическое событие"
+        },
+        "timePeriod": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "Рагнарёк"
+        },
+        "significance": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "уничтожение мира огнём"
+        }
+      },
+      {
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Creation_Midgard"
+        },
+        "eventType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "космогоническое событие"
+        },
+        "timePeriod": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "начало времён"
+        },
+        "significance": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "создание обитаемого мира людей"
+        }
+      },
+      {
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Volva_Divination"
+        },
+        "eventType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "прорицание"
+        },
+        "timePeriod": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "до начала повествования"
+        },
+        "significance": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "получение Одином прорицания"
+        }
+      },
+      {
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Ases_Reunion"
+        },
+        "eventType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "событие после гибели мира"
+        },
+        "timePeriod": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "после Рагнарёка"
+        },
+        "significance": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "возрождение мира и памяти богов"
+        }
+      },
+      {
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Baldr_Return"
+        },
+        "eventType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "событие после гибели мира"
+        },
+        "timePeriod": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "после Рагнарёка"
+        },
+        "significance": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "возвращение светлого бога, торжество мира и справедливости"
+        }
+      },
+      {
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_DwarfsCreation"
+        },
+        "eventType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "космогоническое событие"
+        },
+        "timePeriod": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "начало времён"
+        },
+        "significance": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "создание племени карликов"
+        }
+      },
+      {
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Gods_Council_Fortress"
+        },
+        "eventType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "совещание богов"
+        },
+        "timePeriod": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "после первой войны"
+        },
+        "significance": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "выявление нарушителя клятв"
+        }
+      },
+      {
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Thor_Battle"
+        },
+        "eventType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "битва"
+        },
+        "timePeriod": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "после совещания богов"
+        },
+        "significance": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "наказание за нарушение клятв"
+        }
+      },
+      {
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Yggdrasil_Tremble"
+        },
+        "eventType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "эсхатологическое событие"
+        },
+        "timePeriod": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "начало гибели богов"
+        },
+        "significance": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "освобождение Фенрира/турса"
+        }
+      },
+      {
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Baldr_Death"
+        },
+        "eventType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "смерть бога"
+        },
+        "timePeriod": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "до гибели богов"
+        },
+        "significance": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "гибель светлого бога, первая вестница Рагнарёка"
+        }
+      },
+      {
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Vali_Revenge"
+        },
+        "eventType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "месть"
+        },
+        "timePeriod": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "вскоре после смерти Бальдра"
+        },
+        "significance": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "отмщение за Бальдра"
+        }
+      },
+      {
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Odin_Death"
+        },
+        "eventType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "смерть бога"
+        },
+        "timePeriod": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "Рагнарёк"
+        },
+        "significance": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "гибель верховного бога"
+        }
+      },
+      {
+        "event": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Thor_Death"
+        },
+        "eventType": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "смерть бога"
+        },
+        "timePeriod": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "Рагнарёк"
+        },
+        "significance": {
+          "type": "literal",
+          "xml:lang": "ru",
+          "value": "гибель Тора и Ёрмунганда"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,2729 @@
+{
+  "head": {
+    "vars": [
+      "entity",
+      "relation",
+      "myth"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ai"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dvalin_troop"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dwarfs"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Alfs"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Altiov"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Alv"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#An"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Anar"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Andvari"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases_dwelling"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases_fortress"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ask"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_First_Humans"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Aurvang"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Austri"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Bavor"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Bivor"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Bombur"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dolgthrasir"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dori"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Draupnir"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Durin"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Duv"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Eggder"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ironwood"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Eikinskjaldi"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Einherjar"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Gullinkambi_Crow"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Embla"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Dwarfs_Clay"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Dwarfs_Naming"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Moral_Decay"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Time_Ordering"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_GoldenAge"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Fili"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Finn"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Fjalar"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Fjalar_rooster"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Frar"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Freg"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Frosti"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Fundin"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Gandalf"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Geirskogul"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Valkyries"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_1"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_2"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_3"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ginnar"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Gloi"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Gondul"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Gotar"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Gullinkambi"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Gunn"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hanar"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Har"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Haugspori"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hefti"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hel_rooster"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hel_hall"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hild"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hlevang"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Honir"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_New_World"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hornbori"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hrym"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giants"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Ragnarok_Battle"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Idavoll"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ingvi"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Jari"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Kili"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Lit"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Lodur"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Loni"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Mimir_well"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Mjodvitnir"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Motsognir"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Muspell"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Muspelheim"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Nali"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Nar"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Nidhogg"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dark_Peaks"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Nastrond"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Nidhogg_Flight"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Nidi"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Nii"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Nordri"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Nori"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Nyrad"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ori"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Radsvinn"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Regin"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Skafinn"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Skirvir"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Skogul"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Skuld"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Norns"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Norns_Emerge"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Sli%C3%B0"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Midgard"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Sudri"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Svior"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Thekk"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Thorin"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Thrain"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Thror"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Urd"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Urd_well"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Veig"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Verdandi"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vestri"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vili_dwarf"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vindalf"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Virvir"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vit"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#World_Ruler"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Yggdrasil"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Beli"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Frey"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Brimir_hall"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Jotunheim"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Byleist"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Loki"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Helheim"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Dvalin"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Gods_Council_War"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_First_War"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_World_Rebirth"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Fensalir"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Fjorgyn"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Thor"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Garm"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Gnipahellir"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Garm_Bark"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Fenrir"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Gjallarhorn"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Gullveig"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Heid"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Gungnir"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Lovar"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Mimirs_children"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Heimdall_Trumpet"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Mimir"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Naglfar"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Nidavellir"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Okolnir"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Old_woman"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Fenrir_Birth"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#People"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Heimdall"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Sigyn"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hveralund"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Loki_Punishment"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Surtr"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_World_Burning"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Troll_SunStealer"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Valhalla"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ve"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Bor"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Creation_Midgard"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vili"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Volva"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Volva_Divination"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Wind_House"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ymir"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Baldr_Hod_sons"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Baldr"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hod"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Ases_Reunion"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Baldr_Return"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_DwarfsCreation"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Gods_Council_Fortress"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Thor_Battle"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Yggdrasil_Tremble"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vanes"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Frigg"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Baldr_Death"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Gimle"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vali"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Vali_Revenge"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vidar"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Odin_Death"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event_Thor_Death"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Jormungandr"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hrolf_Kraki"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hrolf_Kraki_Saga"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Skofnung"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hrolf_Kraki_Saga"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Sigurd"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Sigurd_and_Fafnir"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Gram"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "appearsIn"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Sigurd_and_Fafnir"
+        }
+      },
+      {
+        "entity": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Source_Edda_1975"
+        },
+        "relation": {
+          "type": "literal",
+          "value": "describes"
+        },
+        "myth": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Voluspa"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,253 @@
+@prefix : <http://example.org/norse-mythology#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+
+
+:Voluspa a :Myth ;
+    :name "Прорицание вёльвы"@ru ;
+    :description "Самая знаменитая песнь «Старшей Эдды», содержащая картину истории мира от сотворения до гибели богов и второго рождения."@ru ;
+    :narrative "Песнь вложена в уста вёльвы, которая вещает по просьбе Одина. Она рассказывает о прошлом (сотворение мира, золотой век) и о будущем (гибель богов и возрождение мира)."@ru ;
+    :theme "космогония и эсхатология"@ru.
+
+
+
+:Source_Edda_1975 a :Source ;
+    :name "Беовульф. Старшая Эдда. Песнь о Нибелунгах"@ru ;
+    :description "Издание в серии «Библиотека всемирной литературы», т. 9. Перевод А. И. Корсуна, примечания М. И. Стеблин-Каменского."@ru ;
+    :author "А. И. Корсун (перевод), М. И. Стеблин-Каменский (примечания)"@ru ;
+    :sourceType "книга"@ru ;
+    :language "ru"^^xsd:language ;
+    :publicationDate "1975"^^xsd:gYear;
+    :describes :Voluspa .
+
+
+
+
+:Odin a :Deity ;
+    :name "Один"@ru ;
+    :description "Верховный бог скандинавского пантеона, сын Бора, брат Вили и Ве. Бог мудрости, войны, поэзии и смерти."@ru ;
+    :gender "мужской"@ru ;
+    :origin "сын Бора"@ru ;
+    :aliases "Всеотец"@ru ;
+    :domain "мудрость, война, поэзия, смерть"@ru ;
+    :symbols "копьё Гунгнир, вороны Хугин и Мунин, волки Гери и Фреки"@ru ;
+    :powers "всеведение, способность к перевоплощению, власть над валькириями"@ru ;
+    :appearsIn :Voluspa ;
+    :memberOf :Ases ;
+    :owns :Gungnir ;
+    :participatesIn :Event_Creation_Midgard, :Event_GoldenAge, :Event_DwarfsCreation ;
+    :relatedTo :Heimdall, :Ymir, :Volva .
+
+:Heimdall a :Deity ;
+    :name "Хеймдалль"@ru ;
+    :description "Страж богов, «светлейший из асов». Родился от девяти матерей. Перед гибелью богов затрубит в свой рог."@ru ;
+    :gender "мужской"@ru ;
+    :origin "рождён от девяти матерей"@ru ;
+    :domain "стража, бдение"@ru ;
+    :symbols "рог Гьяллархорн"@ru ;
+    :powers "необычайно острые зрение и слух, не нуждается во сне"@ru ;
+    :appearsIn :Voluspa ;
+    :memberOf :Ases ;
+    :owns :Gjallarhorn ;
+    :relatedTo :Odin, :People .
+
+:Bor a :Deity ;
+    :name "Бор"@ru ;
+    :description "Отец Одина, Вили и Ве. Один из первых богов."@ru ;
+    :gender "мужской"@ru ;
+    :appearsIn :Voluspa ;
+    :memberOf :Ases ;
+    :parentOf :Odin, :Vili, :Ve .
+
+:Vili a :Deity ;
+    :name "Вили"@ru ;
+    :description "Брат Одина, сын Бора. Участвовал вместе с Одином и Ве в создании Мидгарда."@ru ;
+    :gender "мужской"@ru ;
+    :origin "сын Бора"@ru ;
+    :appearsIn :Voluspa ;
+    :memberOf :Ases ;
+    :participatesIn :Event_Creation_Midgard .
+
+:Ve a :Deity ;
+    :name "Ве"@ru ;
+    :description "Брат Одина, сын Бора. Участвовал вместе с Одином и Вили в создании Мидгарда."@ru ;
+    :gender "мужской"@ru ;
+    :origin "сын Бора"@ru ;
+    :appearsIn :Voluspa ;
+    :memberOf :Ases ;
+    :participatesIn :Event_Creation_Midgard .
+
+
+:Volva a :Character ;
+    :name "Вёльва"@ru ;
+    :description "Прорицательница, колдунья. От её лица ведётся повествование в «Прорицании вёльвы». Она вещает, выполняя просьбу Одина."@ru ;
+    :gender "женский"@ru ;
+    :origin "великанского рода (породили её великаны)"@ru ;
+    :aliases "прорицательница, колдунья"@ru ;
+    :appearsIn :Voluspa ;
+    :relatedTo :Odin .
+
+
+
+
+:Ymir a :Creature ;
+    :name "Имир"@ru ;
+    :description "Древнейший из великанов, первосущество. Из его тела был создан мир. Отождествляется с Бримиром и, возможно, Блаином."@ru ;
+    :gender "мужской"@ru ;
+    :origin "рождён до века"@ru ;
+    :creatureType "великан, первосущество"@ru ;
+    :appearance "огромный великан"@ru ;
+    :abilities "его тело послужило материалом для создания мира"@ru ;
+    :aliases "Бримир, Блаин"@ru ;
+    :appearsIn :Voluspa ;
+    :relatedTo :Odin .
+
+:Giantess_1 a :Creature ;
+    :name "Великанша (первая)"@ru ;
+    :description "Одна из трёх могучих дев из Ётунхейма, явившихся в золотой век. Точная идентификация неясна."@ru ;
+    :gender "женский"@ru ;
+    :creatureType "великанша"@ru ;
+    :origin "Ётунхейм"@ru ;
+    :appearsIn :Voluspa ;
+    :memberOf :Giantesses ;
+    :participatesIn :Event_GoldenAge .
+
+:Giantess_2 a :Creature ;
+    :name "Великанша (вторая)"@ru ;
+    :description "Одна из трёх могучих дев из Ётунхейма."@ru ;
+    :gender "женский"@ru ;
+    :creatureType "великанша"@ru ;
+    :origin "Ётунхейм"@ru ;
+    :appearsIn :Voluspa ;
+    :memberOf :Giantesses ;
+    :participatesIn :Event_GoldenAge .
+
+:Giantess_3 a :Creature ;
+    :name "Великанша (третья)"@ru ;
+    :description "Одна из трёх могучих дев из Ётунхейма."@ru ;
+    :gender "женский"@ru ;
+    :creatureType "великанша"@ru ;
+    :origin "Ётунхейм"@ru ;
+    :appearsIn :Voluspa ;
+    :memberOf :Giantesses ;
+    :participatesIn :Event_GoldenAge .
+
+
+
+:Ases a :Group ;
+    :name "Асы"@ru ;
+    :description "Группа богов скандинавского пантеона, к которой принадлежат Один, Хеймдалль, Бор, Вили, Ве и др."@ru ;
+    :groupType "божественная группа"@ru ;
+    :purpose "управление миром и его устройство"@ru ;
+    :appearsIn :Voluspa ;
+    :opposes :Giantesses .
+
+:Dwarfs a :Group ;
+    :name "Карлики (цверги)"@ru ;
+    :description "Племя карликов, созданное богами из крови Бримира и кости Блаина."@ru ;
+    :groupType "мифологический народ"@ru ;
+    :purpose "создание и владение сокровищами"@ru ;
+    :appearsIn :Voluspa .
+
+:Giantesses a :Group ;
+    :name "Три великанши"@ru ;
+    :description "Могучие девы из Ётунхейма, явившиеся в золотой век. Неясно, кто они, но, видимо, это не три норны."@ru ;
+    :groupType "группа великанш"@ru ;
+    :purpose "неизвестно (нарушение золотого века)"@ru ;
+    :appearsIn :Voluspa ;
+    :opposes :Ases .
+
+:People a :Group ;
+    :name "Люди (дети Хеймдалля)"@ru ;
+    :description "Люди, называемые детьми Хеймдалля."@ru ;
+    :groupType "народ"@ru ;
+    :purpose "население Мидгарда"@ru ;
+    :appearsIn :Voluspa ;
+    :relatedTo :Heimdall .
+
+
+
+:Midgard a :World ;
+    :name "Мидгард"@ru ;
+    :description "Мир, обитаемый людьми. Буквально — «средняя ограда, среднее огороженное пространство»."@ru ;
+    :cosmologicalRole "срединный мир, обитель людей"@ru ;
+    :characteristics "создан сынами Бора; ограждён от внешних сил"@ru ;
+    :appearsIn :Voluspa .
+
+:Jotunheim a :World ;
+    :name "Ётунхейм"@ru ;
+    :description "Жилище или страна великанов (ётунов)."@ru ;
+    :cosmologicalRole "мир великанов"@ru ;
+    :characteristics "находится за пределами Мидгарда"@ru ;
+    :appearsIn :Voluspa .
+
+:Idavoll a :Location ;
+    :name "Идавёлль-поле"@ru ;
+    :description "Поле, где встретились асы и начали строить капища, ковать сокровища и создавать орудия."@ru ;
+    :locationType "поле, место собраний богов"@ru ;
+    :geographicalDescription "луговое пространство, место встреч асов"@ru ;
+    :appearsIn :Voluspa .
+
+:Yggdrasil a :Place ;
+    :name "Иггдрасиль"@ru ;
+    :description "Мировое древо, ясень. Буквально — «конь Одина». Его ветви раскинуты над всем миром и кладут ему предел в пространстве. Один повесился на этом древе, чтобы приобрести тайные знания."@ru ;
+    :appearsIn :Voluspa .
+
+
+:Gungnir a :Weapon ;
+    :name "Гунгнир"@ru ;
+    :description "Копьё Одина."@ru ;
+    :artifactType "копьё"@ru ;
+    :material "не указан"@ru ;
+    :properties "символ власти Одина"@ru ;
+    :weaponType "копьё"@ru ;
+    :specialAbilities "не указаны в тексте"@ru ;
+    :appearsIn :Voluspa .
+
+:Gjallarhorn a :Artifact ;
+    :name "Гьяллархорн"@ru ;
+    :description "Рог Хеймдалля, в который он затрубит перед гибелью богов."@ru ;
+    :artifactType "рог"@ru ;
+    :material "не указан"@ru ;
+    :properties "звук рога возвещает начало Рагнарёка"@ru ;
+    :appearsIn :Voluspa .
+
+
+:Event_Creation_Midgard a :Event ;
+    :name "Создание Мидгарда"@ru ;
+    :description "Сыны Бора (Один, Вили, Ве) создали великолепный Мидгард, подняли землю, после чего солнце с юга осветило камни и на земле выросли зелёные травы."@ru ;
+    :eventType "космогоническое событие"@ru ;
+    :timePeriod "начало времён"@ru ;
+    :significance "создание обитаемого мира людей"@ru ;
+    :appearsIn :Voluspa.
+
+:Event_Time_Ordering a :Event ;
+    :name "Упорядочение времени"@ru ;
+    :description "Боги сели на троны могущества и стали совещаться; назвали ночь и дали прозвища её отпрыскам — вечеру, утру и середине дня, чтобы исчислять время."@ru ;
+    :eventType "космогоническое событие"@ru ;
+    :timePeriod "начало времён"@ru ;
+    :significance "установление счёта времени"@ru ;
+    :appearsIn :Voluspa ;
+    :causes :Event_GoldenAge .
+
+:Event_GoldenAge a :Event ;
+    :name "Золотой век"@ru ;
+    :description "Асы встретились на Идавёлль-поле, строили капища, ковали сокровища, создали клещи и орудия. На лугу веселились, играли в тавлеи, всё у них было только из золота — пока не явились три великанши из Ётунхейма."@ru ;
+    :eventType "эпоха/событие"@ru ;
+    :timePeriod "после создания Мидгарда, до появления великанш"@ru ;
+    :significance "эпоха изобилия и невинности богов, закончившаяся с приходом великанш"@ru ;
+    :appearsIn :Voluspa ;
+    :causes :Event_DwarfsCreation .
+
+:Event_DwarfsCreation a :Event ;
+    :name "Создание племени карликов"@ru ;
+    :description "Боги совещались, кто должен создать племя карликов из крови Бримира и кости Блаина."@ru ;
+    :eventType "космогоническое событие"@ru ;
+    :timePeriod "начало времён"@ru ;
+    :significance "создание племени карликов"@ru ;
+    :appearsIn :Voluspa .
+
+
+    

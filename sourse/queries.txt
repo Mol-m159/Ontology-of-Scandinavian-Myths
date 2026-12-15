@@ -1,0 +1,300 @@
+queries = {
+    "1 Противостояние групп и их участников": """
+        PREFIX : <http://example.org/norse-mythology#>
+
+        SELECT DISTINCT ?group1 ?member1 ?group2 ?member2
+        WHERE {
+            GRAPH <http://example.org/norse-mythology> {
+                ?group1 a :Group .
+                ?group2 a :Group .
+                ?group1 :opposes ?group2 .
+                ?member1 :memberOf ?group1 .
+                ?member2 :memberOf ?group2 .
+            }
+        }
+    """,
+
+    "2 Персонажи, участвующие в одном событии": """
+        PREFIX : <http://example.org/norse-mythology#>
+
+        SELECT DISTINCT ?character1 ?character2 ?event
+        WHERE {
+            GRAPH <http://example.org/norse-mythology> {
+                ?character1 :participatesIn ?event .
+                ?character2 :participatesIn ?event .
+                FILTER(?character1 != ?character2)
+            }
+        }
+    """,
+
+    "3 Божества и принадлежащие им артефакты": """
+        PREFIX : <http://example.org/norse-mythology#>
+        PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+
+        SELECT DISTINCT ?deity ?artifact ?artifactClass ?myth
+        WHERE {
+            GRAPH <http://example.org/norse-mythology> {
+                ?deity a :Deity .
+                ?deity :owns ?artifact .
+                ?artifact rdf:type ?artifactClass .
+
+                VALUES ?artifactClass {
+                    :Weapon
+                    :Artifact
+                }
+
+                OPTIONAL {
+                    ?artifact :appearsIn ?myth .
+                }
+            }
+        }
+    """,
+
+    "4 Места и их принадлежность мирам": """
+        PREFIX : <http://example.org/norse-mythology#>
+        PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+
+        SELECT DISTINCT ?location ?locationType ?world ?worldType
+        WHERE {
+            GRAPH <http://example.org/norse-mythology> {
+                ?location :locatedIn ?world .
+                ?location rdf:type ?locationType .
+                ?world rdf:type ?worldType .
+
+                VALUES ?locationType {
+                    :Location
+                    :Place
+                }
+
+                VALUES ?worldType {
+                    :World
+                    :Place
+                }
+            }
+        }
+    """,
+
+    "5 Родственные отношения с учётом обратных свойств": """
+        PREFIX : <http://example.org/norse-mythology#>
+        PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+
+        SELECT DISTINCT ?parent ?parentType ?child ?childType
+        WHERE {
+            GRAPH <http://example.org/norse-mythology> {
+                ?parent :parentOf ?child .
+                ?child :childOf ?parent .
+
+                ?parent rdf:type ?parentType .
+                ?child rdf:type ?childType .
+
+                VALUES ?parentType {
+                    :Deity
+                    :Character
+                }
+
+                VALUES ?childType {
+                    :Deity
+                    :Character
+                }
+            }
+        }
+    """,
+
+    "6 Связи сущностей с мифом": """
+        PREFIX : <http://example.org/norse-mythology#>
+
+        SELECT DISTINCT ?entity ?relation ?myth
+        WHERE {
+            GRAPH <http://example.org/norse-mythology> {
+                {
+                    ?entity :appearsIn ?myth .
+                    BIND("appearsIn" AS ?relation)
+                }
+                UNION
+                {
+                    ?entity :describes ?myth .
+                    BIND("describes" AS ?relation)
+                }
+            }
+        }
+    """,
+
+
+
+    "7 Божества и их характеристики": """
+        PREFIX : <http://example.org/norse-mythology#>
+
+        SELECT DISTINCT ?deity ?domain ?symbols ?powers
+        WHERE {
+            GRAPH <http://example.org/norse-mythology> {
+                ?deity a :Deity .
+
+                OPTIONAL {
+                    ?deity :domain ?domain .
+                }
+                OPTIONAL {
+                    ?deity :symbols ?symbols .
+                }
+                OPTIONAL {
+                    ?deity :powers ?powers .
+                }
+            }
+        }
+    """,
+
+    "8 Причинно-следственные связи между событиями": """
+        PREFIX : <http://example.org/norse-mythology#>
+
+        SELECT DISTINCT ?event1 ?event2
+        WHERE {
+            GRAPH <http://example.org/norse-mythology> {
+                ?event1 a :Event .
+                ?event2 a :Event .
+                ?event1 :causes+ ?event2 .
+            }
+        }
+    """,
+
+    "9 Количество экземпляров по классам": """
+        PREFIX : <http://example.org/norse-mythology#>
+        PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+
+        SELECT ?class (COUNT(DISTINCT ?entity) AS ?entityCount)
+        WHERE {
+            GRAPH <http://example.org/norse-mythology> {
+                VALUES ?class {
+                    :MythologicalEntity
+                    :Character
+                    :Deity
+                    :Creature
+                    :Hero
+                    :Group
+                    :Place
+                    :World
+                    :Location
+                    :Artifact
+                    :Weapon
+                    :Event
+                    :Myth
+                    :Source
+		    
+                }
+
+                ?entity rdf:type ?class .
+            }
+        }
+        GROUP BY ?class
+        ORDER BY DESC(?entityCount)
+    """,
+
+    "10 Персонажи и группы, к которым они принадлежат": """
+        PREFIX : <http://example.org/norse-mythology#>
+
+        SELECT DISTINCT ?character ?group
+        WHERE {
+            GRAPH <http://example.org/norse-mythology> {
+                ?character a :Character .
+                ?character :memberOf ?group .
+                ?group a :Group .
+            }
+        }
+    """,
+
+    "11 Характеристики мифологических существ": """
+        PREFIX : <http://example.org/norse-mythology#>
+
+        SELECT DISTINCT ?creature ?creatureType ?appearance ?abilities
+        WHERE {
+            GRAPH <http://example.org/norse-mythology> {
+                ?creature a :Creature .
+
+                OPTIONAL {
+                    ?creature :creatureType ?creatureType .
+                }
+                OPTIONAL {
+                    ?creature :appearance ?appearance .
+                }
+                OPTIONAL {
+                    ?creature :abilities ?abilities .
+                }
+            }
+        }
+    """,
+
+    "12 Характеристики мифологических событий": """
+        PREFIX : <http://example.org/norse-mythology#>
+
+        SELECT DISTINCT ?event ?eventType ?timePeriod ?significance
+        WHERE {
+            GRAPH <http://example.org/norse-mythology> {
+                ?event a :Event .
+
+                OPTIONAL {
+                    ?event :eventType ?eventType .
+                }
+                OPTIONAL {
+                    ?event :timePeriod ?timePeriod .
+                }
+                OPTIONAL {
+                    ?event :significance ?significance .
+                }
+            }
+        }
+    """,
+
+    "13 Типы и назначение мифологических групп": """
+        PREFIX : <http://example.org/norse-mythology#>
+
+        SELECT DISTINCT ?group ?groupType ?purpose
+        WHERE {
+            GRAPH <http://example.org/norse-mythology> {
+                ?group a :Group .
+
+                OPTIONAL {
+                    ?group :groupType ?groupType .
+                }
+                OPTIONAL {
+                    ?group :purpose ?purpose .
+                }
+            }
+        }
+    """,
+
+    "14 Ассоциативные связи между мифологическими сущностями": """
+        PREFIX : <http://example.org/norse-mythology#>
+        PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+
+        SELECT DISTINCT ?entity1 ?entity1Type ?entity2 ?entity2Type
+        WHERE {
+            GRAPH <http://example.org/norse-mythology> {
+                ?entity1 :relatedTo ?entity2 .
+
+                ?entity1 rdf:type ?entity1Type .
+                ?entity2 rdf:type ?entity2Type .
+
+                FILTER(STR(?entity1) < STR(?entity2))
+
+                VALUES ?entity1Type {
+                    :Character
+                    :Deity
+                    :Creature
+                    :Group
+                    :Place
+                    :Artifact
+                    :Event
+                }
+
+                VALUES ?entity2Type {
+                    :Character
+                    :Deity
+                    :Creature
+                    :Group
+                    :Place
+                    :Artifact
+                    :Event
+                }
+            }
+        }
+    """
+
+}

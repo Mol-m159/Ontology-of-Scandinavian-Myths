@@ -1,0 +1,166 @@
+{
+  "head": {
+    "vars": [
+      "class",
+      "entityCount"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "class": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#MythologicalEntity"
+        },
+        "entityCount": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "198"
+        }
+      },
+      {
+        "class": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        },
+        "entityCount": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "119"
+        }
+      },
+      {
+        "class": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Creature"
+        },
+        "entityCount": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "93"
+        }
+      },
+      {
+        "class": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Event"
+        },
+        "entityCount": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "31"
+        }
+      },
+      {
+        "class": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Place"
+        },
+        "entityCount": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "29"
+        }
+      },
+      {
+        "class": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Deity"
+        },
+        "entityCount": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "19"
+        }
+      },
+      {
+        "class": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Location"
+        },
+        "entityCount": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "17"
+        }
+      },
+      {
+        "class": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Group"
+        },
+        "entityCount": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "14"
+        }
+      },
+      {
+        "class": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#World"
+        },
+        "entityCount": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "10"
+        }
+      },
+      {
+        "class": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Artifact"
+        },
+        "entityCount": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "5"
+        }
+      },
+      {
+        "class": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Myth"
+        },
+        "entityCount": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "3"
+        }
+      },
+      {
+        "class": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Weapon"
+        },
+        "entityCount": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "3"
+        }
+      },
+      {
+        "class": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hero"
+        },
+        "entityCount": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "2"
+        }
+      },
+      {
+        "class": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Source"
+        },
+        "entityCount": {
+          "type": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "1"
+        }
+      }
+    ]
+  }
+}

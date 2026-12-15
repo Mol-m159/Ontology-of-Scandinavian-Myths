@@ -1,0 +1,292 @@
+{
+  "entities": [
+    {
+      "id": "Ironwood",
+      "type": "Location",
+      "name": "Железный Лес",
+      "description": "Жилище ведьм. Там сидела старуха и породила Фенрира род.",
+      "locationType": "лес",
+      "geographicalDescription": "лес, жилище ведьм"
+    },
+    {
+      "id": "Gnipahellir",
+      "type": "Location",
+      "name": "Гнипахеллир",
+      "description": "Место, у которого лает Гарм. Привязь не выдержит — вырвется Жадный.",
+      "locationType": "пещера",
+      "geographicalDescription": "пещера/скала, место обитания Гарма"
+    },
+    {
+      "id": "Hel_hall",
+      "type": "Location",
+      "name": "Чертог Хель",
+      "description": "Чертог Хель, под землёй. Там чёрно-красный петух вторит Гуллинкамби.",
+      "locationType": "чертог",
+      "geographicalDescription": "подземный чертог"
+    },
+    {
+      "id": "Ases_dwelling",
+      "type": "Location",
+      "name": "Жилище богов",
+      "description": "Жилище богов — небо. Кровью зальёт его мерзостный тролль, похититель солнца.",
+      "locationType": "небо",
+      "geographicalDescription": "небесная область"
+    },
+    {
+      "id": "Old_woman",
+      "type": "Creature",
+      "name": "Старуха из Железного Леса",
+      "description": "Сидела в Железном Лесу и породила там Фенрира род. Вероятно, великанша/ведьма.",
+      "gender": "женский",
+      "creatureType": "ведьма/великанша",
+      "origin": "Железный Лес"
+    },
+    {
+      "id": "Fenrir",
+      "type": "Creature",
+      "name": "Фенрир",
+      "description": "Чудовищный волк, порождение Локи. Проглотит солнце. Его когда-то связали боги; когда он вырвется, начнётся гибель богов. «Жадный», привязь не выдержит.",
+      "gender": "мужской",
+      "creatureType": "волк",
+      "origin": "порождение Локи, род Фенрира",
+      "abilities": "проглотит солнце; вырвется из привязи перед гибелью богов"
+    },
+    {
+      "id": "Troll_SunStealer",
+      "type": "Creature",
+      "name": "Мерзостный тролль (похититель солнца)",
+      "description": "Из рода Фенрира. Станет похитителем солнца; будет грызть трупы людей, кровью зальёт жилище богов; солнце померкнет в летнюю пору, бури взъярятся.",
+      "gender": "мужской",
+      "creatureType": "тролль",
+      "origin": "род Фенрира"
+    },
+    {
+      "id": "Eggder",
+      "type": "Creature",
+      "name": "Эггдер",
+      "description": "Весёлый пастух великанши. Сидел на холме, играл на арфе.",
+      "gender": "мужской",
+      "creatureType": "великан/пастух",
+      "origin": "пастух великанши"
+    },
+    {
+      "id": "Fjalar_rooster",
+      "type": "Creature",
+      "name": "Фьялар (петух)",
+      "description": "Багряный кочет, распевающий на деревьях лесных над Эггдером.",
+      "gender": "мужской",
+      "creatureType": "петух",
+      "origin": "деревья лесные"
+    },
+    {
+      "id": "Gullinkambi",
+      "type": "Creature",
+      "name": "Гуллинкамби",
+      "description": "«Золотой гребешок». Петух, запевающий над асами; будит героев Отца Дружин.",
+      "gender": "мужской",
+      "creatureType": "петух",
+      "origin": "над асами"
+    },
+    {
+      "id": "Hel_rooster",
+      "type": "Creature",
+      "name": "Чёрно-красный петух",
+      "description": "Петух, который под землёй вторит Гуллинкамби, у чертога Хель.",
+      "gender": "мужской",
+      "creatureType": "петух",
+      "origin": "у чертога Хель"
+    },
+    {
+      "id": "Garm",
+      "type": "Creature",
+      "name": "Гарм",
+      "description": "Чудовищный пёс, охраняющий преисподнюю (по одной версии), или волк Фенрир (по другой). Лает громко у Гнипахеллира; привязь не выдержит — вырвется Жадный.",
+      "gender": "мужской",
+      "creatureType": "пёс/волк",
+      "origin": "Гнипахеллир"
+    },
+    {
+      "id": "Odin",
+      "type": "Deity",
+      "name": "Один",
+      "description": "Верховный бог, Отец Дружин. Беседует с черепом Мимира.",
+      "gender": "мужской",
+      "origin": "сын Бора",
+      "domain": "мудрость, война, поэзия, смерть"
+    },
+    {
+      "id": "Mimir",
+      "type": "Deity",
+      "name": "Мимир",
+      "description": "Мудрец. В «Саге об Инглингах» асы послали Мимира заложником к ванам, те отрубили ему голову и послали назад асам, а Один сохранил её при помощи колдовства; она открывала ему тайны. «Дети Мимира» — великаны или реки и ручьи (?).",
+      "gender": "мужской",
+      "origin": "брат Бестлы"
+    },
+    {
+      "id": "Heimdall",
+      "type": "Deity",
+      "name": "Хеймдалль",
+      "description": "Страж богов. Трубит в рог Гьяллархорн, возвещая конец.",
+      "gender": "мужской",
+      "origin": "рождён от девяти матерей",
+      "domain": "стража, бдение"
+    },
+    {
+      "id": "Yggdrasil",
+      "type": "Place",
+      "name": "Иггдрасиль",
+      "description": "Мировое древо, ясень высокий. Трепещет, гудит древний ствол, когда турс вырывается."
+    },
+    {
+      "id": "Einherjar",
+      "type": "Group",
+      "name": "Эйнхерии",
+      "description": "Герои Отца Дружин — воины, живущие у Одина. Их будит Гуллинкамби.",
+      "groupType": "дружина Одина",
+      "purpose": "служение Одину, битва при Рагнарёке"
+    },
+    {
+      "id": "Mimirs_children",
+      "type": "Group",
+      "name": "Дети Мимира",
+      "description": "Великаны или реки и ручьи (?). Завели игру, возвестив конец.",
+      "groupType": "великаны или реки/ручьи (неясно)",
+      "purpose": "возвещение конца"
+    },
+    {
+      "id": "Ases",
+      "type": "Group",
+      "name": "Асы",
+      "description": "Группа богов скандинавского пантеона.",
+      "groupType": "божественная группа",
+      "purpose": "управление миром и его устройство"
+    },
+    {
+      "id": "Voluspa",
+      "type": "Myth",
+      "name": "Прорицание вёльвы",
+      "narrative": "Строфы 40–49: старуха в Железном Лесу породила род Фенрира; похититель солнца; пастух Эггдер и петухи Фьялар, Гуллинкамби, чёрно-красный петух у Хель; Гарм у Гнипахеллира; моральное разложение перед гибелью богов; Хеймдалль трубит в Гьяллархорн; Один беседует с черепом Мимира; Иггдрасиль трепещет, турс вырывается.",
+      "theme": "эсхатология, начало Рагнарёка"
+    },
+    {
+      "id": "Event_Fenrir_Birth",
+      "type": "Event",
+      "name": "Порождение рода Фенрира",
+      "description": "Сидела старуха в Железном Лесу и породила там Фенрира род. Из этого рода станет один мерзостный тролль — похититель солнца.",
+      "eventType": "космогоническое/эсхатологическое событие",
+      "timePeriod": "до гибели богов",
+      "significance": "появление чудовищ, ведущих к гибели богов"
+    },
+    {
+      "id": "Event_Gullinkambi_Crow",
+      "type": "Event",
+      "name": "Пение петухов",
+      "description": "Запел над асами Гуллинкамби, будит героев Отца Дружин; другой под землёй первым вторит петух чёрно-красный у Хель чертога.",
+      "eventType": "предзнаменование",
+      "timePeriod": "перед гибелью богов",
+      "significance": "сигнал начала Рагнарёка"
+    },
+    {
+      "id": "Event_Garm_Bark",
+      "type": "Event",
+      "name": "Лай Гарма",
+      "description": "Гарм лает громко у Гнипахеллира; привязь не выдержит — вырвется Жадный.",
+      "eventType": "предзнаменование",
+      "timePeriod": "перед гибелью богов",
+      "significance": "освобождение Фенрира"
+    },
+    {
+      "id": "Event_Moral_Decay",
+      "type": "Event",
+      "name": "Моральное разложение перед гибелью богов",
+      "description": "Братья начнут биться друг с другом, родичи близкие в распрях погибнут; тягостно в мире, великий блуд, век мечей и секир, треснут щиты, век бурь и волков до гибели мира; щадить человек человека не станет.",
+      "eventType": "эсхатологическое событие",
+      "timePeriod": "перед гибелью богов",
+      "significance": "описание морального разложения, предшествующего Рагнарёку (усматривают христианское влияние)"
+    },
+    {
+      "id": "Event_Heimdall_Trumpet",
+      "type": "Event",
+      "name": "Хеймдалль трубит в Гьяллархорн",
+      "description": "Игру завели Мимира дети, конец возвещён рогом Гьяллархорн; Хеймдалль трубит, поднял он рог, с черепом Мимира Один беседует.",
+      "eventType": "эсхатологическое событие",
+      "timePeriod": "начало гибели богов",
+      "significance": "возвещение конца"
+    },
+    {
+      "id": "Event_Yggdrasil_Tremble",
+      "type": "Event",
+      "name": "Трепет Иггдрасиля",
+      "description": "Трепещет Иггдрасиль, ясень высокий, гудит древний ствол, турс вырывается.",
+      "eventType": "эсхатологическое событие",
+      "timePeriod": "начало гибели богов",
+      "significance": "освобождение Фенрира/турса"
+    }
+  ],
+  "relations": [
+    { "subject": "Ironwood", "predicate": "locatedIn", "object": "Jotunheim" },
+    { "subject": "Gnipahellir", "predicate": "locatedIn", "object": "Helheim" },
+    { "subject": "Hel_hall", "predicate": "locatedIn", "object": "Helheim" },
+    { "subject": "Ases_dwelling", "predicate": "locatedIn", "object": "Asgard" },
+
+    { "subject": "Old_woman", "predicate": "livesIn", "object": "Ironwood" },
+    { "subject": "Fenrir", "predicate": "livesIn", "object": "Gnipahellir" },
+    { "subject": "Garm", "predicate": "livesIn", "object": "Gnipahellir" },
+    { "subject": "Fjalar_rooster", "predicate": "livesIn", "object": "Ironwood" },
+    { "subject": "Hel_rooster", "predicate": "livesIn", "object": "Hel_hall" },
+    { "subject": "Eggder", "predicate": "livesIn", "object": "Ironwood" },
+
+    { "subject": "Fenrir", "predicate": "relatedTo", "object": "Old_woman" },
+    { "subject": "Troll_SunStealer", "predicate": "relatedTo", "object": "Fenrir" },
+    { "subject": "Fenrir", "predicate": "relatedTo", "object": "Garm" },
+
+    { "subject": "Odin", "predicate": "memberOf", "object": "Ases" },
+    { "subject": "Heimdall", "predicate": "memberOf", "object": "Ases" },
+    { "subject": "Mimir", "predicate": "relatedTo", "object": "Odin" },
+    { "subject": "Mimirs_children", "predicate": "relatedTo", "object": "Mimir" },
+
+    { "subject": "Old_woman", "predicate": "participatesIn", "object": "Event_Fenrir_Birth" },
+    { "subject": "Fenrir", "predicate": "participatesIn", "object": "Event_Fenrir_Birth" },
+    { "subject": "Troll_SunStealer", "predicate": "participatesIn", "object": "Event_Fenrir_Birth" },
+    { "subject": "Gullinkambi", "predicate": "participatesIn", "object": "Event_Gullinkambi_Crow" },
+    { "subject": "Hel_rooster", "predicate": "participatesIn", "object": "Event_Gullinkambi_Crow" },
+    { "subject": "Einherjar", "predicate": "participatesIn", "object": "Event_Gullinkambi_Crow" },
+    { "subject": "Garm", "predicate": "participatesIn", "object": "Event_Garm_Bark" },
+    { "subject": "Fenrir", "predicate": "participatesIn", "object": "Event_Garm_Bark" },
+    { "subject": "Heimdall", "predicate": "participatesIn", "object": "Event_Heimdall_Trumpet" },
+    { "subject": "Odin", "predicate": "participatesIn", "object": "Event_Heimdall_Trumpet" },
+    { "subject": "Mimir", "predicate": "participatesIn", "object": "Event_Heimdall_Trumpet" },
+    { "subject": "Mimirs_children", "predicate": "participatesIn", "object": "Event_Heimdall_Trumpet" },
+    { "subject": "Fenrir", "predicate": "participatesIn", "object": "Event_Yggdrasil_Tremble" },
+
+    { "subject": "Event_Fenrir_Birth", "predicate": "causes", "object": "Event_Garm_Bark" },
+    { "subject": "Event_Gullinkambi_Crow", "predicate": "causes", "object": "Event_Heimdall_Trumpet" },
+    { "subject": "Event_Heimdall_Trumpet", "predicate": "causes", "object": "Event_Yggdrasil_Tremble" },
+
+    { "subject": "Old_woman", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Fenrir", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Troll_SunStealer", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Eggder", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Fjalar_rooster", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Gullinkambi", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Hel_rooster", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Garm", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Odin", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Mimir", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Heimdall", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Yggdrasil", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Einherjar", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Mimirs_children", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Ases", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Ironwood", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Gnipahellir", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Hel_hall", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Ases_dwelling", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Event_Fenrir_Birth", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Event_Gullinkambi_Crow", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Event_Garm_Bark", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Event_Moral_Decay", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Event_Heimdall_Trumpet", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Event_Yggdrasil_Tremble", "predicate": "appearsIn", "object": "Voluspa" }
+  ]
+}

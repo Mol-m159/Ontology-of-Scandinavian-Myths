@@ -1,0 +1,255 @@
+{
+  "entities": [
+    {
+      "id": "Urd",
+      "type": "Creature",
+      "name": "Урд",
+      "description": "Первая из трёх норн, богинь судьбы. Буквально «судьба»/«становление». Одна из мудрых дев, возникших у ключа под древом высоким. Резала руны, судила судьбы, выбирала жизнь детям людей, готовила жребий.",
+      "gender": "женский",
+      "creatureType": "норна",
+      "origin": "возникла у ключа под древом высоким"
+    },
+    {
+      "id": "Verdandi",
+      "type": "Creature",
+      "name": "Верданди",
+      "description": "Вторая из трёх норн, богинь судьбы. Буквально «становление». Одна из мудрых дев, возникших у ключа под древом высоким. Резала руны, судила судьбы, выбирала жизнь детям людей, готовила жребий.",
+      "gender": "женский",
+      "creatureType": "норна",
+      "origin": "возникла у ключа под древом высоким"
+    },
+    {
+      "id": "Skuld",
+      "type": "Creature",
+      "name": "Скульд",
+      "description": "Третья из трёх норн, богинь судьбы. Буквально «долг». Одна из мудрых дев, возникших у ключа под древом высоким. Резала руны, судила судьбы, выбирала жизнь детям людей, готовила жребий.",
+      "gender": "женский",
+      "creatureType": "норна",
+      "origin": "возникла у ключа под древом высоким"
+    },
+    {
+      "id": "Gullveig",
+      "type": "Character",
+      "name": "Гулльвейг",
+      "description": "Женщина, воплощающая жадность к золоту; имя значит «сила золота». Послана ванами асам. Погибла, пронзённая копьями; её жгло пламя в чертоге Одина; трижды сожгли её, трижды рождённую, и всё же она доселе живёт.",
+      "gender": "женский",
+      "origin": "послана ванами асам",
+      "aliases": "Хейд"
+    },
+    {
+      "id": "Heid",
+      "type": "Character",
+      "name": "Хейд",
+      "description": "Имя Гулльвейг, под которым её называли, встречая в домах. Вещая колдунья, творила волшбу жезлом колдовским; умы покорялись её чародейству злым женам на радость. Обычное имя колдуний.",
+      "gender": "женский",
+      "origin": "ипостась Гулльвейг",
+      "aliases": "Гулльвейг"
+    },
+    {
+      "id": "Odin",
+      "type": "Deity",
+      "name": "Один",
+      "description": "Князь асов. Метнул копьё в войско ванов, начав первую войну. Пытался уничтожить Гулльвейг. Заложил свой глаз в источнике Мимира. Заплатил вёльве за прорицание богатыми подарками — ожерельями и кольцами.",
+      "gender": "мужской",
+      "origin": "сын Бора",
+      "domain": "мудрость, война, поэзия, смерть"
+    },
+    {
+      "id": "Mimir",
+      "type": "Deity",
+      "name": "Мимир",
+      "description": "Мудрец, брат Бестлы, матери Одина. В его источнике сокрыт глаз Одина (залог Владыки). Каждое утро Мимир пьёт мёд с залога Владыки.",
+      "gender": "мужской",
+      "origin": "брат Бестлы"
+    },
+    {
+      "id": "Thor",
+      "type": "Deity",
+      "name": "Тор",
+      "description": "Бог грома. Разгневанный, один начал битву, узнав о том, что небосвод покусились сгубить и Ода жену хотели отдать великанам. Крепкие были попраны клятвы.",
+      "gender": "мужской",
+      "origin": "сын Одина",
+      "domain": "гром, битва, защита"
+    },
+    {
+      "id": "Heimdall",
+      "type": "Deity",
+      "name": "Хеймдалль",
+      "description": "Страж богов. Его слух спрятан под древом, до неба встающим. Возможно, речь идёт о роге, в который он затрубит перед началом гибели богов; по другой версии, он заложил свой слух, как Один — свой глаз.",
+      "gender": "мужской",
+      "origin": "рождён от девяти матерей",
+      "domain": "стража, бдение"
+    },
+    {
+      "id": "Volva",
+      "type": "Character",
+      "name": "Вёльва",
+      "description": "Прорицательница, колдунья. Колдовала тайно однажды, когда князь асов в глаза посмотрел ей. Один дал ей ожерелья и кольца взамен получил с волшбой прорицанья; сквозь все миры взор её проникал.",
+      "gender": "женский",
+      "origin": "великанского рода"
+    },
+    {
+      "id": "Ases",
+      "type": "Group",
+      "name": "Асы",
+      "description": "Группа богов скандинавского пантеона. Участвовали в первой войне против ванов. Сели на троны могущества и совещались, стерпят ли обиду без выкупа или возьмут выкуп.",
+      "groupType": "божественная группа",
+      "purpose": "управление миром и его устройство"
+    },
+    {
+      "id": "Vanes",
+      "type": "Group",
+      "name": "Ваны",
+      "description": "Группа богов плодородия (Ньёрд, Фрейр, Фрейя). Послали асам Гулльвейг. В битве врагов побеждали.",
+      "groupType": "божественная группа",
+      "purpose": "плодородие"
+    },
+    {
+      "id": "Norns",
+      "type": "Group",
+      "name": "Норны",
+      "description": "Три мудрые девы, богини судьбы: Урд, Верданди, Скульд. Возникли у ключа под древом высоким. Резали руны, судили судьбы, выбирали жизнь детям людей, готовили жребий.",
+      "groupType": "богини судьбы",
+      "purpose": "определение судеб"
+    },
+    {
+      "id": "Yggdrasil",
+      "type": "Place",
+      "name": "Иггдрасиль",
+      "description": "Мировое древо, ясень. Древо высокое, до неба встающее. Под ним спрятан слух Хеймдалля."
+    },
+    { 
+        "id": "Urd_well", "type": "Location", "name": "Источник Урд",
+        "description": "Ключ под древом высоким, у которого возникли норны.",
+        "locationType": "источник" 
+    },
+    {
+      "id": "Mimir_well",
+      "type": "Place",
+      "name": "Источник Мимира",
+      "description": "Славный источник, в котором скрыт глаз Одина (залог Владыки). Каждое утро Мимир пьёт мёд с залога Владыки. С залога Владыки течёт мутный водопад."
+    },
+    { 
+        "id": "Ases_fortress", "type": "Location", "name": "Крепость асов",
+        "description": "Крепость асов, стены которой рухнули в дни первой войны.",
+        "locationType": "крепость" 
+    },
+    {
+      "id": "Voluspa",
+      "type": "Myth",
+      "name": "Прорицание вёльвы",
+      "narrative": "Строфы 20–29: появление норн у ключа; первая война асов и ванов; Гулльвейг/Хейд; совещание богов; метание копья Одином; нарушение клятв; слух Хеймдалля и залог Владыки (глаз Одина у Мимира); плата вёльве за прорицание.",
+      "theme": "космогония, война асов и ванов"
+    },
+    {
+      "id": "Event_Norns_Emerge",
+      "type": "Event",
+      "name": "Появление норн",
+      "description": "Мудрые девы возникли оттуда — три из ключа под древом высоким. Урд — имя первой, вторая — Верданди, Скульд — имя третьей. Резали руны, судили судьбы, выбирали жизнь детям людей, жребий готовят.",
+      "eventType": "космогоническое событие",
+      "timePeriod": "начало времён",
+      "significance": "установление судеб"
+    },
+    {
+      "id": "Event_First_War",
+      "type": "Event",
+      "name": "Первая война в мире",
+      "description": "Первая война в мире: Гулльвейг погибла, пронзённая копьями; жгло её пламя в чертоге Одина; трижды сожгли её, трижды рождённую, и всё же она доселе живёт. Один метнул копьё в войско — это тоже свершилось в дни первой войны. Рухнули стены крепости асов, ваны в битве врагов побеждали.",
+      "eventType": "война",
+      "timePeriod": "дни первой войны",
+      "significance": "первая война в мире, между асами и ванами"
+    },
+    {
+      "id": "Event_Gods_Council_War",
+      "type": "Event",
+      "name": "Совещание богов о выкупе",
+      "description": "Тогда сели боги на троны могущества и совещаться стали священные: стерпят ли асы обиду без выкупа иль боги в отмщенье выкуп возьмут.",
+      "eventType": "совещание богов",
+      "timePeriod": "дни первой войны",
+      "significance": "попытка урегулировать конфликт"
+    },
+    {
+      "id": "Event_Gods_Council_Fortress",
+      "type": "Event",
+      "name": "Совещание богов о небосводе и Фрейе",
+      "description": "Тогда сели боги на троны могущества и совещаться священные стали: кто небосвод сгубить покусился и Ода жену отдать великанам?",
+      "eventType": "совещание богов",
+      "timePeriod": "после первой войны",
+      "significance": "выявление нарушителя клятв"
+    },
+    {
+      "id": "Event_Thor_Battle",
+      "type": "Event",
+      "name": "Битва Тора",
+      "description": "Разгневанный Тор один начал битву — не усидит он, узнав о подобном! Крепкие были попраны клятвы, тот договор, что досель соблюдался.",
+      "eventType": "битва",
+      "timePeriod": "после совещания богов",
+      "significance": "наказание за нарушение клятв"
+    },
+    {
+      "id": "Event_Volva_Divination",
+      "type": "Event",
+      "name": "Прорицание вёльвы",
+      "description": "Один дал вёльве ожерелья и кольца, взамен получил с волшбой прорицанья; сквозь все миры взор её проникал. Она колдовала тайно однажды, когда князь асов в глаза посмотрел ей.",
+      "eventType": "прорицание",
+      "timePeriod": "до начала повествования",
+      "significance": "получение Одином прорицания"
+    }
+  ],
+  "relations": [
+    { "subject": "Urd", "predicate": "memberOf", "object": "Norns" },
+    { "subject": "Verdandi", "predicate": "memberOf", "object": "Norns" },
+    { "subject": "Skuld", "predicate": "memberOf", "object": "Norns" },
+    { "subject": "Urd", "predicate": "participatesIn", "object": "Event_Norns_Emerge" },
+    { "subject": "Verdandi", "predicate": "participatesIn", "object": "Event_Norns_Emerge" },
+    { "subject": "Skuld", "predicate": "participatesIn", "object": "Event_Norns_Emerge" },
+
+    { "subject": "Odin", "predicate": "memberOf", "object": "Ases" },
+    { "subject": "Thor", "predicate": "memberOf", "object": "Ases" },
+    { "subject": "Heimdall", "predicate": "memberOf", "object": "Ases" },
+    { "subject": "Mimir", "predicate": "relatedTo", "object": "Odin" },
+    { "subject": "Gullveig", "predicate": "relatedTo", "object": "Heid" },
+
+    { "subject": "Odin", "predicate": "participatesIn", "object": "Event_First_War" },
+    { "subject": "Gullveig", "predicate": "participatesIn", "object": "Event_First_War" },
+    { "subject": "Heid", "predicate": "participatesIn", "object": "Event_First_War" },
+    { "subject": "Ases", "predicate": "participatesIn", "object": "Event_Gods_Council_War" },
+    { "subject": "Ases", "predicate": "participatesIn", "object": "Event_Gods_Council_Fortress" },
+    { "subject": "Thor", "predicate": "participatesIn", "object": "Event_Thor_Battle" },
+    { "subject": "Odin", "predicate": "participatesIn", "object": "Event_Volva_Divination" },
+    { "subject": "Volva", "predicate": "participatesIn", "object": "Event_Volva_Divination" },
+
+    { "subject": "Ases", "predicate": "opposes", "object": "Vanes" },
+    { "subject": "Vanes", "predicate": "opposes", "object": "Ases" },
+
+    { "subject": "Event_Gods_Council_War", "predicate": "causes", "object": "Event_First_War" },
+    { "subject": "Event_First_War", "predicate": "causes", "object": "Event_Gods_Council_Fortress" },
+    { "subject": "Event_Gods_Council_Fortress", "predicate": "causes", "object": "Event_Thor_Battle" },
+
+    { "subject": "Urd", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Verdandi", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Skuld", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Gullveig", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Heid", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Odin", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Mimir", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Thor", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Heimdall", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Volva", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Ases", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Vanes", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Norns", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Yggdrasil", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Urd_well", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Mimir_well", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Ases_fortress", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Event_Norns_Emerge", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Event_First_War", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Event_Gods_Council_War", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Event_Gods_Council_Fortress", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Event_Thor_Battle", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Event_Volva_Divination", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Ases_fortress",  "predicate": "locatedIn", "object": "Asgard" },
+    { "subject": "Urd_well",       "predicate": "locatedIn", "object": "Asgard" }
+  ]
+}

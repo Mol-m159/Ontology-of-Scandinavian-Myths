@@ -1,0 +1,374 @@
+{
+  "entities": [
+    {
+      "id": "Hrym",
+      "type": "Creature",
+      "name": "Хрюм",
+      "description": "Великан. Едет с востока, щитом заслонясь.",
+      "gender": "мужской",
+      "creatureType": "великан",
+      "origin": "с востока"
+    },
+    {
+      "id": "Jormungandr",
+      "type": "Creature",
+      "name": "Ёрмунганд",
+      "description": "Мировой змей. Гневно поворотился; бьёт о волны. Сражён Тором; сам поражает Тора.",
+      "gender": "мужской",
+      "creatureType": "мировой змей",
+      "origin": "порождение Локи"
+    },
+    {
+      "id": "Naglfar",
+      "type": "Artifact",
+      "name": "Нагльфар",
+      "description": "Корабль, который будет построен из ногтей мертвецов. Плывёт в час гибели богов. В Исландии до сих пор распространено поверье, что у мёртвых надо обрезать ногти, дабы их не использовали злые силы.",
+      "artifactType": "корабль",
+      "material": "ногти мертвецов",
+      "properties": "плывёт при гибели богов"
+    },
+    {
+      "id": "Muspell",
+      "type": "Creature",
+      "name": "Муспелль",
+      "description": "По-видимому, имя огненного великана. В древневерхненемецком произведении X в. встречается слово muspilli — «конец мира, страшный суд». Неясно, христианского происхождения это слово или языческого. С востока в ладье Муспелля люди плывут по волнам.",
+      "gender": "мужской",
+      "creatureType": "огненный великан",
+      "origin": "Муспельхейм"
+    },
+    {
+      "id": "Loki",
+      "type": "Deity",
+      "name": "Локи",
+      "description": "Правит ладьёй Муспелля. Брат Бюлейста. Хведрунг — одно из его имён. Его сын — Фенрир (Трупный зверь).",
+      "gender": "мужской",
+      "origin": "ётун по происхождению",
+      "domain": "хитрость, обман",
+      "aliases": "Хведрунг"
+    },
+    {
+      "id": "Byleist",
+      "type": "Creature",
+      "name": "Бюлейст",
+      "description": "Брат Локи.",
+      "gender": "мужской",
+      "creatureType": "ётун",
+      "origin": "ётун"
+    },
+    {
+      "id": "Surtr",
+      "type": "Creature",
+      "name": "Сурт",
+      "description": "Подземный великан, правящий огнём; буквально «чёрный». Предполагают, что он — отражение исландских вулканов. Едет с юга с губящим ветви (огнём); солнце блестит на мечах богов; рушатся горы, мрут великанши; в Хель идут люди, расколото небо.",
+      "gender": "мужской",
+      "creatureType": "огненный великан",
+      "origin": "подземный мир",
+      "abilities": "правит огнём; губит ветви (огонь)"
+    },
+    {
+      "id": "Fenrir",
+      "type": "Creature",
+      "name": "Фенрир",
+      "description": "Чудовищный волк, порождение Локи. «Жадный», «Трупный зверь». Привязь не выдержит — вырвется. Сын Хведрунга (Локи). Вступает в сражение с Одином; Видар мстит за отца, вонзая меч в сердце Фенрира.",
+      "gender": "мужской",
+      "creatureType": "волк",
+      "origin": "порождение Локи (Хведрунга)",
+      "abilities": "проглотит солнце; вырвется из привязи перед гибелью богов"
+    },
+    {
+      "id": "Odin",
+      "type": "Deity",
+      "name": "Один",
+      "description": "Верховный бог, Отец Побед, Радость Фригг. Вступил с Волком (Фенриром) в сражение; погибает. Его смерть — новое горе Хлин (Фригг).",
+      "gender": "мужской",
+      "origin": "сын Бора",
+      "domain": "мудрость, война, поэзия, смерть"
+    },
+    {
+      "id": "Vidar",
+      "type": "Deity",
+      "name": "Видар",
+      "description": "Сын Отца Побед (Одина). Приходит для боя со зверем трупным (Фенриром); меч вонзает, мстя за отца, — в сердце разит он Хведрунга сына (Фенрира).",
+      "gender": "мужской",
+      "origin": "сын Одина",
+      "domain": "мщение"
+    },
+    {
+      "id": "Thor",
+      "type": "Deity",
+      "name": "Тор",
+      "description": "Сын Одина, сын Фьёргюн (Хлодюн), Страж Мидгарда, Хлодюн потомок. Со змеем (Ёрмунгандом) идёт биться; в гневе разит; все люди должны с жизнью расстаться. На девять шагов отступает, змеем сражённый, — достоин он славы.",
+      "gender": "мужской",
+      "origin": "сын Одина и Фьёргюн (Хлодюн)",
+      "domain": "гром, битва, защита"
+    },
+    {
+      "id": "Fjorgyn",
+      "type": "Deity",
+      "name": "Фьёргюн (Хлодюн)",
+      "description": "Мать Тора. Также известна как Хлодюн.",
+      "gender": "женский",
+      "origin": "мать Тора",
+      "aliases": "Хлодюн"
+    },
+    {
+      "id": "Frey",
+      "type": "Deity",
+      "name": "Фрейр",
+      "description": "Убийца Бели. Суртом схватился. Бели — великан, которого убил Фрейр.",
+      "gender": "мужской",
+      "origin": "ван",
+      "domain": "плодородие, мир"
+    },
+    {
+      "id": "Beli",
+      "type": "Creature",
+      "name": "Бели",
+      "description": "Великан, которого убил Фрейр.",
+      "gender": "мужской",
+      "creatureType": "великан",
+      "origin": "великан"
+    },
+    {
+      "id": "Frigg",
+      "type": "Deity",
+      "name": "Фригг",
+      "description": "Жена Одина, мать Бальдра. Хлин — одно из её имён. Новое горе Хлин — смерть Одина, старое горе — смерть Бальдра. Радость Фригг — Один.",
+      "gender": "женский",
+      "origin": "жена Одина",
+      "domain": "брак, материнство",
+      "aliases": "Хлин"
+    },
+    {
+      "id": "Garm",
+      "type": "Creature",
+      "name": "Гарм",
+      "description": "Чудовищный пёс, охраняющий преисподнюю (по одной версии), или волк Фенрир (по другой). Лает громко у Гнипахеллира; привязь не выдержит — вырвется Жадный.",
+      "gender": "мужской",
+      "creatureType": "пёс/волк",
+      "origin": "Гнипахеллир"
+    },
+    {
+      "id": "Giants",
+      "type": "Group",
+      "name": "Великаны",
+      "description": "Великаны. Сыны великанов едут с Волком (Фенриром) в ладье Муспелля.",
+      "groupType": "великаны",
+      "purpose": "противостояние богам"
+    },
+    {
+      "id": "Ases",
+      "type": "Group",
+      "name": "Асы",
+      "description": "Группа богов скандинавского пантеона. На тинге, когда гудит Ётунхейм.",
+      "groupType": "божественная группа",
+      "purpose": "управление миром и его устройство"
+    },
+    {
+      "id": "Alfs",
+      "type": "Group",
+      "name": "Альвы",
+      "description": "Альвы (эльфы). Что же с альвами — вопрос вёльвы.",
+      "groupType": "альвы",
+      "purpose": "неясно"
+    },
+    {
+      "id": "Dwarfs",
+      "type": "Group",
+      "name": "Карлики (цверги)",
+      "description": "Племя карликов. Стонут пред каменным входом в скалах родных.",
+      "groupType": "мифологический народ",
+      "purpose": "создание и владение сокровищами"
+    },
+    {
+      "id": "Jotunheim",
+      "type": "World",
+      "name": "Ётунхейм",
+      "description": "Жилище или страна великанов. Гудит при гибели богов.",
+      "cosmologicalRole": "мир великанов",
+      "characteristics": "гудит при начале Рагнарёка"
+    },
+    {
+      "id": "Muspelheim",
+      "type": "World",
+      "name": "Муспельхейм",
+      "description": "Огненный мир, связанный с Муспеллем и огненными силами.",
+      "cosmologicalRole": "мир огня",
+      "characteristics": "откуда плывёт ладья Муспелля"
+    },
+    {
+      "id": "Helheim",
+      "type": "World",
+      "name": "Хельхейм",
+      "description": "Область, связанная с Хель и пребыванием умерших. В Хель идут люди при гибели богов.",
+      "cosmologicalRole": "мир или область умерших",
+      "characteristics": "связан с владычеством Хель"
+    },
+    {
+      "id": "Midgard",
+      "type": "World",
+      "name": "Мидгард",
+      "description": "Мир, обитаемый людьми.",
+      "cosmologicalRole": "срединный мир, обитель людей",
+      "characteristics": "создан сынами Бора"
+    },
+    {
+      "id": "Gnipahellir",
+      "type": "Location",
+      "name": "Гнипахеллир",
+      "description": "Место, у которого лает Гарм.",
+      "locationType": "пещера",
+      "geographicalDescription": "пещера/скала, место обитания Гарма"
+    },
+    {
+      "id": "Voluspa",
+      "type": "Myth",
+      "name": "Прорицание вёльвы",
+      "narrative": "Строфы 50–59: Хрюм едет с востока; Ёрмунганд; Нагльфар плывёт; ладья Муспелля с Локи и сынами великанов; Сурт едет с юга с огнём; гибель Одина в битве с Фенриром; месть Видара; Тор сражает Ёрмунганда и сам гибнет; солнце померкло, земля тонет в море; новое рождение земли.",
+      "theme": "эсхатология, Рагнарёк"
+    },
+    {
+      "id": "Event_Ragnarok_Battle",
+      "type": "Event",
+      "name": "Битва при Рагнарёке",
+      "description": "Хрюм едет с востока, щитом заслонясь; Ёрмунганд гневно поворотился; змей бьёт о волны; Нагльфар плывёт. С востока в ладье Муспелля люди плывут, Локи правит; едут с Волком сыны великанов, в ладье с ними брат Бюлейста едет. Сурт едет с юга с губящим ветви; солнце блестит на мечах богов; рушатся горы, мрут великанши; в Хель идут люди, расколото небо.",
+      "eventType": "эсхатологическая битва",
+      "timePeriod": "гибель богов",
+      "significance": "финальная битва, гибель мира"
+    },
+    {
+      "id": "Event_Odin_Death",
+      "type": "Event",
+      "name": "Гибель Одина",
+      "description": "Один вступил с Волком (Фенриром) в сражение. Настало для Хлин новое горе. Видар приходит для боя со зверем трупным, меч вонзает, мстя за отца, — в сердце разит он Хведрунга сына.",
+      "eventType": "смерть бога",
+      "timePeriod": "Рагнарёк",
+      "significance": "гибель верховного бога"
+    },
+    {
+      "id": "Event_Thor_Death",
+      "type": "Event",
+      "name": "Гибель Тора",
+      "description": "Хлодюн потомок (Тор) со змеем идёт биться; в гневе разит Мидгарда страж; все люди должны с жизнью расстаться. На девять шагов отступает сын Фьёргюн, змеем сражённый, — достоин он славы.",
+      "eventType": "смерть бога",
+      "timePeriod": "Рагнарёк",
+      "significance": "гибель Тора и Ёрмунганда"
+    },
+    {
+      "id": "Event_World_Burning",
+      "type": "Event",
+      "name": "Сожжение мира",
+      "description": "Солнце померкло, земля тонет в море, срываются с неба светлые звёзды, пламя бушует питателя жизни (огня), жар нестерпимый до неба доходит.",
+      "eventType": "эсхатологическое событие",
+      "timePeriod": "Рагнарёк",
+      "significance": "уничтожение мира огнём"
+    },
+    {
+      "id": "Event_World_Rebirth",
+      "type": "Event",
+      "name": "Возрождение земли",
+      "description": "Вздымается снова из моря земля, зеленея, как прежде; падают воды, орёл пролетает, рыбу из волн хочет он выловить.",
+      "eventType": "космогоническое событие",
+      "timePeriod": "после Рагнарёка",
+      "significance": "новое рождение мира"
+    }
+  ],
+  "relations": [
+    { "subject": "Hrym", "predicate": "memberOf", "object": "Giants" },
+    { "subject": "Surtr", "predicate": "memberOf", "object": "Giants" },
+    { "subject": "Beli", "predicate": "memberOf", "object": "Giants" },
+    { "subject": "Muspell", "predicate": "memberOf", "object": "Giants" },
+    { "subject": "Loki", "predicate": "memberOf", "object": "Giants" },
+    { "subject": "Byleist", "predicate": "memberOf", "object": "Giants" },
+
+    { "subject": "Odin", "predicate": "memberOf", "object": "Ases" },
+    { "subject": "Vidar", "predicate": "memberOf", "object": "Ases" },
+    { "subject": "Thor", "predicate": "memberOf", "object": "Ases" },
+    { "subject": "Frigg", "predicate": "memberOf", "object": "Ases" },
+    { "subject": "Frey", "predicate": "memberOf", "object": "Vanes" },
+
+    { "subject": "Odin", "predicate": "spouseOf", "object": "Frigg" },
+    { "subject": "Frigg", "predicate": "spouseOf", "object": "Odin" },
+    { "subject": "Odin", "predicate": "parentOf", "object": "Vidar" },
+    { "subject": "Odin", "predicate": "parentOf", "object": "Thor" },
+    { "subject": "Fjorgyn", "predicate": "parentOf", "object": "Thor" },
+    { "subject": "Vidar", "predicate": "childOf", "object": "Odin" },
+    { "subject": "Thor", "predicate": "childOf", "object": "Odin" },
+    { "subject": "Thor", "predicate": "childOf", "object": "Fjorgyn" },
+    { "subject": "Loki", "predicate": "parentOf", "object": "Fenrir" },
+    { "subject": "Loki", "predicate": "parentOf", "object": "Jormungandr" },
+    { "subject": "Fenrir", "predicate": "childOf", "object": "Loki" },
+    { "subject": "Jormungandr", "predicate": "childOf", "object": "Loki" },
+    { "subject": "Loki", "predicate": "relatedTo", "object": "Byleist" },
+    { "subject": "Frey", "predicate": "opposes", "object": "Beli" },
+    { "subject": "Beli", "predicate": "opposes", "object": "Frey" },
+    { "subject": "Surtr", "predicate": "opposes", "object": "Frey" },
+    { "subject": "Frey", "predicate": "opposes", "object": "Surtr" },
+    { "subject": "Vidar", "predicate": "opposes", "object": "Fenrir" },
+    { "subject": "Fenrir", "predicate": "opposes", "object": "Vidar" },
+    { "subject": "Thor", "predicate": "opposes", "object": "Jormungandr" },
+    { "subject": "Jormungandr", "predicate": "opposes", "object": "Thor" },
+    { "subject": "Odin", "predicate": "opposes", "object": "Fenrir" },
+    { "subject": "Fenrir", "predicate": "opposes", "object": "Odin" },
+
+    { "subject": "Gnipahellir", "predicate": "locatedIn", "object": "Helheim" },
+    { "subject": "Garm", "predicate": "livesIn", "object": "Gnipahellir" },
+    { "subject": "Fenrir", "predicate": "livesIn", "object": "Gnipahellir" },
+    { "subject": "Thor", "predicate": "rulesOver", "object": "Midgard" },
+    { "subject": "Surtr", "predicate": "livesIn", "object": "Muspelheim" },
+    { "subject": "Muspell", "predicate": "livesIn", "object": "Muspelheim" },
+
+    { "subject": "Hrym", "predicate": "participatesIn", "object": "Event_Ragnarok_Battle" },
+    { "subject": "Jormungandr", "predicate": "participatesIn", "object": "Event_Ragnarok_Battle" },
+    { "subject": "Naglfar", "predicate": "relatedTo", "object": "Event_Ragnarok_Battle" },
+    { "subject": "Muspell", "predicate": "participatesIn", "object": "Event_Ragnarok_Battle" },
+    { "subject": "Loki", "predicate": "participatesIn", "object": "Event_Ragnarok_Battle" },
+    { "subject": "Byleist", "predicate": "participatesIn", "object": "Event_Ragnarok_Battle" },
+    { "subject": "Surtr", "predicate": "participatesIn", "object": "Event_Ragnarok_Battle" },
+    { "subject": "Fenrir", "predicate": "participatesIn", "object": "Event_Ragnarok_Battle" },
+    { "subject": "Giants", "predicate": "participatesIn", "object": "Event_Ragnarok_Battle" },
+    { "subject": "Odin", "predicate": "participatesIn", "object": "Event_Odin_Death" },
+    { "subject": "Fenrir", "predicate": "participatesIn", "object": "Event_Odin_Death" },
+    { "subject": "Vidar", "predicate": "participatesIn", "object": "Event_Odin_Death" },
+    { "subject": "Thor", "predicate": "participatesIn", "object": "Event_Thor_Death" },
+    { "subject": "Jormungandr", "predicate": "participatesIn", "object": "Event_Thor_Death" },
+    { "subject": "Surtr", "predicate": "participatesIn", "object": "Event_World_Burning" },
+
+    { "subject": "Event_Ragnarok_Battle", "predicate": "causes", "object": "Event_Odin_Death" },
+    { "subject": "Event_Ragnarok_Battle", "predicate": "causes", "object": "Event_Thor_Death" },
+    { "subject": "Event_Odin_Death", "predicate": "causes", "object": "Event_World_Burning" },
+    { "subject": "Event_Thor_Death", "predicate": "causes", "object": "Event_World_Burning" },
+    { "subject": "Event_World_Burning", "predicate": "causes", "object": "Event_World_Rebirth" },
+
+    { "subject": "Hrym", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Jormungandr", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Naglfar", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Muspell", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Loki", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Byleist", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Surtr", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Fenrir", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Odin", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Vidar", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Thor", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Fjorgyn", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Frey", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Beli", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Frigg", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Garm", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Giants", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Ases", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Alfs", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Dwarfs", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Jotunheim", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Muspelheim", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Helheim", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Midgard", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Gnipahellir", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Event_Ragnarok_Battle", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Event_Odin_Death", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Event_Thor_Death", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Event_World_Burning", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Event_World_Rebirth", "predicate": "appearsIn", "object": "Voluspa" }
+  ]
+}

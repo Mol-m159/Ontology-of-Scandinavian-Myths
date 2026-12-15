@@ -1,0 +1,18 @@
+
+services:
+  fuseki:
+    image: stain/jena-fuseki
+    container_name: semantic-fuseki
+
+    ports:
+      - "3030:3030"
+
+    environment:
+      ADMIN_PASSWORD: admin
+      TDB: "2"
+      FUSEKI_DATASET_1: ds
+
+    volumes:
+      - ./databases:/fuseki/databases
+
+    restart: unless-stopped

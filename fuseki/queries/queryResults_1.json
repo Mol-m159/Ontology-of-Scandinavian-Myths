@@ -1,0 +1,2174 @@
+{
+  "head": {
+    "vars": [
+      "group1",
+      "member1",
+      "group2",
+      "member2"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_1"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Honir"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_1"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Lodur"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_1"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#World_Ruler"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_1"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Loki"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_1"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Thor"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_1"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Heimdall"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_1"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ve"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_1"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Bor"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_1"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vili"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_1"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_1"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Baldr"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_1"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hod"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_1"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Frigg"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_1"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vali"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_1"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vidar"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_2"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Honir"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_2"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Lodur"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_2"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#World_Ruler"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_2"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Loki"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_2"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Thor"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_2"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Heimdall"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_2"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ve"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_2"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Bor"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_2"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vili"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_2"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_2"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Baldr"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_2"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hod"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_2"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Frigg"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_2"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vali"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_2"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vidar"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_3"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Honir"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_3"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Lodur"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_3"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#World_Ruler"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_3"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Loki"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_3"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Thor"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_3"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Heimdall"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_3"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ve"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_3"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Bor"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_3"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vili"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_3"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_3"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Baldr"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_3"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hod"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_3"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Frigg"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_3"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vali"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_3"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vidar"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Honir"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_1"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Honir"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_2"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Honir"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_3"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Lodur"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_1"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Lodur"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_2"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Lodur"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_3"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#World_Ruler"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_1"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#World_Ruler"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_2"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#World_Ruler"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_3"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Loki"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_1"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Loki"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_2"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Loki"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_3"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Thor"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_1"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Thor"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_2"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Thor"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_3"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Heimdall"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_1"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Heimdall"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_2"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Heimdall"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_3"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ve"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_1"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ve"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_2"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ve"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_3"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Bor"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_1"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Bor"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_2"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Bor"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_3"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vili"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_1"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vili"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_2"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vili"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_3"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_1"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_2"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_3"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Baldr"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_1"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Baldr"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_2"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Baldr"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_3"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hod"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_1"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hod"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_2"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hod"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_3"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Frigg"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_1"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Frigg"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_2"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Frigg"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_3"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vali"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_1"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vali"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_2"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vali"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_3"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vidar"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_1"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vidar"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_2"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vidar"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantesses"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Giantess_3"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Honir"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vanes"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Frey"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Lodur"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vanes"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Frey"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#World_Ruler"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vanes"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Frey"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Loki"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vanes"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Frey"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Thor"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vanes"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Frey"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Heimdall"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vanes"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Frey"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ve"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vanes"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Frey"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Bor"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vanes"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Frey"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vili"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vanes"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Frey"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vanes"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Frey"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Baldr"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vanes"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Frey"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hod"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vanes"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Frey"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Frigg"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vanes"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Frey"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vali"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vanes"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Frey"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vidar"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vanes"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Frey"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vanes"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Frey"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Honir"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vanes"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Frey"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Lodur"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vanes"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Frey"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#World_Ruler"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vanes"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Frey"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Loki"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vanes"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Frey"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Thor"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vanes"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Frey"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Heimdall"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vanes"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Frey"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ve"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vanes"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Frey"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Bor"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vanes"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Frey"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vili"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vanes"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Frey"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vanes"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Frey"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Baldr"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vanes"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Frey"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hod"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vanes"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Frey"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Frigg"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vanes"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Frey"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vali"
+        }
+      },
+      {
+        "group1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vanes"
+        },
+        "member1": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Frey"
+        },
+        "group2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ases"
+        },
+        "member2": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vidar"
+        }
+      }
+    ]
+  }
+}

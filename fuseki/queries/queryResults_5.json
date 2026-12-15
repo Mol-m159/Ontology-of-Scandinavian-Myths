@@ -1,0 +1,806 @@
+{
+  "head": {
+    "vars": [
+      "parent",
+      "parentType",
+      "child",
+      "childType"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "parent": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Fjorgyn"
+        },
+        "parentType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Deity"
+        },
+        "child": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Thor"
+        },
+        "childType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Deity"
+        }
+      },
+      {
+        "parent": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Bor"
+        },
+        "parentType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Deity"
+        },
+        "child": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ve"
+        },
+        "childType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Deity"
+        }
+      },
+      {
+        "parent": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Bor"
+        },
+        "parentType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Deity"
+        },
+        "child": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vili"
+        },
+        "childType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Deity"
+        }
+      },
+      {
+        "parent": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Bor"
+        },
+        "parentType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Deity"
+        },
+        "child": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "childType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Deity"
+        }
+      },
+      {
+        "parent": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "parentType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Deity"
+        },
+        "child": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Thor"
+        },
+        "childType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Deity"
+        }
+      },
+      {
+        "parent": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "parentType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Deity"
+        },
+        "child": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Baldr"
+        },
+        "childType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Deity"
+        }
+      },
+      {
+        "parent": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "parentType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Deity"
+        },
+        "child": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hod"
+        },
+        "childType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Deity"
+        }
+      },
+      {
+        "parent": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "parentType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Deity"
+        },
+        "child": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vali"
+        },
+        "childType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Deity"
+        }
+      },
+      {
+        "parent": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "parentType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Deity"
+        },
+        "child": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vidar"
+        },
+        "childType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Deity"
+        }
+      },
+      {
+        "parent": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Frigg"
+        },
+        "parentType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Deity"
+        },
+        "child": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Baldr"
+        },
+        "childType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Deity"
+        }
+      },
+      {
+        "parent": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Loki"
+        },
+        "parentType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Deity"
+        },
+        "child": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Fenrir"
+        },
+        "childType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        }
+      },
+      {
+        "parent": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Loki"
+        },
+        "parentType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Deity"
+        },
+        "child": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Jormungandr"
+        },
+        "childType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        }
+      },
+      {
+        "parent": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Fjorgyn"
+        },
+        "parentType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Deity"
+        },
+        "child": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Thor"
+        },
+        "childType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        }
+      },
+      {
+        "parent": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Bor"
+        },
+        "parentType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Deity"
+        },
+        "child": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ve"
+        },
+        "childType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        }
+      },
+      {
+        "parent": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Bor"
+        },
+        "parentType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Deity"
+        },
+        "child": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vili"
+        },
+        "childType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        }
+      },
+      {
+        "parent": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Bor"
+        },
+        "parentType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Deity"
+        },
+        "child": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "childType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        }
+      },
+      {
+        "parent": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "parentType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Deity"
+        },
+        "child": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Thor"
+        },
+        "childType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        }
+      },
+      {
+        "parent": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "parentType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Deity"
+        },
+        "child": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Baldr"
+        },
+        "childType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        }
+      },
+      {
+        "parent": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "parentType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Deity"
+        },
+        "child": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hod"
+        },
+        "childType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        }
+      },
+      {
+        "parent": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "parentType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Deity"
+        },
+        "child": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vali"
+        },
+        "childType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        }
+      },
+      {
+        "parent": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "parentType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Deity"
+        },
+        "child": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vidar"
+        },
+        "childType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        }
+      },
+      {
+        "parent": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Frigg"
+        },
+        "parentType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Deity"
+        },
+        "child": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Baldr"
+        },
+        "childType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        }
+      },
+      {
+        "parent": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Fjorgyn"
+        },
+        "parentType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        },
+        "child": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Thor"
+        },
+        "childType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Deity"
+        }
+      },
+      {
+        "parent": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Bor"
+        },
+        "parentType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        },
+        "child": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ve"
+        },
+        "childType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Deity"
+        }
+      },
+      {
+        "parent": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Bor"
+        },
+        "parentType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        },
+        "child": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vili"
+        },
+        "childType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Deity"
+        }
+      },
+      {
+        "parent": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Bor"
+        },
+        "parentType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        },
+        "child": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "childType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Deity"
+        }
+      },
+      {
+        "parent": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "parentType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        },
+        "child": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Thor"
+        },
+        "childType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Deity"
+        }
+      },
+      {
+        "parent": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "parentType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        },
+        "child": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Baldr"
+        },
+        "childType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Deity"
+        }
+      },
+      {
+        "parent": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "parentType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        },
+        "child": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hod"
+        },
+        "childType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Deity"
+        }
+      },
+      {
+        "parent": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "parentType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        },
+        "child": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vali"
+        },
+        "childType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Deity"
+        }
+      },
+      {
+        "parent": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "parentType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        },
+        "child": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vidar"
+        },
+        "childType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Deity"
+        }
+      },
+      {
+        "parent": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Frigg"
+        },
+        "parentType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        },
+        "child": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Baldr"
+        },
+        "childType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Deity"
+        }
+      },
+      {
+        "parent": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Loki"
+        },
+        "parentType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        },
+        "child": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Fenrir"
+        },
+        "childType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        }
+      },
+      {
+        "parent": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Loki"
+        },
+        "parentType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        },
+        "child": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Jormungandr"
+        },
+        "childType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        }
+      },
+      {
+        "parent": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Fjorgyn"
+        },
+        "parentType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        },
+        "child": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Thor"
+        },
+        "childType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        }
+      },
+      {
+        "parent": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Bor"
+        },
+        "parentType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        },
+        "child": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Ve"
+        },
+        "childType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        }
+      },
+      {
+        "parent": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Bor"
+        },
+        "parentType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        },
+        "child": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vili"
+        },
+        "childType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        }
+      },
+      {
+        "parent": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Bor"
+        },
+        "parentType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        },
+        "child": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "childType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        }
+      },
+      {
+        "parent": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "parentType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        },
+        "child": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Thor"
+        },
+        "childType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        }
+      },
+      {
+        "parent": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "parentType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        },
+        "child": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Baldr"
+        },
+        "childType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        }
+      },
+      {
+        "parent": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "parentType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        },
+        "child": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Hod"
+        },
+        "childType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        }
+      },
+      {
+        "parent": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "parentType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        },
+        "child": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vali"
+        },
+        "childType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        }
+      },
+      {
+        "parent": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Odin"
+        },
+        "parentType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        },
+        "child": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Vidar"
+        },
+        "childType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        }
+      },
+      {
+        "parent": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Frigg"
+        },
+        "parentType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        },
+        "child": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Baldr"
+        },
+        "childType": {
+          "type": "uri",
+          "value": "http://example.org/norse-mythology#Character"
+        }
+      }
+    ]
+  }
+}

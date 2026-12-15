@@ -1,0 +1,815 @@
+{
+  "entities": [
+    {
+      "id": "Motsognir",
+      "type": "Creature",
+      "name": "Мотсогнир",
+      "description": "Старший из племени карликов, названный первым.",
+      "gender": "мужской",
+      "creatureType": "карлик",
+      "origin": "племя карликов"
+    },
+    {
+      "id": "Durin",
+      "type": "Creature",
+      "name": "Дурин",
+      "description": "Второй из племени карликов. Карлики слепили подобия людские из глины, как Дурин велел.",
+      "gender": "мужской",
+      "creatureType": "карлик",
+      "origin": "племя карликов"
+    },
+    {
+      "id": "Nii",
+      "type": "Creature",
+      "name": "Нии",
+      "description": "Карлик из «Прорицания вёльвы».",
+      "gender": "мужской",
+      "creatureType": "карлик"
+    },
+    {
+      "id": "Nidi",
+      "type": "Creature",
+      "name": "Ниди",
+      "description": "Карлик из «Прорицания вёльвы».",
+      "gender": "мужской",
+      "creatureType": "карлик"
+    },
+    {
+      "id": "Nordri",
+      "type": "Creature",
+      "name": "Нордри",
+      "description": "Карлик из «Прорицания вёльвы»; имя означает «северный».",
+      "gender": "мужской",
+      "creatureType": "карлик"
+    },
+    {
+      "id": "Sudri",
+      "type": "Creature",
+      "name": "Судри",
+      "description": "Карлик из «Прорицания вёльвы»; имя означает «южный».",
+      "gender": "мужской",
+      "creatureType": "карлик"
+    },
+    {
+      "id": "Austri",
+      "type": "Creature",
+      "name": "Аустри",
+      "description": "Карлик из «Прорицания вёльвы»; имя означает «восточный».",
+      "gender": "мужской",
+      "creatureType": "карлик"
+    },
+    {
+      "id": "Vestri",
+      "type": "Creature",
+      "name": "Вестри",
+      "description": "Карлик из «Прорицания вёльвы»; имя означает «западный».",
+      "gender": "мужской",
+      "creatureType": "карлик"
+    },
+    {
+      "id": "Altiov",
+      "type": "Creature",
+      "name": "Альтиов",
+      "description": "Карлик из «Прорицания вёльвы».",
+      "gender": "мужской",
+      "creatureType": "карлик"
+    },
+    {
+      "id": "Dvalin",
+      "type": "Creature",
+      "name": "Двалин",
+      "description": "Карлик из «Прорицания вёльвы». Упомянуто «войско Двалина» — род карликов.",
+      "gender": "мужской",
+      "creatureType": "карлик"
+    },
+    {
+      "id": "Bivor",
+      "type": "Creature",
+      "name": "Бивёр",
+      "description": "Карлик из «Прорицания вёльвы».",
+      "gender": "мужской",
+      "creatureType": "карлик"
+    },
+    {
+      "id": "Bavor",
+      "type": "Creature",
+      "name": "Бавёр",
+      "description": "Карлик из «Прорицания вёльвы».",
+      "gender": "мужской",
+      "creatureType": "карлик"
+    },
+    {
+      "id": "Bombur",
+      "type": "Creature",
+      "name": "Бёмбур",
+      "description": "Карлик из «Прорицания вёльвы».",
+      "gender": "мужской",
+      "creatureType": "карлик"
+    },
+    {
+      "id": "Nori",
+      "type": "Creature",
+      "name": "Нори",
+      "description": "Карлик из «Прорицания вёльвы».",
+      "gender": "мужской",
+      "creatureType": "карлик"
+    },
+    {
+      "id": "An",
+      "type": "Creature",
+      "name": "Ан",
+      "description": "Карлик из «Прорицания вёльвы».",
+      "gender": "мужской",
+      "creatureType": "карлик"
+    },
+    {
+      "id": "Anar",
+      "type": "Creature",
+      "name": "Анар",
+      "description": "Карлик из «Прорицания вёльвы».",
+      "gender": "мужской",
+      "creatureType": "карлик"
+    },
+    {
+      "id": "Ai",
+      "type": "Creature",
+      "name": "Аи",
+      "description": "Карлик из «Прорицания вёльвы». Имя упоминается дважды (строфы 11 и 15); оба упоминания сведены в одну сущность.",
+      "gender": "мужской",
+      "creatureType": "карлик"
+    },
+    {
+      "id": "Mjodvitnir",
+      "type": "Creature",
+      "name": "Мьёдвитнир",
+      "description": "Карлик из «Прорицания вёльвы».",
+      "gender": "мужской",
+      "creatureType": "карлик"
+    },
+    {
+      "id": "Gandalf",
+      "type": "Creature",
+      "name": "Гандальв",
+      "description": "Карлик из «Прорицания вёльвы».",
+      "gender": "мужской",
+      "creatureType": "карлик"
+    },
+    {
+      "id": "Veig",
+      "type": "Creature",
+      "name": "Вейг",
+      "description": "Карлик из «Прорицания вёльвы».",
+      "gender": "мужской",
+      "creatureType": "карлик"
+    },
+    {
+      "id": "Vindalf",
+      "type": "Creature",
+      "name": "Виндальв",
+      "description": "Карлик из «Прорицания вёльвы».",
+      "gender": "мужской",
+      "creatureType": "карлик"
+    },
+    {
+      "id": "Thrain",
+      "type": "Creature",
+      "name": "Траин",
+      "description": "Карлик из «Прорицания вёльвы».",
+      "gender": "мужской",
+      "creatureType": "карлик"
+    },
+    {
+      "id": "Thekk",
+      "type": "Creature",
+      "name": "Текк",
+      "description": "Карлик из «Прорицания вёльвы».",
+      "gender": "мужской",
+      "creatureType": "карлик"
+    },
+    {
+      "id": "Thorin",
+      "type": "Creature",
+      "name": "Торин",
+      "description": "Карлик из «Прорицания вёльвы».",
+      "gender": "мужской",
+      "creatureType": "карлик"
+    },
+    {
+      "id": "Thror",
+      "type": "Creature",
+      "name": "Трор",
+      "description": "Карлик из «Прорицания вёльвы».",
+      "gender": "мужской",
+      "creatureType": "карлик"
+    },
+    {
+      "id": "Vit",
+      "type": "Creature",
+      "name": "Вит",
+      "description": "Карлик из «Прорицания вёльвы».",
+      "gender": "мужской",
+      "creatureType": "карлик"
+    },
+    {
+      "id": "Lit",
+      "type": "Creature",
+      "name": "Лит",
+      "description": "Карлик из «Прорицания вёльвы».",
+      "gender": "мужской",
+      "creatureType": "карлик"
+    },
+    {
+      "id": "Nar",
+      "type": "Creature",
+      "name": "Нар",
+      "description": "Карлик из «Прорицания вёльвы».",
+      "gender": "мужской",
+      "creatureType": "карлик"
+    },
+    {
+      "id": "Nyrad",
+      "type": "Creature",
+      "name": "Нюрад",
+      "description": "Карлик из «Прорицания вёльвы».",
+      "gender": "мужской",
+      "creatureType": "карлик"
+    },
+    {
+      "id": "Regin",
+      "type": "Creature",
+      "name": "Регин",
+      "description": "Карлик из «Прорицания вёльвы».",
+      "gender": "мужской",
+      "creatureType": "карлик"
+    },
+    {
+      "id": "Radsvinn",
+      "type": "Creature",
+      "name": "Радсвинн",
+      "description": "Карлик из «Прорицания вёльвы».",
+      "gender": "мужской",
+      "creatureType": "карлик"
+    },
+    {
+      "id": "Fili",
+      "type": "Creature",
+      "name": "Фили",
+      "description": "Карлик из «Прорицания вёльвы».",
+      "gender": "мужской",
+      "creatureType": "карлик"
+    },
+    {
+      "id": "Kili",
+      "type": "Creature",
+      "name": "Кили",
+      "description": "Карлик из «Прорицания вёльвы».",
+      "gender": "мужской",
+      "creatureType": "карлик"
+    },
+    {
+      "id": "Fundin",
+      "type": "Creature",
+      "name": "Фундин",
+      "description": "Карлик из «Прорицания вёльвы».",
+      "gender": "мужской",
+      "creatureType": "карлик"
+    },
+    {
+      "id": "Nali",
+      "type": "Creature",
+      "name": "Нали",
+      "description": "Карлик из «Прорицания вёльвы».",
+      "gender": "мужской",
+      "creatureType": "карлик"
+    },
+    {
+      "id": "Hefti",
+      "type": "Creature",
+      "name": "Хефти",
+      "description": "Карлик из «Прорицания вёльвы».",
+      "gender": "мужской",
+      "creatureType": "карлик"
+    },
+    {
+      "id": "Vili_dwarf",
+      "type": "Creature",
+      "name": "Вили",
+      "description": "Карлик из «Прорицания вёльвы».",
+      "gender": "мужской",
+      "creatureType": "карлик"
+    },
+    {
+      "id": "Hanar",
+      "type": "Creature",
+      "name": "Ханар",
+      "description": "Карлик из «Прорицания вёльвы».",
+      "gender": "мужской",
+      "creatureType": "карлик"
+    },
+    {
+      "id": "Svior",
+      "type": "Creature",
+      "name": "Свиор",
+      "description": "Карлик из «Прорицания вёльвы».",
+      "gender": "мужской",
+      "creatureType": "карлик"
+    },
+    {
+      "id": "Frar",
+      "type": "Creature",
+      "name": "Фрар",
+      "description": "Карлик из «Прорицания вёльвы».",
+      "gender": "мужской",
+      "creatureType": "карлик"
+    },
+    {
+      "id": "Hornbori",
+      "type": "Creature",
+      "name": "Хорнбори",
+      "description": "Карлик из «Прорицания вёльвы».",
+      "gender": "мужской",
+      "creatureType": "карлик"
+    },
+    {
+      "id": "Freg",
+      "type": "Creature",
+      "name": "Фрег",
+      "description": "Карлик из «Прорицания вёльвы».",
+      "gender": "мужской",
+      "creatureType": "карлик"
+    },
+    {
+      "id": "Loni",
+      "type": "Creature",
+      "name": "Лони",
+      "description": "Карлик из «Прорицания вёльвы».",
+      "gender": "мужской",
+      "creatureType": "карлик"
+    },
+    {
+      "id": "Aurvang",
+      "type": "Creature",
+      "name": "Аурванг",
+      "description": "Карлик из «Прорицания вёльвы».",
+      "gender": "мужской",
+      "creatureType": "карлик"
+    },
+    {
+      "id": "Jari",
+      "type": "Creature",
+      "name": "Яри",
+      "description": "Карлик из «Прорицания вёльвы».",
+      "gender": "мужской",
+      "creatureType": "карлик"
+    },
+    {
+      "id": "Eikinskjaldi",
+      "type": "Creature",
+      "name": "Эйкинскьяльди",
+      "description": "Карлик из «Прорицания вёльвы». Имя упоминается дважды (строфы 13 и 16); оба упоминания сведены в одну сущность.",
+      "gender": "мужской",
+      "creatureType": "карлик"
+    },
+    {
+      "id": "Draupnir",
+      "type": "Creature",
+      "name": "Драупнир",
+      "description": "Карлик из «войска Двалина», появившийся из камня земли.",
+      "gender": "мужской",
+      "creatureType": "карлик"
+    },
+    {
+      "id": "Dolgthrasir",
+      "type": "Creature",
+      "name": "Дольгтрасир",
+      "description": "Карлик из «войска Двалина».",
+      "gender": "мужской",
+      "creatureType": "карлик"
+    },
+    {
+      "id": "Har",
+      "type": "Creature",
+      "name": "Хар",
+      "description": "Карлик из «войска Двалина».",
+      "gender": "мужской",
+      "creatureType": "карлик"
+    },
+    {
+      "id": "Haugspori",
+      "type": "Creature",
+      "name": "Хаугспори",
+      "description": "Карлик из «войска Двалина».",
+      "gender": "мужской",
+      "creatureType": "карлик"
+    },
+    {
+      "id": "Hlevang",
+      "type": "Creature",
+      "name": "Хлеванг",
+      "description": "Карлик из «войска Двалина».",
+      "gender": "мужской",
+      "creatureType": "карлик"
+    },
+    {
+      "id": "Gloi",
+      "type": "Creature",
+      "name": "Глои",
+      "description": "Карлик из «войска Двалина».",
+      "gender": "мужской",
+      "creatureType": "карлик"
+    },
+    {
+      "id": "Dori",
+      "type": "Creature",
+      "name": "Дори",
+      "description": "Карлик из «войска Двалина».",
+      "gender": "мужской",
+      "creatureType": "карлик"
+    },
+    {
+      "id": "Ori",
+      "type": "Creature",
+      "name": "Ори",
+      "description": "Карлик из «войска Двалина».",
+      "gender": "мужской",
+      "creatureType": "карлик"
+    },
+    {
+      "id": "Duv",
+      "type": "Creature",
+      "name": "Дув",
+      "description": "Карлик из «войска Двалина».",
+      "gender": "мужской",
+      "creatureType": "карлик"
+    },
+    {
+      "id": "Andvari",
+      "type": "Creature",
+      "name": "Андвари",
+      "description": "Карлик из «войска Двалина».",
+      "gender": "мужской",
+      "creatureType": "карлик"
+    },
+    {
+      "id": "Skirvir",
+      "type": "Creature",
+      "name": "Скирвир",
+      "description": "Карлик из «войска Двалина».",
+      "gender": "мужской",
+      "creatureType": "карлик"
+    },
+    {
+      "id": "Virvir",
+      "type": "Creature",
+      "name": "Вирвир",
+      "description": "Карлик из «войска Двалина».",
+      "gender": "мужской",
+      "creatureType": "карлик"
+    },
+    {
+      "id": "Skafinn",
+      "type": "Creature",
+      "name": "Скафинн",
+      "description": "Карлик из «войска Двалина».",
+      "gender": "мужской",
+      "creatureType": "карлик"
+    },
+    {
+      "id": "Alv",
+      "type": "Creature",
+      "name": "Альв",
+      "description": "Карлик из «войска Двалина».",
+      "gender": "мужской",
+      "creatureType": "карлик"
+    },
+    {
+      "id": "Ingvi",
+      "type": "Creature",
+      "name": "Ингви",
+      "description": "Карлик из «войска Двалина».",
+      "gender": "мужской",
+      "creatureType": "карлик"
+    },
+    {
+      "id": "Fjalar",
+      "type": "Creature",
+      "name": "Фьялар",
+      "description": "Карлик из «войска Двалина».",
+      "gender": "мужской",
+      "creatureType": "карлик"
+    },
+    {
+      "id": "Frosti",
+      "type": "Creature",
+      "name": "Фрости",
+      "description": "Карлик из «войска Двалина».",
+      "gender": "мужской",
+      "creatureType": "карлик"
+    },
+    {
+      "id": "Finn",
+      "type": "Creature",
+      "name": "Финн",
+      "description": "Карлик из «войска Двалина».",
+      "gender": "мужской",
+      "creatureType": "карлик"
+    },
+    {
+      "id": "Ginnar",
+      "type": "Creature",
+      "name": "Гиннар",
+      "description": "Карлик из «войска Двалина».",
+      "gender": "мужской",
+      "creatureType": "карлик"
+    },
+    {
+      "id": "Lovar",
+      "type": "Creature",
+      "name": "Ловар",
+      "description": "Карлик, чьими предками названы карлики из «войска Двалина».",
+      "gender": "мужской",
+      "creatureType": "карлик"
+    },
+    {
+      "id": "Ask",
+      "type": "Character",
+      "name": "Аск",
+      "description": "Первый человек на земле, буквально «ясень». Создан асами из дерева.",
+      "gender": "мужской",
+      "origin": "создан асами из ясеня"
+    },
+    {
+      "id": "Embla",
+      "type": "Character",
+      "name": "Эмбла",
+      "description": "Первая женщина на земле, буквально «ива». Создана асами из дерева.",
+      "gender": "женский",
+      "origin": "создана асами из ивы"
+    },
+    {
+      "id": "Odin",
+      "type": "Deity",
+      "name": "Один",
+      "description": "",
+      "gender": "мужской",
+      "origin": "сын Бора"
+    },
+    {
+      "id": "Honir",
+      "type": "Deity",
+      "name": "Хёнир",
+      "description": "Загадочный бог скандинавского пантеона; его сущность остаётся спорной. Дал Аску и Эмбле дух.",
+      "gender": "мужской",
+      "domain": "неясна"
+    },
+    {
+      "id": "Lodur",
+      "type": "Deity",
+      "name": "Лодур",
+      "description": "Фигура ещё менее ясная, чем Хёнир. Дал Аску и Эмбле тепло и румянец лицам.",
+      "gender": "мужской",
+      "domain": "неясна"
+    },
+    {
+      "id": "Urd",
+      "type": "Creature",
+      "name": "Урд",
+      "description": "Одна из норн. Буквально «судьба». У источника Урд вечно зеленеет Иггдрасиль.",
+      "gender": "женский",
+      "creatureType": "норна",
+      "origin": "норны"
+    },
+    {
+      "id": "Yggdrasil",
+      "type": "Place",
+      "name": "Иггдрасиль",
+      "description": "Мировое древо, ясень. Древо, омытое влагою мутной; росы с него на долы нисходят; над источником Урд зеленеет он вечно."
+    },
+    { "id": "Urd_well", "type": "Location", "name": "Источник Урд",
+    "description": "Ключ под древом высоким, у которого возникли норны.",
+    "locationType": "источник" },
+    {
+      "id": "Dvalin_troop",
+      "type": "Group",
+      "name": "Войско Двалина",
+      "description": "Род карликов, потомки Двалина. Они появились из камня земли, пришли через топь на поле песчаное.",
+      "groupType": "войско",
+      "purpose": "происхождение карликов"
+    },
+    {
+      "id": "Dwarfs",
+      "type": "Group",
+      "name": "Карлики (цверги)",
+      "description": "Племя карликов, перечисленных в туле «Прорицания вёльвы».",
+      "groupType": "мифологический народ",
+      "purpose": "создание и владение сокровищами"
+    },
+    {
+      "id": "Ases",
+      "type": "Group",
+      "name": "Асы",
+      "description": "Группа богов скандинавского пантеона.",
+      "groupType": "божественная группа",
+      "purpose": "управление миром и его устройство"
+    },
+    {
+      "id": "Voluspa",
+      "type": "Myth",
+      "name": "Прорицание вёльвы",
+      "narrative": "Строфы 10–19: перечисление имён карликов; создание первых людей Аска и Эмблы; описание Иггдрасиля и источника Урд.",
+      "theme": "космогония"
+    },
+    {
+      "id": "Event_Dwarfs_Naming",
+      "type": "Event",
+      "name": "Наречение карликов",
+      "description": "Перечисление имён карликов: Мотсогнир, Дурин и многие другие.",
+      "eventType": "космогоническое событие",
+      "timePeriod": "начало времён",
+      "significance": "установление имён племени карликов"
+    },
+    {
+      "id": "Event_Dwarfs_Clay",
+      "type": "Event",
+      "name": "Создание подобий людских из глины",
+      "description": "Карлики много слепили подобий людских из глины, как Дурин велел.",
+      "eventType": "космогоническое событие",
+      "timePeriod": "начало времён",
+      "significance": "создание подобий людей"
+    },
+    {
+      "id": "Event_First_Humans",
+      "type": "Event",
+      "name": "Создание Аска и Эмблы",
+      "description": "Трое асов пришли к морю и увидели бессильных Аска и Эмблу, судьбы не имевших. Они не дышали, в них не было духа, румянца на лицах, тепла и голоса. Один дал дыханье, Хёнир — дух, Лодур — тепло и лицам румянец.",
+      "eventType": "космогоническое событие",
+      "timePeriod": "начало времён",
+      "significance": "создание первых людей"
+    }
+  ],
+  "relations": [
+    { "subject": "Motsognir", "predicate": "memberOf", "object": "Dwarfs" },
+    { "subject": "Durin", "predicate": "memberOf", "object": "Dwarfs" },
+    { "subject": "Nii", "predicate": "memberOf", "object": "Dwarfs" },
+    { "subject": "Nidi", "predicate": "memberOf", "object": "Dwarfs" },
+    { "subject": "Nordri", "predicate": "memberOf", "object": "Dwarfs" },
+    { "subject": "Sudri", "predicate": "memberOf", "object": "Dwarfs" },
+    { "subject": "Austri", "predicate": "memberOf", "object": "Dwarfs" },
+    { "subject": "Vestri", "predicate": "memberOf", "object": "Dwarfs" },
+    { "subject": "Altiov", "predicate": "memberOf", "object": "Dwarfs" },
+    { "subject": "Dvalin", "predicate": "memberOf", "object": "Dwarfs" },
+    { "subject": "Bivor", "predicate": "memberOf", "object": "Dwarfs" },
+    { "subject": "Bavor", "predicate": "memberOf", "object": "Dwarfs" },
+    { "subject": "Bombur", "predicate": "memberOf", "object": "Dwarfs" },
+    { "subject": "Nori", "predicate": "memberOf", "object": "Dwarfs" },
+    { "subject": "An", "predicate": "memberOf", "object": "Dwarfs" },
+    { "subject": "Anar", "predicate": "memberOf", "object": "Dwarfs" },
+    { "subject": "Ai", "predicate": "memberOf", "object": "Dwarfs" },
+    { "subject": "Mjodvitnir", "predicate": "memberOf", "object": "Dwarfs" },
+    { "subject": "Gandalf", "predicate": "memberOf", "object": "Dwarfs" },
+    { "subject": "Veig", "predicate": "memberOf", "object": "Dwarfs" },
+    { "subject": "Vindalf", "predicate": "memberOf", "object": "Dwarfs" },
+    { "subject": "Thrain", "predicate": "memberOf", "object": "Dwarfs" },
+    { "subject": "Thekk", "predicate": "memberOf", "object": "Dwarfs" },
+    { "subject": "Thorin", "predicate": "memberOf", "object": "Dwarfs" },
+    { "subject": "Thror", "predicate": "memberOf", "object": "Dwarfs" },
+    { "subject": "Vit", "predicate": "memberOf", "object": "Dwarfs" },
+    { "subject": "Lit", "predicate": "memberOf", "object": "Dwarfs" },
+    { "subject": "Nar", "predicate": "memberOf", "object": "Dwarfs" },
+    { "subject": "Nyrad", "predicate": "memberOf", "object": "Dwarfs" },
+    { "subject": "Regin", "predicate": "memberOf", "object": "Dwarfs" },
+    { "subject": "Radsvinn", "predicate": "memberOf", "object": "Dwarfs" },
+    { "subject": "Fili", "predicate": "memberOf", "object": "Dwarfs" },
+    { "subject": "Kili", "predicate": "memberOf", "object": "Dwarfs" },
+    { "subject": "Fundin", "predicate": "memberOf", "object": "Dwarfs" },
+    { "subject": "Nali", "predicate": "memberOf", "object": "Dwarfs" },
+    { "subject": "Hefti", "predicate": "memberOf", "object": "Dwarfs" },
+    { "subject": "Vili_dwarf", "predicate": "memberOf", "object": "Dwarfs" },
+    { "subject": "Hanar", "predicate": "memberOf", "object": "Dwarfs" },
+    { "subject": "Svior", "predicate": "memberOf", "object": "Dwarfs" },
+    { "subject": "Frar", "predicate": "memberOf", "object": "Dwarfs" },
+    { "subject": "Hornbori", "predicate": "memberOf", "object": "Dwarfs" },
+    { "subject": "Freg", "predicate": "memberOf", "object": "Dwarfs" },
+    { "subject": "Loni", "predicate": "memberOf", "object": "Dwarfs" },
+    { "subject": "Aurvang", "predicate": "memberOf", "object": "Dwarfs" },
+    { "subject": "Jari", "predicate": "memberOf", "object": "Dwarfs" },
+    { "subject": "Eikinskjaldi", "predicate": "memberOf", "object": "Dwarfs" },
+    { "subject": "Draupnir", "predicate": "memberOf", "object": "Dvalin_troop" },
+    { "subject": "Dolgthrasir", "predicate": "memberOf", "object": "Dvalin_troop" },
+    { "subject": "Har", "predicate": "memberOf", "object": "Dvalin_troop" },
+    { "subject": "Haugspori", "predicate": "memberOf", "object": "Dvalin_troop" },
+    { "subject": "Hlevang", "predicate": "memberOf", "object": "Dvalin_troop" },
+    { "subject": "Gloi", "predicate": "memberOf", "object": "Dvalin_troop" },
+    { "subject": "Dori", "predicate": "memberOf", "object": "Dvalin_troop" },
+    { "subject": "Ori", "predicate": "memberOf", "object": "Dvalin_troop" },
+    { "subject": "Duv", "predicate": "memberOf", "object": "Dvalin_troop" },
+    { "subject": "Andvari", "predicate": "memberOf", "object": "Dvalin_troop" },
+    { "subject": "Skirvir", "predicate": "memberOf", "object": "Dvalin_troop" },
+    { "subject": "Virvir", "predicate": "memberOf", "object": "Dvalin_troop" },
+    { "subject": "Skafinn", "predicate": "memberOf", "object": "Dvalin_troop" },
+    { "subject": "Ai", "predicate": "memberOf", "object": "Dvalin_troop" },
+    { "subject": "Alv", "predicate": "memberOf", "object": "Dvalin_troop" },
+    { "subject": "Ingvi", "predicate": "memberOf", "object": "Dvalin_troop" },
+    { "subject": "Eikinskjaldi", "predicate": "memberOf", "object": "Dvalin_troop" },
+    { "subject": "Fjalar", "predicate": "memberOf", "object": "Dvalin_troop" },
+    { "subject": "Frosti", "predicate": "memberOf", "object": "Dvalin_troop" },
+    { "subject": "Finn", "predicate": "memberOf", "object": "Dvalin_troop" },
+    { "subject": "Ginnar", "predicate": "memberOf", "object": "Dvalin_troop" },
+
+    { "subject": "Dvalin_troop", "predicate": "relatedTo", "object": "Dvalin" },
+    { "subject": "Dvalin_troop", "predicate": "relatedTo", "object": "Lovar" },
+    { "subject": "Dwarfs", "predicate": "relatedTo", "object": "Dvalin_troop" },
+
+    { "subject": "Ask", "predicate": "participatesIn", "object": "Event_First_Humans" },
+    { "subject": "Embla", "predicate": "participatesIn", "object": "Event_First_Humans" },
+    { "subject": "Odin", "predicate": "participatesIn", "object": "Event_First_Humans" },
+    { "subject": "Honir", "predicate": "participatesIn", "object": "Event_First_Humans" },
+    { "subject": "Lodur", "predicate": "participatesIn", "object": "Event_First_Humans" },
+    { "subject": "Odin", "predicate": "memberOf", "object": "Ases" },
+    { "subject": "Honir", "predicate": "memberOf", "object": "Ases" },
+    { "subject": "Lodur", "predicate": "memberOf", "object": "Ases" },
+
+    { "subject": "Motsognir", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Durin", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Nii", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Nidi", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Nordri", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Sudri", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Austri", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Vestri", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Altiov", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Dvalin", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Bivor", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Bavor", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Bombur", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Nori", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "An", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Anar", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Ai", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Mjodvitnir", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Gandalf", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Veig", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Vindalf", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Thrain", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Thekk", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Thorin", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Thror", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Vit", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Lit", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Nar", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Nyrad", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Regin", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Radsvinn", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Fili", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Kili", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Fundin", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Nali", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Hefti", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Vili_dwarf", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Hanar", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Svior", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Frar", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Hornbori", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Freg", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Loni", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Aurvang", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Jari", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Eikinskjaldi", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Draupnir", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Dolgthrasir", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Har", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Haugspori", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Hlevang", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Gloi", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Dori", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Ori", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Duv", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Andvari", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Skirvir", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Virvir", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Skafinn", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Alv", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Ingvi", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Fjalar", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Frosti", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Finn", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Ginnar", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Lovar", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Ask", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Embla", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Odin", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Honir", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Lodur", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Urd", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Yggdrasil", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Urd_well", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Dvalin_troop", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Dwarfs", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Ases", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Event_Dwarfs_Naming", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Event_Dwarfs_Clay", "predicate": "appearsIn", "object": "Voluspa" },
+    { "subject": "Event_First_Humans", "predicate": "appearsIn", "object": "Voluspa" },
+
+    { "subject": "Event_Dwarfs_Clay", "predicate": "causes", "object": "Event_First_Humans" }
+  ]
+}
